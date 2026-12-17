@@ -1,0 +1,13 @@
+[project]
+name = "mipt-ts-loop-domain-adaptation"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "torch==2.10.0",
+  "transformers==4.57.6",
+  "tokenizers==0.22.2",
+  "huggingface-hub==0.36.2",
+  "safetensors==0.7.0",
+  "pyarrow==21.0.0",
+  "requests==2.32.5",
+]

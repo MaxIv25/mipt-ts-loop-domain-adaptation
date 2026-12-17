@@ -1,0 +1,32 @@
+{
+  "model": "ByteDance/Ouro-1.4B",
+  "revision": "574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+  "sha256": {
+    "config.json": "ce9cc13da41591b8b4deca053d7dfee06424c0228628ee862ea86d725bc163f3",
+    "modeling_ouro.py": "c5c68fbb368ce2909c257ae2afc50719be8c91539333d3295e19312c4316f413",
+    "configuration_ouro.py": "950443e32929047aa08d02abad2e1888bc1914b3db988d3d675f70787f65dafb",
+    "tokenizer.json": "fcb808fe5e7642f5299be28aea07fc7f6d4f4364c3ac5e408e15a772cbc8fa8d",
+    "model.safetensors": "58872a72616c736595b8b7662079c5b12c5a162ec16eae94f21c348dfa9885af"
+  },
+  "seed": 2026,
+  "max_batch_size": 24,
+  "max_padded_tokens": 6144,
+  "letter_ids": [330, 389, 340, 422, 414],
+  "datasets": {
+    "medqa": {
+      "test_size": 1273,
+      "url": "https://huggingface.co/datasets/bigbio/med_qa/resolve/484a6c066fe8e75c83edea0c88b5169316714fcd/med_qa_en_source/test-00000-of-00001.parquet",
+      "sha256": "3233cb669a7d56500c4ec8609a0b73c9cb6f123d46983e59bcece1f34d26728f"
+    },
+    "aqua": {
+      "test_size": 254,
+      "url": "https://raw.githubusercontent.com/google-deepmind/AQuA/26b64ed1f22208c6742f47df547dfd65088ec30d/test.json",
+      "sha256": "de41581881ef95c5588c44ddc701c77fd480839241dd422a0d181262af24520c"
+    },
+    "arc": {
+      "test_size": 1172,
+      "url": "https://huggingface.co/datasets/allenai/ai2_arc/resolve/210d026faf9955653af8916fad021475a3f00453/ARC-Challenge/test-00000-of-00001.parquet",
+      "sha256": "62f03257e737aed263f55c6abf87c7bb0028a44a6bdd2a26eb1279eb42c1d1e9"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+.venv/
+.cache/
+.ops/
+__pycache__/
+*.py[cod]
+data/
+runs/
