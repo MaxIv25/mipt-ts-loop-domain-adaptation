@@ -1,0 +1,15 @@
+{"epoch": 1, "step": 1, "steps": 35, "examples": 32, "loss": 2.100998669862747, "grad_norm": 4.479554653167725, "seconds": 2.43, "peak_mib": 33737.9}
+{"epoch": 1, "step": 10, "steps": 35, "examples": 320, "loss": 1.5211837261915206, "grad_norm": 5.3247785568237305, "seconds": 11.32, "peak_mib": 35902.4}
+{"epoch": 1, "step": 20, "steps": 35, "examples": 640, "loss": 1.4606254246085881, "grad_norm": 2.4493587017059326, "seconds": 21.47, "peak_mib": 35902.4}
+{"epoch": 1, "step": 30, "steps": 35, "examples": 960, "loss": 1.423956105361382, "grad_norm": 2.0417263507843018, "seconds": 31.51, "peak_mib": 36031.6}
+{"epoch": 1, "step": 35, "steps": 35, "examples": 1111, "loss": 1.411373556464991, "grad_norm": 2.569455862045288, "seconds": 36.2, "peak_mib": 36031.6}
+{"epoch": 2, "step": 1, "steps": 35, "examples": 32, "loss": 1.1988585740327835, "grad_norm": 1.9017970561981201, "seconds": 0.96, "peak_mib": 36031.6}
+{"epoch": 2, "step": 10, "steps": 35, "examples": 320, "loss": 1.0844843197613954, "grad_norm": 4.836015224456787, "seconds": 9.71, "peak_mib": 36031.6}
+{"epoch": 2, "step": 20, "steps": 35, "examples": 640, "loss": 1.1329413326457143, "grad_norm": 4.489767074584961, "seconds": 19.36, "peak_mib": 36031.6}
+{"epoch": 2, "step": 30, "steps": 35, "examples": 960, "loss": 1.1093415276457865, "grad_norm": 3.5172345638275146, "seconds": 29.23, "peak_mib": 36031.6}
+{"epoch": 2, "step": 35, "steps": 35, "examples": 1111, "loss": 1.1147721257969456, "grad_norm": 5.462076187133789, "seconds": 33.93, "peak_mib": 36031.6}
+{"epoch": 3, "step": 1, "steps": 35, "examples": 32, "loss": 0.482535257935524, "grad_norm": 3.0335304737091064, "seconds": 1.01, "peak_mib": 36031.6}
+{"epoch": 3, "step": 10, "steps": 35, "examples": 320, "loss": 0.745214867591858, "grad_norm": 6.006310939788818, "seconds": 9.82, "peak_mib": 36031.6}
+{"epoch": 3, "step": 20, "steps": 35, "examples": 640, "loss": 0.7337528396397829, "grad_norm": 4.869588851928711, "seconds": 19.42, "peak_mib": 36031.6}
+{"epoch": 3, "step": 30, "steps": 35, "examples": 960, "loss": 0.7678076932827632, "grad_norm": 6.742224216461182, "seconds": 29.2, "peak_mib": 36031.6}
+{"epoch": 3, "step": 35, "steps": 35, "examples": 1111, "loss": 0.7490629563988275, "grad_norm": 5.200217247009277, "seconds": 34.1, "peak_mib": 36031.6}
