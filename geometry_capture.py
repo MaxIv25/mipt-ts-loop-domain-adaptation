@@ -190,7 +190,7 @@ def capture(model, items, batch_size, token_budget, base_inputs=None, controller
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("runs/geometry-study"))
-    parser.add_argument("--snapshot", required=True)
+    parser.add_argument("--snapshot", required=True, type=Path)
     parser.add_argument("--revision", required=True)
     parser.add_argument("--pilot", type=Path, default=Path("runs/lora-pilot"))
     parser.add_argument("--study", type=Path, default=Path("runs/mask-study"))
