@@ -27,13 +27,18 @@ class LoRALinear(nn.Module):
         self.base = base
         self.scale = alpha / rank
         self.dropout = nn.Dropout(dropout)
+        self.gate = 1.0
         self.down = nn.Parameter(torch.empty(rank, base.in_features, device=base.weight.device))
         self.up = nn.Parameter(torch.zeros(base.out_features, rank, device=base.weight.device))
         nn.init.kaiming_uniform_(self.down, a=math.sqrt(5))
 
     def forward(self, x):
+        base = self.base(x)
+        if isinstance(self.gate, (float, int)) and self.gate == 0:
+            return base
         update = F.linear(F.linear(self.dropout(x), self.down.to(x.dtype)), self.up.to(x.dtype))
-        return self.base(x) + self.scale * update
+        gate = self.gate.to(x.dtype) if isinstance(self.gate, torch.Tensor) else self.gate
+        return base + self.scale * update * gate
 
 
 def attach(model, cfg):
