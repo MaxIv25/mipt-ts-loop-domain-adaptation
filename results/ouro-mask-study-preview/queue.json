@@ -1,0 +1,966 @@
+{
+  "revision": "2952a246674a14befdcf6d58f643441bf1b1d162",
+  "deadline": "2026-12-18T13:00:00+03:00",
+  "tasks": [
+    {
+      "id": "old-mixed-e2-quick",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 2,
+      "part": "quick",
+      "depends": null
+    },
+    {
+      "id": "old-medqa-e1-quick",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "medqa",
+      "mode": "all",
+      "epoch": 1,
+      "part": "quick",
+      "depends": null
+    },
+    {
+      "id": "old-aqua-e1-quick",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "aqua",
+      "mode": "all",
+      "epoch": 1,
+      "part": "quick",
+      "depends": null
+    },
+    {
+      "id": "old-arc-e1-quick",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "arc",
+      "mode": "all",
+      "epoch": 1,
+      "part": "quick",
+      "depends": null
+    },
+    {
+      "id": "pilot-mixed-all-train",
+      "action": "train",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "pilot-mixed-all-quick",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "pilot-mixed-all-train"
+    },
+    {
+      "id": "pilot-medqa-dropout-train",
+      "action": "train",
+      "kind": "pilot",
+      "variant": "medqa",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "pilot-medqa-dropout-quick",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "medqa",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "pilot-medqa-dropout-train"
+    },
+    {
+      "id": "pilot-aqua-dropout-train",
+      "action": "train",
+      "kind": "pilot",
+      "variant": "aqua",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "pilot-aqua-dropout-quick",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "aqua",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "pilot-aqua-dropout-train"
+    },
+    {
+      "id": "pilot-arc-dropout-train",
+      "action": "train",
+      "kind": "pilot",
+      "variant": "arc",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "pilot-arc-dropout-quick",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "arc",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "pilot-arc-dropout-train"
+    },
+    {
+      "id": "pilot-mixed-dropout-train",
+      "action": "train",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "pilot-mixed-dropout-quick",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "pilot-mixed-dropout-train"
+    },
+    {
+      "id": "pilot-medqa-pair-train",
+      "action": "train",
+      "kind": "pilot",
+      "variant": "medqa",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "pilot-medqa-pair-quick",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "medqa",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "pilot-medqa-pair-train"
+    },
+    {
+      "id": "pilot-aqua-pair-train",
+      "action": "train",
+      "kind": "pilot",
+      "variant": "aqua",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "pilot-aqua-pair-quick",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "aqua",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "pilot-aqua-pair-train"
+    },
+    {
+      "id": "pilot-arc-pair-train",
+      "action": "train",
+      "kind": "pilot",
+      "variant": "arc",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "pilot-arc-pair-quick",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "arc",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "pilot-arc-pair-train"
+    },
+    {
+      "id": "pilot-mixed-pair-train",
+      "action": "train",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "pilot-mixed-pair-quick",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "pilot-mixed-pair-train"
+    },
+    {
+      "id": "expanded-medqa-all-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "all",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-medqa-all-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "all",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-medqa-all-train"
+    },
+    {
+      "id": "expanded-aqua-all-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "all",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-aqua-all-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "all",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-aqua-all-train"
+    },
+    {
+      "id": "expanded-arc-all-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "all",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-arc-all-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "all",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-arc-all-train"
+    },
+    {
+      "id": "expanded-mixed-all-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-mixed-all-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-mixed-all-train"
+    },
+    {
+      "id": "expanded-medqa-dropout-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-medqa-dropout-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-medqa-dropout-train"
+    },
+    {
+      "id": "expanded-aqua-dropout-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-aqua-dropout-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-aqua-dropout-train"
+    },
+    {
+      "id": "expanded-arc-dropout-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-arc-dropout-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-arc-dropout-train"
+    },
+    {
+      "id": "expanded-mixed-dropout-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-mixed-dropout-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-mixed-dropout-train"
+    },
+    {
+      "id": "expanded-medqa-pair-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-medqa-pair-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-medqa-pair-train"
+    },
+    {
+      "id": "expanded-aqua-pair-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-aqua-pair-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-aqua-pair-train"
+    },
+    {
+      "id": "expanded-arc-pair-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-arc-pair-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-arc-pair-train"
+    },
+    {
+      "id": "expanded-mixed-pair-train",
+      "action": "train",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "all",
+      "depends": null
+    },
+    {
+      "id": "expanded-mixed-pair-quick",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "quick",
+      "depends": "expanded-mixed-pair-train"
+    },
+    {
+      "id": "old-mixed-e2-full",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 2,
+      "part": "final",
+      "depends": null
+    },
+    {
+      "id": "old-mixed-e3-full",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 3,
+      "part": "final",
+      "depends": null
+    },
+    {
+      "id": "old-medqa-e1-full",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "medqa",
+      "mode": "all",
+      "epoch": 1,
+      "part": "final",
+      "depends": null
+    },
+    {
+      "id": "old-medqa-e3-full",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "medqa",
+      "mode": "all",
+      "epoch": 3,
+      "part": "final",
+      "depends": null
+    },
+    {
+      "id": "old-aqua-e1-full",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "aqua",
+      "mode": "all",
+      "epoch": 1,
+      "part": "final",
+      "depends": null
+    },
+    {
+      "id": "old-aqua-e3-full",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "aqua",
+      "mode": "all",
+      "epoch": 3,
+      "part": "final",
+      "depends": null
+    },
+    {
+      "id": "old-arc-e1-full",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "arc",
+      "mode": "all",
+      "epoch": 1,
+      "part": "final",
+      "depends": null
+    },
+    {
+      "id": "old-arc-e3-full",
+      "action": "evaluate",
+      "kind": "old",
+      "variant": "arc",
+      "mode": "all",
+      "epoch": 3,
+      "part": "final",
+      "depends": null
+    },
+    {
+      "id": "pilot-mixed-all-full",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 1,
+      "part": "final",
+      "depends": "pilot-mixed-all-train"
+    },
+    {
+      "id": "pilot-medqa-dropout-full",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "medqa",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "final",
+      "depends": "pilot-medqa-dropout-train"
+    },
+    {
+      "id": "pilot-aqua-dropout-full",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "aqua",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "final",
+      "depends": "pilot-aqua-dropout-train"
+    },
+    {
+      "id": "pilot-arc-dropout-full",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "arc",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "final",
+      "depends": "pilot-arc-dropout-train"
+    },
+    {
+      "id": "pilot-mixed-dropout-full",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "final",
+      "depends": "pilot-mixed-dropout-train"
+    },
+    {
+      "id": "pilot-medqa-pair-full",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "medqa",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "final",
+      "depends": "pilot-medqa-pair-train"
+    },
+    {
+      "id": "pilot-aqua-pair-full",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "aqua",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "final",
+      "depends": "pilot-aqua-pair-train"
+    },
+    {
+      "id": "pilot-arc-pair-full",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "arc",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "final",
+      "depends": "pilot-arc-pair-train"
+    },
+    {
+      "id": "pilot-mixed-pair-full",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "final",
+      "depends": "pilot-mixed-pair-train"
+    },
+    {
+      "id": "expanded-medqa-all-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "all",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-medqa-all-train"
+    },
+    {
+      "id": "expanded-aqua-all-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "all",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-aqua-all-train"
+    },
+    {
+      "id": "expanded-arc-all-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "all",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-arc-all-train"
+    },
+    {
+      "id": "expanded-mixed-all-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-mixed-all-train"
+    },
+    {
+      "id": "expanded-medqa-dropout-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-medqa-dropout-train"
+    },
+    {
+      "id": "expanded-aqua-dropout-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-aqua-dropout-train"
+    },
+    {
+      "id": "expanded-arc-dropout-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-arc-dropout-train"
+    },
+    {
+      "id": "expanded-mixed-dropout-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-mixed-dropout-train"
+    },
+    {
+      "id": "expanded-medqa-pair-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-medqa-pair-train"
+    },
+    {
+      "id": "expanded-aqua-pair-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-aqua-pair-train"
+    },
+    {
+      "id": "expanded-arc-pair-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-arc-pair-train"
+    },
+    {
+      "id": "expanded-mixed-pair-full",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "final",
+      "depends": "expanded-mixed-pair-train"
+    },
+    {
+      "id": "pilot-mixed-all-budget",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "pilot-mixed-all-train"
+    },
+    {
+      "id": "pilot-medqa-dropout-budget",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "medqa",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "pilot-medqa-dropout-train"
+    },
+    {
+      "id": "pilot-aqua-dropout-budget",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "aqua",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "pilot-aqua-dropout-train"
+    },
+    {
+      "id": "pilot-arc-dropout-budget",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "arc",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "pilot-arc-dropout-train"
+    },
+    {
+      "id": "pilot-mixed-dropout-budget",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "pilot-mixed-dropout-train"
+    },
+    {
+      "id": "pilot-medqa-pair-budget",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "medqa",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "pilot-medqa-pair-train"
+    },
+    {
+      "id": "pilot-aqua-pair-budget",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "aqua",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "pilot-aqua-pair-train"
+    },
+    {
+      "id": "pilot-arc-pair-budget",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "arc",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "pilot-arc-pair-train"
+    },
+    {
+      "id": "pilot-mixed-pair-budget",
+      "action": "evaluate",
+      "kind": "pilot",
+      "variant": "mixed",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "pilot-mixed-pair-train"
+    },
+    {
+      "id": "expanded-medqa-all-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "all",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-medqa-all-train"
+    },
+    {
+      "id": "expanded-aqua-all-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "all",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-aqua-all-train"
+    },
+    {
+      "id": "expanded-arc-all-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "all",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-arc-all-train"
+    },
+    {
+      "id": "expanded-mixed-all-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "all",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-mixed-all-train"
+    },
+    {
+      "id": "expanded-medqa-dropout-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-medqa-dropout-train"
+    },
+    {
+      "id": "expanded-aqua-dropout-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-aqua-dropout-train"
+    },
+    {
+      "id": "expanded-arc-dropout-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-arc-dropout-train"
+    },
+    {
+      "id": "expanded-mixed-dropout-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "dropout",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-mixed-dropout-train"
+    },
+    {
+      "id": "expanded-medqa-pair-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "medqa",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-medqa-pair-train"
+    },
+    {
+      "id": "expanded-aqua-pair-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "aqua",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-aqua-pair-train"
+    },
+    {
+      "id": "expanded-arc-pair-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "arc",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-arc-pair-train"
+    },
+    {
+      "id": "expanded-mixed-pair-budget",
+      "action": "evaluate",
+      "kind": "expanded",
+      "variant": "mixed",
+      "mode": "pair",
+      "epoch": 1,
+      "part": "intermediate",
+      "depends": "expanded-mixed-pair-train"
+    }
+  ]
+}

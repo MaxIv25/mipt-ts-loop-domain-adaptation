@@ -1,0 +1,12 @@
+{
+  "mmlu_med": {
+    "medqa": [],
+    "aqua": [],
+    "arc": []
+  },
+  "mmlu_math": {
+    "medqa": [],
+    "aqua": [],
+    "arc": []
+  }
+}

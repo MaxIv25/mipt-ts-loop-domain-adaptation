@@ -237,7 +237,9 @@ def train(args,cfg,base,model_dir,encode):
     if start_step in targets:
         p=out/f"step-{start_step:04d}.safetensors"
         if not p.exists():
-            save_file({n:v.detach().cpu().contiguous() for n,v in params.items()},str(p))
+            tmp=p.with_suffix(".tmp")
+            save_file({n:v.detach().cpu().contiguous() for n,v in params.items()},str(tmp))
+            tmp.replace(p)
         evaluate_checkpoint(start_step)
     torch.cuda.reset_peak_memory_stats()
     clock=time.monotonic()
