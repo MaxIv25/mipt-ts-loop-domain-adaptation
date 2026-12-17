@@ -1,0 +1,61 @@
+{
+  "seed": 2026,
+  "rank": 16,
+  "alpha": 32,
+  "dropout": 0,
+  "epochs": 3,
+  "batch_size": 32,
+  "microbatch": 16,
+  "max_padded_tokens": 4096,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.01,
+  "targets": [
+    "q_proj",
+    "v_proj"
+  ],
+  "domains": [
+    "medqa",
+    "aqua",
+    "arc"
+  ],
+  "max_examples_per_domain": 1119,
+  "variants": [
+    "medqa",
+    "aqua",
+    "arc",
+    "mixed"
+  ],
+  "max_train_tokens": 2048,
+  "data": {
+    "medqa": {
+      "train": {
+        "count": 10178,
+        "sha256": "e4158a94eacd9e96a3b50e5b9e0ee6fc2d9b53f6161edf75124a154fe3c31a9e"
+      },
+      "validation": {
+        "count": 1272,
+        "sha256": "9395696bce7d63b161d13be381297c591b72e656306a874cbd42751d98872443"
+      }
+    },
+    "aqua": {
+      "train": {
+        "count": 97467,
+        "sha256": "35b70c7cb1660c34d302bb932dfd3656ce3d05e8c982c797767fec31d7d1e0ba"
+      },
+      "validation": {
+        "count": 254,
+        "sha256": "4a52301d8a49ae0b286f8e697f9c5da1b109b247b825b47b4c6de34312dceec5"
+      }
+    },
+    "arc": {
+      "train": {
+        "count": 1119,
+        "sha256": "e488c1587ffdcfc8443f916c53488a95cd471c5790e0746c6bfe4cecf20962cb"
+      },
+      "validation": {
+        "count": 299,
+        "sha256": "395a5c88d1580d69855fbaee9450270578df1ad5af6259771cd0a42c20e99f05"
+      }
+    }
+  }
+}
