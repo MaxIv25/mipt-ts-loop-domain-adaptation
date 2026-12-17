@@ -72,7 +72,7 @@ def summarize(rows):
     pairs = list(zip(hits, hits[1:]))
     return {
         "n": n,
-        "chance": sum(1 / int(r["choices"]) for r in rows) / n,
+        "chance": math.fsum(1 / int(r["choices"]) for r in rows) / n,
         "correct": [sum(h) for h in hits],
         "accuracy": [sum(h) / n for h in hits],
         "fixed": [sum(not x and y for x, y in zip(a, b)) for a, b in pairs],

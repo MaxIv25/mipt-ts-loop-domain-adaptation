@@ -1,3 +1,4 @@
+import math
 import unittest
 
 from mcq import normalize, prompt, select, summarize, label_ids
@@ -43,3 +44,11 @@ class MCQTest(unittest.TestCase):
         self.assertEqual(stats["fixed"], [1, 0, 0])
         self.assertEqual(stats["lost"], [0, 1, 0])
         self.assertAlmostEqual(stats["chance"], (1/3 + 1/4)/2)
+
+    def test_chance_is_stable_under_length_sorting(self):
+        counts = [3] * 4 + [4] * 1165 + [5] * 3
+        rows = [dict(gold="A", choices=n, l1="B", l2="A", l3="A", l4="A")
+                for n in counts]
+        expected = math.fsum(1/n for n in counts) / len(rows)
+        self.assertEqual(summarize(rows)["chance"], expected)
+        self.assertEqual(summarize(rows[::-1])["chance"], expected)
