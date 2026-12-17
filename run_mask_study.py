@@ -305,10 +305,20 @@ def evaluate(args,cfg,base,model_dir,encode):
     controller=GateController(model)
     baseline_results=json.loads(Path("results/ouro-1.4b-zero-shot/metrics.json").read_text())
     expected={"0000":{d:v["correct"] for d,v in baseline_results["datasets"].items()}}
-    full=mask_specs("full",dropout=args.mode=="dropout")
-    core_ids={"1111","0000","1100","0011","layers_1_8","layers_17_24"}
+    scope_path=args.study/"evaluation-scope.json"
+    policy=json.loads(scope_path.read_text()) if scope_path.exists() else {"scope":"full"}
+    if policy["scope"] not in ("full","loops"):
+        raise ValueError("Unexpected evaluation scope")
+    loop_only=policy["scope"]=="loops"
+    full=mask_specs("core" if loop_only else "full",dropout=args.mode=="dropout")
+    core_ids={"1111","0000","1100","0011"}
+    if not loop_only:
+        core_ids.update(("layers_1_8","layers_17_24"))
     if args.mode=="dropout":
         core_ids.update(("1100_x2","0011_x2"))
+    evaluation_provenance=dict(evaluation_scope=policy,
+              evaluation_code_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
+    print("EVAL_SCOPE",policy["scope"],"FULL_MASKS",len(full),"QUICK_MASKS",len(core_ids),flush=True)
     if args.kind=="old":
         path=args.pilot/args.variant/f"epoch-{args.epoch}.pt"
         ckpt=torch.load(path,map_location="cpu",weights_only=True)
@@ -321,7 +331,7 @@ def evaluate(args,cfg,base,model_dir,encode):
         masks=full if args.eval_part!="quick" else [m for m in full if m["id"] in core_ids]
         evaluate_masks(model,controller,tests,base,output,masks,expected=expected)
         write_json(output/("quick_complete.json" if args.eval_part=="quick" else "complete.json"),dict(checkpoint_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                   revision=args.revision,mode="all",variant=args.variant,epoch=args.epoch))
+                   revision=args.revision,mode="all",variant=args.variant,epoch=args.epoch,**evaluation_provenance))
         return
     from safetensors.torch import load_file
     root=args.study/"training"/f"{args.kind}-{args.variant}-{args.mode}"
@@ -340,7 +350,7 @@ def evaluate(args,cfg,base,model_dir,encode):
         evaluate_masks(model,controller,tests,base,output,masks,expected=expected)
         write_json(output/("quick_complete.json" if args.eval_part=="quick" else "complete.json"),
                    dict(checkpoint_sha256=hashlib.sha256(path.read_bytes()).hexdigest(),
-                   revision=args.revision,mode=args.mode,variant=args.variant,checkpoint=ckpt))
+                   revision=args.revision,mode=args.mode,variant=args.variant,checkpoint=ckpt,**evaluation_provenance))
 
 
 def main():
