@@ -21,9 +21,9 @@ lora,expanded,aqua,dropout,expanded-aqua-dropout,246,720119,7861,done,runs/mask-
 lora,expanded,arc,dropout,expanded-arc-dropout,543,720038,17368,done,runs/mask-study/training/expanded-arc-dropout/plan.json
 lora,expanded,mixed,dropout,expanded-mixed-dropout,244,720106,7777,done,runs/mask-study/training/expanded-mixed-dropout/plan.json
 lora,expanded,medqa,pair,expanded-medqa-pair,164,720133,5247,done,runs/mask-study/training/expanded-medqa-pair/plan.json
-lora,expanded,aqua,pair,expanded-aqua-pair,,,,queued,
-lora,expanded,arc,pair,expanded-arc-pair,,,,queued,
-lora,expanded,mixed,pair,expanded-mixed-pair,,,,queued,
+lora,expanded,aqua,pair,expanded-aqua-pair,246,720119,7861,done,runs/mask-study/training/expanded-aqua-pair/plan.json
+lora,expanded,arc,pair,expanded-arc-pair,543,720038,17368,done,runs/mask-study/training/expanded-arc-pair/plan.json
+lora,expanded,mixed,pair,expanded-mixed-pair,244,720106,7777,done,runs/mask-study/training/expanded-mixed-pair/plan.json
 router,pilot,routed,frozen,pilot-frozen,315,1258452,9999,done,runs/router-study/pilot-frozen/config.json
 router,pilot,routed,joint,pilot-joint,315,1258452,9999,done,runs/router-study/pilot-joint/config.json
 router,expanded,routed,joint,expanded-joint,953,2160290,30476,running,runs/router-study/expanded-joint/config.json

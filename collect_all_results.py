@@ -3,6 +3,8 @@ import argparse
 import csv
 import datetime as dt
 import hashlib
+import io
+import math
 import json
 from pathlib import Path
 
@@ -12,6 +14,7 @@ TITLE={"medqa":"MedQA","aqua":"AQuA-RAT","arc":"ARC-Challenge",
        "mmlu_med":"MMLU Med","mmlu_math":"MMLU Math"}
 MODES={"all":"Standard","dropout":"Loop Dropout","pair":"Fixed Pair",
        "frozen":"Router / frozen experts","joint":"Router / joint"}
+PROBABILITY_CACHE={}
 
 
 def read(path):
@@ -34,6 +37,35 @@ def metadata(family,kind,variant,mode,step,tokens,labels,name):
                 input_tokens=tokens,answer_labels=labels,run=name)
 
 
+def mean_answer_probabilities(path, expected_sha, counts):
+    """Mean of per-question exp(-NLL), never exp(-mean NLL)."""
+    if expected_sha in PROBABILITY_CACHE:
+        cached=PROBABILITY_CACHE[expected_sha]
+        if {d:z["n"] for d,z in cached.items()}!=counts:
+            raise ValueError("Cached probability input count mismatch")
+        return cached
+    raw=path.read_bytes()
+    if hashlib.sha256(raw).hexdigest()!=expected_sha:
+        raise ValueError(f"Prediction checksum mismatch: {path}")
+    sums={}
+    for row in csv.DictReader(io.StringIO(raw.decode("utf-8"))):
+        values=sums.setdefault(row["dataset"],{"n":0,"choice":[0.0]*4,"full":[0.0]*4})
+        values["n"]+=1
+        for j in range(4):
+            for kind in ("choice","full"):
+                nll=float(row[f"l{j+1}_{kind}_nll"])
+                if not math.isfinite(nll) or nll<0:
+                    raise ValueError(f"Invalid NLL in {path}")
+                values[kind][j]+=math.exp(-nll)
+    if {d:z["n"] for d,z in sums.items()}!=counts:
+        raise ValueError(f"Prediction count differs: {path}")
+    for values in sums.values():
+        for kind in ("choice","full"):
+            values[kind]=[x/values["n"] for x in values[kind]]
+    PROBABILITY_CACHE[expected_sha]=sums
+    return sums
+
+
 def parse_mask_file(file,meta,rows,split):
     if not (file.parent/"predictions.csv").exists():
         return
@@ -42,6 +74,8 @@ def parse_mask_file(file,meta,rows,split):
         return
     spec=m["mask"]
     digest=sha(file)
+    probabilities=mean_answer_probabilities(file.parent/"predictions.csv",m["predictions_sha256"],
+                                             {d:z["n"] for d,z in m["datasets"].items()})
     for d,z in m["datasets"].items():
         for j in range(4):
             a=z["accuracy"][j]
@@ -50,7 +84,8 @@ def parse_mask_file(file,meta,rows,split):
             rows.append(dict(**meta,split=split,mask=spec["id"],loops=spec["loops"],
                 layers=spec["layers"],scale=spec["scale"],benchmark=d,exit=j+1,n=z["n"],
                 correct=z["correct"][j],accuracy=a,choice_nll=z["choice_nll"][j],
-                full_nll=z["full_nll"][j],source=str(file),metrics_sha256=digest,
+                full_nll=z["full_nll"][j],mean_choice_probability=probabilities[d]["choice"][j],
+                mean_full_probability=probabilities[d]["full"][j],source=str(file),metrics_sha256=digest,
                 predictions_sha256=m["predictions_sha256"],
                 batch_size=m.get("batch_profile",{}).get("max_batch_size",24),
                 reused_from=m.get("reused_from","")))
@@ -73,6 +108,9 @@ def main():
     p.add_argument("--out",type=Path,required=True)
     args=p.parse_args()
     args.out.mkdir(parents=True,exist_ok=True)
+    cache_path=args.out/"probability_cache.json"
+    if cache_path.exists():
+        PROBABILITY_CACHE.update(read(cache_path))
     test,dev,train,run_records,routes=[],[],[],[],[]
     selection=read(args.mask/"selection.json")
     old_counts=selection["pilot"]
@@ -182,7 +220,7 @@ def main():
                 row["loss_source"]=str(convergence)
     fields=["family","train_set","variant","method","run","checkpoint","input_tokens","answer_labels"]
     metric_fields=fields+["split","mask","loops","layers","scale","benchmark","exit","n","correct","accuracy",
-                          "choice_nll","full_nll","batch_size","source","metrics_sha256","predictions_sha256","reused_from","loss_source"]
+                          "choice_nll","full_nll","mean_choice_probability","mean_full_probability","batch_size","source","metrics_sha256","predictions_sha256","reused_from","loss_source"]
     write_csv(args.out/"test_metrics.csv",test,metric_fields)
     write_csv(args.out/"dev_metrics.csv",dev,metric_fields)
     write_csv(args.out/"training_runs.csv",run_records,fields+["status","source"])
@@ -206,34 +244,48 @@ def main():
                            for k,v in state["tasks"].items()})
     summary={"as_of_utc":now.isoformat(),"mask_status":compact_state(mask_state),"router_status":compact_state(router_state),
              "test_rows":len(test),"dev_rows":len(dev),"training_log_rows":len(train),
-             "routing_rows":len(routes),"selection":{k:v for k,v in selection.items() if k!="pilot" and k!="expanded"}}
+             "routing_rows":len(routes),"probability_test_rows":sum("mean_choice_probability" in x for x in test),"probability_dev_rows":sum("mean_choice_probability" in x for x in dev),"selection":{k:v for k,v in selection.items() if k!="pilot" and k!="expanded"}}
     (args.out/"snapshot.json").write_text(json.dumps(summary,indent=2)+"\n")
     # Generate one row per checkpoint / mask, four exit accuracies per benchmark.
     groups={}
+    probability_groups={}
     for row in test:
         key=(row["family"],row["train_set"],row["run"],row["checkpoint"],row["mask"],row["input_tokens"],row["answer_labels"])
         groups.setdefault(key,{})[(row["benchmark"],row["exit"])]=row["accuracy"]
+        probability_groups.setdefault(key,{})[(row["benchmark"],row["exit"])]=row.get("mean_choice_probability")
     lines=["# Срез экспериментов Ouro","",f"МСК {now.astimezone(dt.timezone(dt.timedelta(hours=3))):%d.%m.%Y %H:%M:%S}. Маски и роутеры ещё могут выполняться.",
         "",f"Основная очередь: {sum(x['status']=='done' for x in mask_state['tasks'].values())}/{mask_state['total']} задач. Роутеры: {sum(x['status']=='done' for x in router_state['tasks'].values())}/4.",
         "",f"Тестовые метрики: {len(test)} строк. Dev: {len(dev)} строк. Train log: {len(train)} строк.",
         "", "В каждой ячейке точности после выходов 1 / 2 / 3 / 4, в процентах. Пропуск означает отсутствующий замер на момент среза.",
         "Для frozen-router токены и метки в таблице описывают объём входов для обучения роутера; сами эксперты были обучены ранее.",
         "", "Pilot — по 1 111 уникальных вопросов MedQA, AQuA-RAT и ARC-Challenge. Expanded — исходные train плюс MedMCQA, GSM8K с числовыми вариантами, SciQ и OpenBookQA. Размер пула может превышать фактически использованный бюджет.",
-        "", "[Тестовые метрики](test_metrics.csv) · [Validation](dev_metrics.csv) · [Запуски и бюджеты](training_runs.csv) · [Пулы источников train](train_sources.csv) · [Train loss](train_logs.csv) · [Роутинг](routing.csv)."]
+        "", "[Средняя вероятность правильного ответа](probability.md) · [Тестовые метрики](test_metrics.csv) · [Validation](dev_metrics.csv) · [Запуски и бюджеты](training_runs.csv) · [Пулы источников train](train_sources.csv) · [Train loss](train_logs.csv) · [Роутинг](routing.csv)."]
     def cell(data,bench):
         values=[data.get((bench,i)) for i in range(1,5)]
         return " / ".join(f"{100*a:.2f}".replace(".",",") if a is not None else "—" for a in values)
-    for family,kind in (("base","none"),("lora","pilot"),("lora","expanded"),("router","pilot"),("router","expanded")):
-        lines+=["",f"## {family.capitalize()} · {kind}","",
-                "| Run / шаг | Маска | Токены | Ответы | "+" | ".join(TITLE[b] for b in BENCHMARKS)+" |",
-                "|---|---|---:|---:|---:|---:|---:|---:|---:|"]
-        entries=[(k,x) for k,x in groups.items() if k[:2]==(family,kind)]
-        for k,values in sorted(entries,key=lambda e:(e[0][2],int(e[0][3]),e[0][4])):
-            _,_,name,step,mask,tokens,labels=k
-            lines.append(f"| {name} / {step} | {mask} | {tokens} | {labels} | "+" | ".join(cell(values,b) for b in BENCHMARKS)+" |")
-        if not entries:
-            lines.append("| Ожидается | — | — | — | — | — | — | — | — |")
-    (args.out/"README.md").write_text("\n".join(lines)+"\n")
+    def render_tables(lines, values_by_group):
+        for family,kind in (("base","none"),("lora","pilot"),("lora","expanded"),("router","pilot"),("router","expanded")):
+            lines+=["",f"## {family.capitalize()} · {kind}","",
+                    "| Run / шаг | Маска | Токены | Ответы | "+" | ".join(TITLE[b] for b in BENCHMARKS)+" |",
+                    "|---|---|---:|---:|---:|---:|---:|---:|---:|"]
+            entries=[(k,x) for k,x in values_by_group.items() if k[:2]==(family,kind)]
+            for k,values in sorted(entries,key=lambda e:(e[0][2],int(e[0][3]),e[0][4])):
+                _,_,name,step,mask,tokens,labels=k
+                lines.append(f"| {name} / {step} | {mask} | {tokens} | {labels} | "+" | ".join(cell(values,b) for b in BENCHMARKS)+" |")
+            if not entries:
+                lines.append("| Ожидается | — | — | — | — | — | — | — | — |")
+        return lines
+    (args.out/"README.md").write_text("\n".join(render_tables(lines,groups))+"\n")
+    prob_intro=["# Средняя вероятность правильной буквы","",
+                f"МСК {now.astimezone(dt.timezone(dt.timedelta(hours=3))):%d.%m.%Y %H:%M:%S}.",
+                "", "В ячейках средние вероятности правильной буквы среди допустимых ответов после лупов 1 / 2 / 3 / 4, в процентах.",
+                "Для каждого вопроса вычисляется exp(-choice NLL), затем среднее по вопросам. В CSV также присутствуют вероятности по полному словарю.",
+                "Пропуски означают отсутствие per-item NLL или ещё не завершённый замер. Из одного среднего NLL восстановить среднюю вероятность нельзя.",
+                "", "[Accuracy](README.md) · [Все тестовые метрики](test_metrics.csv) · [Validation](dev_metrics.csv)."]
+    (args.out/"probability.md").write_text("\n".join(render_tables(prob_intro,probability_groups))+"\n")
+    cache_pending=cache_path.with_suffix(".tmp")
+    cache_pending.write_text(json.dumps(PROBABILITY_CACHE,separators=(",",":"))+"\n")
+    cache_pending.replace(cache_path)
     print(json.dumps({k:v for k,v in summary.items() if k.endswith("_rows")},ensure_ascii=False),flush=True)
 
 
