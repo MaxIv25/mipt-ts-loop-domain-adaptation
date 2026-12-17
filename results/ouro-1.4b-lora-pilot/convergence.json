@@ -1,0 +1,220 @@
+{
+  "protocol": "Full-vocabulary cross-entropy of the one gold answer token at exit 4. Accuracy restricted to valid answer tokens. Fixed validation sets.",
+  "training_revision": "93008178ae5ed9fa8273197341ddef344a432f36",
+  "evaluation_code_sha256": "0a28db7b1a117697f6138cd3c751fc1d1798b3d1768ca158df192f63a3bd46fa",
+  "config_sha256": "5cc2611ad71fa1cacd64d5a72b971b637fa158e61c6acde4fdfb63e1b68b5339",
+  "baseline_sha256": "d81afe9f672e0bad4aabae43329e3e4a993992e46c998f0097a7f5a40e26c12d",
+  "torch": "2.10.0+cu128",
+  "gpu": "NVIDIA H200",
+  "base": {
+    "medqa": {
+      "n": 1272,
+      "correct": 499,
+      "accuracy": 0.3922955974842767,
+      "loss": 1.877074436571613
+    },
+    "aqua": {
+      "n": 254,
+      "correct": 102,
+      "accuracy": 0.4015748031496063,
+      "loss": 1.918776932663805
+    },
+    "arc": {
+      "n": 299,
+      "correct": 253,
+      "accuracy": 0.8461538461538461,
+      "loss": 0.7936047518931105
+    }
+  },
+  "variants": {
+    "medqa": [
+      {
+        "epoch": 1,
+        "checkpoint_sha256": "1ec987fb276bb29b3d9be4a812b9b791d80ae7dd49961c0b5a084fcbd070d605",
+        "dev": {
+          "medqa": {
+            "n": 1272,
+            "correct": 603,
+            "accuracy": 0.4740566037735849,
+            "loss": 1.3017082079401556
+          }
+        }
+      },
+      {
+        "epoch": 2,
+        "checkpoint_sha256": "acecba0102f339f4a2039ac49c9b1313a3e612cb077dbdfcfa4dc7876086c537",
+        "dev": {
+          "medqa": {
+            "n": 1272,
+            "correct": 607,
+            "accuracy": 0.4772012578616352,
+            "loss": 1.3410481401959304
+          }
+        }
+      },
+      {
+        "epoch": 3,
+        "checkpoint_sha256": "2f06df0a329fedda34e31a7db87660141e75ffc3af9ac73b71452ea40b5eb736",
+        "dev": {
+          "medqa": {
+            "n": 1272,
+            "correct": 596,
+            "accuracy": 0.46855345911949686,
+            "loss": 1.5387220840034246
+          }
+        }
+      }
+    ],
+    "aqua": [
+      {
+        "epoch": 1,
+        "checkpoint_sha256": "fb85c20cf0463a7ead6dd3aa650ace42863a545ec19751e9bd16c2e19762e9f6",
+        "dev": {
+          "aqua": {
+            "n": 254,
+            "correct": 120,
+            "accuracy": 0.47244094488188976,
+            "loss": 1.2614696157260203
+          }
+        }
+      },
+      {
+        "epoch": 2,
+        "checkpoint_sha256": "06c8f414acea263db1b3d9387e73973d07c6b96420ee28248ae21d6d847a5908",
+        "dev": {
+          "aqua": {
+            "n": 254,
+            "correct": 116,
+            "accuracy": 0.4566929133858268,
+            "loss": 1.282582635954609
+          }
+        }
+      },
+      {
+        "epoch": 3,
+        "checkpoint_sha256": "097b8f1b7203bb975250129f95f29e3920d42773f65b76332927b36f9edb8545",
+        "dev": {
+          "aqua": {
+            "n": 254,
+            "correct": 124,
+            "accuracy": 0.4881889763779528,
+            "loss": 1.446842171075776
+          }
+        }
+      }
+    ],
+    "arc": [
+      {
+        "epoch": 1,
+        "checkpoint_sha256": "8b44c52e1cd5abffc6b4f7f115d11589f7a8a352f7b96c8d04dbe154ccdb5272",
+        "dev": {
+          "arc": {
+            "n": 299,
+            "correct": 266,
+            "accuracy": 0.8896321070234113,
+            "loss": 0.28506157151034045
+          }
+        }
+      },
+      {
+        "epoch": 2,
+        "checkpoint_sha256": "ab1079a37c83fe5ecc81c87b0c23a05ae73f64f22d76c41dc752ee16634d0bd5",
+        "dev": {
+          "arc": {
+            "n": 299,
+            "correct": 267,
+            "accuracy": 0.8929765886287625,
+            "loss": 0.36101036486418353
+          }
+        }
+      },
+      {
+        "epoch": 3,
+        "checkpoint_sha256": "888d1bf4f97753e97c145e4e1bf60cb1fe21c72b96429e806bddf7442fd15fc0",
+        "dev": {
+          "arc": {
+            "n": 299,
+            "correct": 267,
+            "accuracy": 0.8929765886287625,
+            "loss": 0.43130236126507404
+          }
+        }
+      }
+    ],
+    "mixed": [
+      {
+        "epoch": 1,
+        "checkpoint_sha256": "1aeb76bdb1a649b080c2bd5c942b0b0e38f22f69314f28d4dd279d30bce31c7f",
+        "dev": {
+          "medqa": {
+            "n": 1272,
+            "correct": 615,
+            "accuracy": 0.4834905660377358,
+            "loss": 1.2987867106431685
+          },
+          "aqua": {
+            "n": 254,
+            "correct": 120,
+            "accuracy": 0.47244094488188976,
+            "loss": 1.3056161159605493
+          },
+          "arc": {
+            "n": 299,
+            "correct": 262,
+            "accuracy": 0.8762541806020067,
+            "loss": 0.36401883156403253
+          }
+        }
+      },
+      {
+        "epoch": 2,
+        "checkpoint_sha256": "8d28c7c617837349371c65fc9d62234b7f606f43c31203a3b2e3c7f39b1a8d1c",
+        "dev": {
+          "medqa": {
+            "n": 1272,
+            "correct": 622,
+            "accuracy": 0.4889937106918239,
+            "loss": 1.2695359381489784
+          },
+          "aqua": {
+            "n": 254,
+            "correct": 124,
+            "accuracy": 0.4881889763779528,
+            "loss": 1.2325931308776374
+          },
+          "arc": {
+            "n": 299,
+            "correct": 268,
+            "accuracy": 0.8963210702341137,
+            "loss": 0.30069840452742813
+          }
+        }
+      },
+      {
+        "epoch": 3,
+        "checkpoint_sha256": "8e9d3f0a58e7d21c967a66798ecdd6248ccbad63928ecac87ff1f522927b2b64",
+        "dev": {
+          "medqa": {
+            "n": 1272,
+            "correct": 596,
+            "accuracy": 0.46855345911949686,
+            "loss": 1.4868000933209304
+          },
+          "aqua": {
+            "n": 254,
+            "correct": 123,
+            "accuracy": 0.484251968503937,
+            "loss": 1.3622291745163324
+          },
+          "arc": {
+            "n": 299,
+            "correct": 265,
+            "accuracy": 0.8862876254180602,
+            "loss": 0.4064565855125121
+          }
+        }
+      }
+    ]
+  },
+  "elapsed_seconds": 92.56
+}
