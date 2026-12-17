@@ -307,14 +307,17 @@ def evaluate(args,cfg,base,model_dir,encode):
     expected={"0000":{d:v["correct"] for d,v in baseline_results["datasets"].items()}}
     scope_path=args.study/"evaluation-scope.json"
     policy=json.loads(scope_path.read_text()) if scope_path.exists() else {"scope":"full"}
-    if policy["scope"] not in ("full","loops"):
+    if policy["scope"] not in ("full","loops","four"):
         raise ValueError("Unexpected evaluation scope")
-    loop_only=policy["scope"]=="loops"
-    full=mask_specs("core" if loop_only else "full",dropout=args.mode=="dropout")
+    loop_only=policy["scope"] in ("loops","four")
+    four_only=policy["scope"]=="four"
+    full=mask_specs("core" if loop_only else "full",dropout=args.mode=="dropout" and not four_only)
     core_ids={"1111","0000","1100","0011"}
+    if four_only:
+        full=[spec for spec in full if spec["id"] in core_ids]
     if not loop_only:
         core_ids.update(("layers_1_8","layers_17_24"))
-    if args.mode=="dropout":
+    if args.mode=="dropout" and not four_only:
         core_ids.update(("1100_x2","0011_x2"))
     evaluation_provenance=dict(evaluation_scope=policy,
               evaluation_code_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest())
