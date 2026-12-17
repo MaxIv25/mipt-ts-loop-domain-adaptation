@@ -5,7 +5,6 @@ import hashlib
 import json
 import random
 import re
-import subprocess
 from pathlib import Path
 
 import torch
@@ -192,6 +191,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, default=Path("runs/geometry-study"))
     parser.add_argument("--snapshot", required=True)
+    parser.add_argument("--revision", required=True)
     parser.add_argument("--pilot", type=Path, default=Path("runs/lora-pilot"))
     parser.add_argument("--study", type=Path, default=Path("runs/mask-study"))
     parser.add_argument("--routers", type=Path, default=Path("runs/router-study"))
@@ -210,7 +210,8 @@ def main():
     (args.root / "hidden").mkdir(exist_ok=True)
     manifest = dict(models=entries, missing=missing, probes=probes, seed=cfg["seed"],
                     rank=cfg["rank"], scale=cfg["alpha"]/cfg["rank"], base_snapshot=str(model_dir),
-                    revision=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+                    revision=args.revision,
+                    code_sha256={name: sha256(Path(name)) for name in ("geometry_capture.py", "geometry_weights.py", "geometry_hidden.py", "geometry_plots.py", "queue_geometry_study.py")},
                     torch=torch.__version__, gpu=torch.cuda.get_device_name(),
                     batch_size=args.batch_size, token_budget=args.token_budget,
                     baseline_sha256=sha256(Path("baseline.json")), expanded_data_sha256=sha256(Path("expanded_data.json")),

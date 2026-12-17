@@ -72,7 +72,7 @@
 
 В существующем выделении GPU:
 
-    python queue_geometry_study.py --snapshot /path/to/pinned/Ouro-1.4B --deadline 2026-12-18T13:00:00+03:00
+    python queue_geometry_study.py --snapshot /path/to/pinned/Ouro-1.4B --revision <code-commit> --deadline 2026-12-18T13:00:00+03:00
 
 Очередь ждёт терминальных состояний mask-study и router-study. Порядок:
 capture → weights/functional → hidden/PCA/linear transfer → plots.

@@ -16,6 +16,7 @@ TERMINAL = {"complete", "complete_with_failures", "attention", "deadline"}
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--snapshot", required=True)
+    parser.add_argument("--revision", required=True)
     parser.add_argument("--root", type=Path, default=Path("runs/geometry-study"))
     parser.add_argument("--deadline", required=True)
     args = parser.parse_args()
@@ -24,7 +25,7 @@ def main():
     args.root.mkdir(parents=True, exist_ok=True)
     state_path = args.root / "queue-state.json"
     state = dict(status="waiting_for_studies", job=job, started=time.time(),
-                 revision=subprocess.check_output(["git", "rev-parse", "HEAD"], text=True).strip(),
+                 revision=args.revision,
                  stages={}, dependencies={})
     if state_path.exists():
         previous = json.loads(state_path.read_text())
@@ -51,7 +52,7 @@ def main():
         return
 
     stages = [
-        ("capture", ["geometry_capture.py", "--snapshot", args.snapshot]),
+        ("capture", ["geometry_capture.py", "--snapshot", args.snapshot, "--revision", args.revision]),
         ("weights", ["geometry_weights.py"]),
         ("hidden", ["geometry_hidden.py"]),
         ("plots", ["geometry_plots.py"]),
