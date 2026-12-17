@@ -1,0 +1,241 @@
+{
+  "as_of_utc": "2026-12-17T21:07:25.949640+00:00",
+  "mask_status": {
+    "status": "running",
+    "current": "expanded-medqa-pair-quick",
+    "revision": "2952a246674a14befdcf6d58f643441bf1b1d162",
+    "total": 96,
+    "tasks": {
+      "old-mixed-e2-quick": {
+        "status": "done",
+        "elapsed": 156.7,
+        "exit": 0
+      },
+      "old-medqa-e1-quick": {
+        "status": "done",
+        "elapsed": 156.28,
+        "exit": 0
+      },
+      "old-aqua-e1-quick": {
+        "status": "done",
+        "elapsed": 155.17,
+        "exit": 0
+      },
+      "old-arc-e1-quick": {
+        "status": "done",
+        "elapsed": 158.47,
+        "exit": 0
+      },
+      "pilot-mixed-all-train": {
+        "status": "done",
+        "elapsed": 283.2,
+        "exit": 0
+      },
+      "pilot-mixed-all-quick": {
+        "status": "done",
+        "elapsed": 159.88,
+        "exit": 0
+      },
+      "pilot-medqa-dropout-train": {
+        "status": "done",
+        "elapsed": 151.86,
+        "exit": 0
+      },
+      "pilot-medqa-dropout-quick": {
+        "status": "done",
+        "elapsed": 201.42,
+        "exit": 0
+      },
+      "pilot-aqua-dropout-train": {
+        "status": "done",
+        "elapsed": 73.46,
+        "exit": 0
+      },
+      "pilot-aqua-dropout-quick": {
+        "status": "done",
+        "elapsed": 205.3,
+        "exit": 0
+      },
+      "pilot-arc-dropout-train": {
+        "status": "done",
+        "elapsed": 67.84,
+        "exit": 0
+      },
+      "pilot-arc-dropout-quick": {
+        "status": "done",
+        "elapsed": 202.26,
+        "exit": 0
+      },
+      "pilot-mixed-dropout-train": {
+        "status": "done",
+        "elapsed": 282.7,
+        "exit": 0
+      },
+      "pilot-mixed-dropout-quick": {
+        "status": "done",
+        "elapsed": 202.65,
+        "exit": 0
+      },
+      "pilot-medqa-pair-train": {
+        "status": "done",
+        "elapsed": 217.04,
+        "exit": 0
+      },
+      "pilot-medqa-pair-quick": {
+        "status": "done",
+        "elapsed": 152.93,
+        "exit": 0
+      },
+      "pilot-aqua-pair-train": {
+        "status": "done",
+        "elapsed": 74.96,
+        "exit": 0
+      },
+      "pilot-aqua-pair-quick": {
+        "status": "done",
+        "elapsed": 105.66,
+        "exit": 0
+      },
+      "pilot-arc-pair-train": {
+        "status": "done",
+        "elapsed": 76.15,
+        "exit": 0
+      },
+      "pilot-arc-pair-quick": {
+        "status": "done",
+        "elapsed": 106.01,
+        "exit": 0
+      },
+      "pilot-mixed-pair-train": {
+        "status": "done",
+        "elapsed": 485.02,
+        "exit": 0
+      },
+      "pilot-mixed-pair-quick": {
+        "status": "done",
+        "elapsed": 107.52,
+        "exit": 0
+      },
+      "expanded-medqa-all-train": {
+        "status": "done",
+        "elapsed": 187.3,
+        "exit": 0
+      },
+      "expanded-medqa-all-quick": {
+        "status": "done",
+        "elapsed": 105.4,
+        "exit": 0
+      },
+      "expanded-aqua-all-train": {
+        "status": "done",
+        "elapsed": 143.3,
+        "exit": 0
+      },
+      "expanded-aqua-all-quick": {
+        "status": "done",
+        "elapsed": 156.5,
+        "exit": 0
+      },
+      "expanded-arc-all-train": {
+        "status": "done",
+        "elapsed": 350.72,
+        "exit": 0
+      },
+      "expanded-arc-all-quick": {
+        "status": "done",
+        "elapsed": 122.56,
+        "exit": 0
+      },
+      "expanded-mixed-all-train": {
+        "status": "done",
+        "elapsed": 302.25,
+        "exit": 0
+      },
+      "expanded-mixed-all-quick": {
+        "status": "done",
+        "elapsed": 147.93,
+        "exit": 0
+      },
+      "expanded-medqa-dropout-train": {
+        "status": "done",
+        "elapsed": 214.49,
+        "exit": 0
+      },
+      "expanded-medqa-dropout-quick": {
+        "status": "done",
+        "elapsed": 162.3,
+        "exit": 0
+      },
+      "expanded-aqua-dropout-train": {
+        "status": "done",
+        "elapsed": 308.86,
+        "exit": 0
+      },
+      "expanded-aqua-dropout-quick": {
+        "status": "done",
+        "elapsed": 91.89,
+        "exit": 0
+      },
+      "expanded-arc-dropout-train": {
+        "status": "done",
+        "elapsed": 265.11,
+        "exit": 0
+      },
+      "expanded-arc-dropout-quick": {
+        "status": "done",
+        "elapsed": 91.59,
+        "exit": 0
+      },
+      "expanded-mixed-dropout-train": {
+        "status": "done",
+        "elapsed": 319.73,
+        "exit": 0
+      },
+      "expanded-mixed-dropout-quick": {
+        "status": "done",
+        "elapsed": 95.31,
+        "exit": 0
+      },
+      "expanded-medqa-pair-train": {
+        "status": "done",
+        "elapsed": 286.01,
+        "exit": 0
+      },
+      "expanded-medqa-pair-quick": {
+        "status": "running"
+      }
+    }
+  },
+  "router_status": {
+    "status": "running",
+    "current": "expanded-joint",
+    "revision": "a9aa4737036520c4c8a25ddef676b73aab1dfdab",
+    "total": 4,
+    "tasks": {
+      "pilot-frozen": {
+        "status": "done",
+        "elapsed": 416.24,
+        "exit": 0
+      },
+      "pilot-joint": {
+        "status": "done",
+        "elapsed": 1135.69,
+        "exit": 0
+      },
+      "expanded-joint": {
+        "status": "running"
+      }
+    }
+  },
+  "test_rows": 2708,
+  "dev_rows": 936,
+  "training_log_rows": 590,
+  "routing_rows": 75,
+  "selection": {
+    "mmlu": {
+      "mmlu_med": 710,
+      "mmlu_math": 1064
+    },
+    "expanded_budget": 720000
+  }
+}

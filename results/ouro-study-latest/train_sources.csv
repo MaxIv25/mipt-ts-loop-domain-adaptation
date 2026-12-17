@@ -1,0 +1,11 @@
+train_set,domain,source,raw,selected,tokens,removed
+pilot,medqa,medqa,10178,1111,248868,{}
+pilot,aqua,aqua,97467,1111,98126,"{""exact_duplicate_or_eval_overlap"": 13}"
+pilot,arc,arc,1119,1111,72490,"{""exact_duplicate_or_eval_overlap"": 8}"
+expanded,medqa,medqa,10178,4024,896175,"{""duplicate_options"": 1}"
+expanded,medqa,medmcqa,182822,4023,204000,"{""invalid_or_unsupported"": 2099, ""duplicate_options"": 20, ""exact_duplicate_or_eval_overlap"": 36}"
+expanded,aqua,aqua,97467,6004,523715,"{""duplicate_options"": 105, ""exact_duplicate_or_eval_overlap"": 263}"
+expanded,aqua,gsm8k,7473,6003,576409,{}
+expanded,arc,arc,1119,1109,72317,"{""exact_duplicate_or_eval_overlap"": 8, ""duplicate_options"": 2}"
+expanded,arc,sciq,11679,11570,455105,"{""duplicate_options"": 36, ""exact_duplicate_or_eval_overlap"": 73}"
+expanded,arc,openbookqa,4957,4821,197829,"{""exact_duplicate_or_eval_overlap"": 133, ""duplicate_options"": 3}"
