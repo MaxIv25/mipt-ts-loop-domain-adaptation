@@ -1,0 +1,27 @@
+{
+  "medqa": {
+    "medqa": 1265,
+    "aqua": 8,
+    "arc": 0
+  },
+  "aqua": {
+    "medqa": 0,
+    "aqua": 254,
+    "arc": 0
+  },
+  "arc": {
+    "medqa": 16,
+    "aqua": 76,
+    "arc": 1080
+  },
+  "mmlu_med": {
+    "medqa": 434,
+    "aqua": 58,
+    "arc": 218
+  },
+  "mmlu_math": {
+    "medqa": 34,
+    "aqua": 943,
+    "arc": 87
+  }
+}

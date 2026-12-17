@@ -1,0 +1,52 @@
+{
+  "kind": "pilot",
+  "mode": "frozen",
+  "seed": 2026,
+  "revision": "a9aa4737036520c4c8a25ddef676b73aab1dfdab",
+  "experts": {
+    "medqa": {
+      "path": "training/pilot-medqa-dropout/step-0105.safetensors",
+      "sha256": "1f444b367af1003cd48ddfef75630cca280fb39ffd50c3f6a93c315c7f39fda1",
+      "tokens": 746604,
+      "labels": 3333
+    },
+    "aqua": {
+      "path": "training/pilot-aqua-dropout/step-0105.safetensors",
+      "sha256": "88e3b4958f150ab6cdef399759d047b619bab824a9c85a2f78b65450e88c6a2c",
+      "tokens": 294378,
+      "labels": 3333
+    },
+    "arc": {
+      "path": "training/pilot-arc-dropout/step-0105.safetensors",
+      "sha256": "369fe344ef8ff36cfcddb2f8c1c29bb49b1554d51b8ca65f272fdd08d7111f83",
+      "tokens": 217470,
+      "labels": 3333
+    }
+  },
+  "rank": 16,
+  "targets": [
+    {
+      "step": 186,
+      "tokens": 746925,
+      "labels": 5925,
+      "markers": [
+        "t746604"
+      ]
+    },
+    {
+      "step": 315,
+      "tokens": 1258452,
+      "labels": 9999,
+      "markers": [
+        "final"
+      ]
+    }
+  ],
+  "total_steps": 315,
+  "domain_aux": null,
+  "teacher_temperature": 0.5,
+  "pool_sha256": "8c53fc31ab6f1df62ca76ac298d82d32c47005aa8f163787c1122a6f60ac5838",
+  "router_lr": 0.0003,
+  "expert_lr": null,
+  "dropout": null
+}
