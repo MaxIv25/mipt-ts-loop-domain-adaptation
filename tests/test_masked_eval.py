@@ -7,7 +7,7 @@ from pathlib import Path
 
 from masked_eval import (
     ROW_FIELDS, _check_expected, _dataset_fingerprints, _file_sha256, _resume,
-    _summaries, _validate_mask, mask_specs,
+    _summaries, _validate_mask, mask_specs, _reuse_base_prediction,
 )
 from mcq import EXITS, Question
 
@@ -58,6 +58,31 @@ class MaskedEvaluationTest(unittest.TestCase):
         _check_expected("1111", {"example": m}, {"1111": {"example": [1]*4}})
         with self.assertRaises(ValueError):
             _check_expected("1111", {"example": m}, {"1111": {"example": [0]*4}})
+
+    def test_reuse_base_checks_exact_input_and_checksum(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp)
+            source=root/"source"
+            destination=root/"destination"
+            source.mkdir()
+            destination.mkdir()
+            spec=next(m for m in mask_specs("core") if m["id"]=="0000")
+            predictions=source/"predictions.csv"
+            with predictions.open("w",newline="") as f:
+                writer=csv.DictWriter(f,ROW_FIELDS)
+                writer.writeheader()
+                writer.writerows(self.rows)
+            result=dict(mask=spec,data=self.fingerprints,
+                        datasets=_summaries(self.rows,self.refs),
+                        predictions_sha256=_file_sha256(predictions),elapsed_seconds=20.0)
+            (source/"metrics.json").write_text(json.dumps(result))
+            copied=_reuse_base_prediction(source,destination,spec,self.fingerprints,self.refs,None)
+            self.assertEqual(copied["datasets"],result["datasets"])
+            self.assertEqual(copied["reused_from"],str(source))
+            self.assertEqual(_resume(destination,spec,self.fingerprints,self.refs,None),copied)
+            bad_fingerprints={"example":{"n":2,"sha256":"other"}}
+            self.assertIsNone(_reuse_base_prediction(source,destination,spec,bad_fingerprints,self.refs,None))
+            self.assertIsNone(_reuse_base_prediction(source,destination,self.spec,self.fingerprints,self.refs,None))
 
     def test_resume_requires_matching_data_and_csv_checksum(self):
         with tempfile.TemporaryDirectory() as temp:

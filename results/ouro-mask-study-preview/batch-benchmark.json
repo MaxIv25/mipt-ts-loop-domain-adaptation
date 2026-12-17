@@ -1,0 +1,284 @@
+{
+  "records": [
+    {
+      "mask": "1111",
+      "batch_size": 24,
+      "budget": 6144,
+      "n": 4473,
+      "changed_examples": 0,
+      "changed_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "correct_delta": {
+        "medqa": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "aqua": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "arc": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_med": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_math": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max_batch": 24,
+      "max_padded_tokens": 6144,
+      "mean_absolute_nll_diff": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "max_nll_diff": 0.0,
+      "seconds": 51.15,
+      "peak_mib": 3152.1
+    },
+    {
+      "mask": "1111",
+      "batch_size": 1024,
+      "budget": 65536,
+      "n": 4473,
+      "changed_examples": 0,
+      "changed_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "correct_delta": {
+        "medqa": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "aqua": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "arc": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_med": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_math": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max_batch": 845,
+      "max_padded_tokens": 65487,
+      "mean_absolute_nll_diff": [
+        5.8228927465618365e-06,
+        1.4750077477669838e-05,
+        1.7909376833920188e-08,
+        1.8638544319301225e-06
+      ],
+      "max_nll_diff": 0.06597137451171875,
+      "seconds": 29.0,
+      "peak_mib": 6702.1
+    },
+    {
+      "mask": "1111",
+      "batch_size": 1024,
+      "budget": 131072,
+      "n": 4473,
+      "changed_examples": 0,
+      "changed_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "correct_delta": {
+        "medqa": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "aqua": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "arc": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_med": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_math": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max_batch": 1024,
+      "max_padded_tokens": 130968,
+      "mean_absolute_nll_diff": [
+        5.822466332827695e-06,
+        1.4750077477669838e-05,
+        1.7909376833920188e-08,
+        1.8642808456642633e-06
+      ],
+      "max_nll_diff": 0.06597137451171875,
+      "seconds": 34.09,
+      "peak_mib": 10613.4
+    },
+    {
+      "mask": "0000",
+      "batch_size": 1024,
+      "budget": 65536,
+      "n": 4473,
+      "changed_examples": 0,
+      "changed_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "correct_delta": {
+        "medqa": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "aqua": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "arc": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_med": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_math": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max_batch": 845,
+      "max_padded_tokens": 65487,
+      "mean_absolute_nll_diff": [
+        9.058946574957558e-06,
+        2.2463262307678536e-05,
+        1.0306419954186927e-05,
+        1.5077136811755953e-05
+      ],
+      "max_nll_diff": 0.10047245025634766,
+      "seconds": 27.4,
+      "peak_mib": 6702.1
+    },
+    {
+      "mask": "0000",
+      "batch_size": 1024,
+      "budget": 131072,
+      "n": 4473,
+      "changed_examples": 0,
+      "changed_exits": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "correct_delta": {
+        "medqa": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "aqua": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "arc": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_med": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "mmlu_math": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "max_batch": 1024,
+      "max_padded_tokens": 130968,
+      "mean_absolute_nll_diff": [
+        9.059159781824628e-06,
+        2.2463688721412676e-05,
+        1.0306846367921068e-05,
+        1.5077136811755953e-05
+      ],
+      "max_nll_diff": 0.10047245025634766,
+      "seconds": 32.31,
+      "peak_mib": 10613.4
+    }
+  ]
+}
