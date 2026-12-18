@@ -1,0 +1,19 @@
+{
+  "source_manifest_sha256": "7e2b543d832c19393223b416ff60e4382252cdb387e32aea9a421a9f6fb80d05",
+  "readout_manifest_sha256": "961f3b6d419371ff07e1d483cd313a08afc7fce04ab55c5152d93f58761f798b",
+  "code_sha256": "af6ebb24d8a5109f442bd10204ee92096668209b02dabe7df2898008c373fe5a",
+  "fingerprint": "a548e5dbfee2be59de12d536efc0ac9dc3ddf8ef2b131d3d2ab568f8e344e3dd",
+  "probe_count": 4473,
+  "maps": [
+    "logits_affine",
+    "hidden_to_logits",
+    "hidden_to_logits_target_dev"
+  ],
+  "penalties": [
+    0.001,
+    0.01,
+    0.1,
+    1.0
+  ],
+  "note": "Match target teacher letter-logit shifts via affine regression, with dev-only penalty selection. Apply rank-at-most-five minimum-norm hidden correction before frozen head, no answer labels."
+}

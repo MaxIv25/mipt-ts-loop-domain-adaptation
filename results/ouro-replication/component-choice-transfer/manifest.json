@@ -1,0 +1,19 @@
+{
+  "source_manifest_sha256": "7e2b543d832c19393223b416ff60e4382252cdb387e32aea9a421a9f6fb80d05",
+  "readout_manifest_sha256": "961f3b6d419371ff07e1d483cd313a08afc7fce04ab55c5152d93f58761f798b",
+  "code_sha256": "3bde630e2eb6bd5cd2d9353ea819a444db496e86116c34c60e0909bc4d416f7a",
+  "fingerprint": "a548e5dbfee2be59de12d536efc0ac9dc3ddf8ef2b131d3d2ab568f8e344e3dd",
+  "probe_count": 4473,
+  "maps": [
+    "teacher_kl_hidden",
+    "teacher_kl_logits",
+    "supervised_target_dev"
+  ],
+  "penalties": [
+    0.01,
+    0.1,
+    1.0
+  ],
+  "candidate_steps": 120,
+  "note": "Train additive linear shift on 5 logits with masked teacher-distribution CE (equivalent to teacher KL) or supervised gold CE, selecting penalty and step on dev validation. Residual shift centered over five letters, mapped into frozen head row space; no full test labels used."
+}

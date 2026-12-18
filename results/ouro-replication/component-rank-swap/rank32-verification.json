@@ -1,0 +1,7682 @@
+[
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.974431305731052e-07
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.337475071977906e-10
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.777387236336693e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.4660391223795273e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.973738808646601e-10
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2173091978873174e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.099072275527305e-10
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3995666847677057e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.7084645365095241e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.929937486546464e-10
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.950734795919118e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.699942615126744e-06
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.9048005950317304e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.5100126138942755e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.099411228722147e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.9474304647992824e-05
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.992762370730318e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.5216601736978141e-06
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8165152188276412e-06
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.1202802975562864e-06
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.477309959229682e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.987368186684435e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.845873757293063e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4148427049387458e-07
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.1727480892529414e-08
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.837933901240653e-07
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.240644862514188e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1948695866070835e-08
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.104537191078176e-07
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.7782420253252837e-09
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1583627002043073e-07
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.516444365835873e-07
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.569452533020879e-08
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0937850807024585e-05
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.872870418282105e-08
+  },
+  {
+    "model": "expanded-aqua-all",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2093425406090041e-06
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.7597700513748435e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.093086659828771e-06
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.365322406473808e-10
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.450118996577544e-10
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3243448427291415e-05
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6769509669778415e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.6539355157950695e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.3501992241381497e-05
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.901469756266266e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.99544586094214e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.4323718594843058e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.5627122929018356e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.61258074494431e-06
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.560019234881805e-05
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4650385349312955e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.192998673795522e-08
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.569211476373013e-08
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6989159919433838e-06
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4439393680731882e-08
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.43327027329887e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.6846154233559645e-08
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.76778712291226e-08
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4109397664663348e-06
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.882909296488052e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.8203725244146938e-08
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1724949899871717e-08
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.278445043746302e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.3512685384807774e-07
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.422055441936749e-09
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.224399163810233e-10
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.61306609922785e-06
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.217522990123234e-06
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.075078948087338e-08
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.8855407792934855e-06
+  },
+  {
+    "model": "expanded-aqua-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.790316241774171e-05
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.286287723556434e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.15428294594966e-10
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4285121419099767e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.629118197767127e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.7286241086554863e-05
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.256616085804524e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.988948642039361e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.115374403401155e-06
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5986778012511138e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.438246077789529e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.456197902626748e-06
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.30141338314938e-06
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.2108500020177075e-10
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.040146938168789e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.875026130146125e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.4008742380328165e-06
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.254109145651057e-10
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.895874982149053e-10
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.36193645039873e-10
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.383140792486474e-06
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.650721602272867e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.680880431681913e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.4933531895274825e-10
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.4602468391837773e-06
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3014723604376499e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0447865048668348e-06
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.015594161546396e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4549552534992571e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4195641417913407e-07
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.6191187052493348e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.853028341354147e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.418420532752542e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.25371636300531e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.06384712045471e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.991107489492718e-05
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3156168926498069e-07
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.449163844480239e-09
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.9300586628911987e-08
+  },
+  {
+    "model": "expanded-aqua-dropout",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.831851946856091e-09
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.4741882709289342e-09
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.8044906313094984e-06
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.170756744941272e-07
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.606766493419627e-10
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.345502733846487e-09
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.903161972460765e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.1849411169228006e-11
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.04884245522419e-10
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6181341822019135e-09
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.682280201924073e-10
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.575290229486995e-10
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.803642790676463e-09
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.8788232081234923e-09
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5592857560697837e-09
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1610301609010776e-09
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.745221598689291e-06
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.6731498403709253e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.274221242408835e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0187841334441394e-07
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.390946526875659e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.9446198317313312e-06
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.550157512554613e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.54002020131517e-07
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.108195476141944e-09
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.560169831162696e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.4940828680097837e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.9193168403264238e-05
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.083486464054545e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.471518093487667e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.684216602437232e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8225268847427145e-06
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.819384950336623e-06
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2617625388955389e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.8767533716278493e-07
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.7279679132009562e-08
+  },
+  {
+    "model": "expanded-aqua-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.491902660665794e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.5371668654905477e-10
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2032928623506578e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.908155144649044e-07
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0238852355404227e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2513996450191911e-08
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0602147701099796e-05
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.7481948938756773e-09
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.058797659605261e-11
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.6482216419765336e-10
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6935951700269847e-05
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.736741637285547e-10
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.658488226394475e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6556054305283396e-09
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.4742321786704906e-11
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2158066803324985e-08
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.388669387509701e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.276644628207425e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4978987375457997e-07
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.050590786397468e-09
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.6613544978904002e-09
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.52702375691527e-09
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.816208856201932e-08
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.022931364367933e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2922445216112521e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.180842728101041e-08
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": -0.0008532423208190698,
+    "mean_full_probability": -3.523922574966143e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2875702761205865e-06
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.064594826327152e-09
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.7993307116780386e-09
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.779548063409521e-09
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.810586090777999e-08
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.1132644467680706e-08
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.105437709703061e-07
+  },
+  {
+    "model": "expanded-aqua-pair",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6755405664037326e-06
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.926043102784547e-09
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.082351961618105e-06
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.1430785480957013e-06
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1390872406712447e-09
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.67322883116006e-10
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.738957890663812e-10
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.552797359229203e-09
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.099905722057315e-09
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.110490625183985e-07
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.3060330900094286e-05
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.720606541918642e-10
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.458321712861533e-09
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0172600927005337e-05
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.805492393953557e-09
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.1306948736496985e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0618226443659395e-05
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.913128596739647e-07
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.749745862061891e-06
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4959302269135222e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.720342421440151e-09
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.02941606575191e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.856646388499811e-09
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.5093154677221534e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.5368980249851347e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.918667939000308e-07
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.6845159817323605e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3110961624707151e-07
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.52045958601299e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2297284844864365e-06
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.4918098351942604e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.246064678307796e-09
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.109298430363893e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.82629549605862e-08
+  },
+  {
+    "model": "expanded-aqua-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.024208210524517e-06
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1516294502245117e-05
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.276092591126712e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.392221056916725e-07
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.8319903927199732e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.7063590429522435e-08
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0597578925519713e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.278113944853004e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.436899209674493e-08
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8282712010986302e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.060956592168765e-08
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.321342202904475e-07
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.690414640544759e-10
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8024495229695958e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.7066945368071629e-06
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.3947798244439156e-08
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.910077037820429e-10
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.6305462769735684e-08
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.362387114655643e-07
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.1853642789549923e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.387597782988365e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.475117235999468e-08
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.705039883898479e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.7166914745579973e-08
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.201027135694815e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.8710533811482364e-08
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2198314624844997e-05
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.189464884011954e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.784726031521359e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.00414116731862e-05
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.5173491896856035e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.7185516049985665e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.698477574868967e-06
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.350791837914869e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.62115168353705e-09
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.82650549316466e-07
+  },
+  {
+    "model": "expanded-arc-all",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.4293044637024863e-07
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4359328199542443e-06
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8625947228900763e-05
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2163802187714623e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.4143031180100536e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.21542953546561e-08
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0001227620689104314
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.9041671017738793e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.7286455600284967e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.9493686687077627e-07
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.999159446989921e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8593310224801485e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.977908333955952e-10
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.7842646826693453e-06
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.7583889255767815e-07
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.493031941470548e-08
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.600436560615485e-07
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2926307180194385e-07
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.5676486575809676e-08
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8100219822958508e-08
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0569284839001547e-06
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.9787809425504435e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.9092540704555034e-08
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.2074729205966435e-08
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.185832678364591e-08
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.683434382592779e-07
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.216431369139187e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.223704384135999e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.783968304307052e-10
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.04553995858592e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.177040045602823e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.743607809475918e-09
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.6621712667651565e-08
+  },
+  {
+    "model": "expanded-arc-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8944316010793827e-05
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.316798457113194e-07
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1254405515970234e-05
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.181562608980173e-07
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4003060377909549e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.1903011354341686e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.965454878495649e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.310022032136487e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.368113576986744e-06
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.742906927785896e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.3357760170483743e-11
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.744800398606472e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.159426415460075e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.50309009472727e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5911734374540742e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.9358556028147298e-05
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.2421519123572153e-06
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.254119389563883e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.174593058545398e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4954959492996522e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.2404331168068836e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3301471049609326e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.555410546673414e-10
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0061969069136145e-05
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.21397555288938e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.7688510746167765e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.54102447364113e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.861741924131138e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.812761494361496e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.57422411179487e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.764127251177257e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.611543258370432e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.935102714322738e-09
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.0785875436145638e-06
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.591515354894881e-06
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.042889588193546e-08
+  },
+  {
+    "model": "expanded-arc-dropout",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.392593459609742e-08
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.457344879582603e-07
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.977490640014956e-06
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.991185964531297e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.832671784473554e-07
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.631875492159935e-10
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0496693514383537e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.6349064071506945e-05
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.410023788485432e-10
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.930783726817765e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.434604126250633e-10
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.708031020594916e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.512839742368044e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.753482803401596e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.395357576849392e-10
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6022954213990026e-06
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.765793511410152e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.909023270689318e-10
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0817147177988318e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.4463216892488546e-06
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1817572655170583e-06
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0891357533349133e-06
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.838568480961756e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.3780109434091692e-07
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.8118757594851616e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3077458005383846e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.8856182892879048e-08
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.2115379527676282e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1579437692320624e-07
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.7757486894809382e-05
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.518760940574467e-08
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.951581895034195e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1137750327859806e-08
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.7248971731785865e-06
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0541373635097884e-08
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.515924388412643e-08
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.279108983291536e-09
+  },
+  {
+    "model": "expanded-arc-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.746531968522703e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8717630306808175e-06
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.2537468763461632e-07
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.175996022784176e-09
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.395732446285436e-09
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.7571294419482797e-10
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6254210200017383e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.575798546151532e-10
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.645975003660709e-07
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.120863617533942e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.716318028982982e-09
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.805100538105236e-09
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.240162582685002e-10
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.77084369188141e-06
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.663744249266415e-10
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5568272017096874e-06
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.34684324435564e-09
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2394539311566533e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.0417571999220563e-06
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.3287149826523024e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4166597506193312e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.121802128997931e-06
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6248051570855182e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.091165198809698e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.765038912335484e-07
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.017511835654794e-05
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.3637134683471857e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4811143128623527e-07
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.7593713969895646e-09
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.931456019212192e-09
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.3660147981158275e-09
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.234754580478288e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.833378745132237e-08
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1893324320121366e-07
+  },
+  {
+    "model": "expanded-arc-pair",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.679307437552069e-08
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.400768409072107e-08
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0013034290601297e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5186148449863879e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.030626184374334e-06
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.602059928635825e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.726780549775157e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3265662294925651e-05
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.72965702766237e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.0888940516504704e-08
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.361806360542175e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.35647024116048e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.301443343821212e-06
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.6746521664122724e-10
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.759305339772311e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.272449921100986e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.232658916223045e-12
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.6991795022453e-07
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.9355381325757435e-07
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0927402036009504e-07
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.901961393935281e-08
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.4779578923257475e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.303651228720895e-07
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.674296659265778e-07
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.1484685056295518e-06
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.623872785711967e-08
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.472469902674689e-07
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.5187650349044475e-08
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.201061787860837e-08
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4697162327714786e-06
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.701791022660885e-08
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.419794631286948e-06
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.211188557840973e-06
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.611801389722061e-08
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.7434617910770953e-09
+  },
+  {
+    "model": "expanded-arc-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.4895389345333e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.812881923392357e-07
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.94196239486655e-10
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.499484005497493e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.823430709346212e-12
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.430998550881583e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1942823396893232e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.552431486284149e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.599682493366402e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.491768482305929e-10
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.07917932529778e-06
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8718707694986847e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4788958724309964e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6001561187195534e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.179517742315287e-06
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.769581479242447e-10
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4068177955239847e-05
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.543734584608103e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.290519731691255e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.5315593787933466e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.8743463720282136e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4017143390443465e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1682774485609624e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5395803770745786e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.29066365410158e-05
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.375678425150298e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1176755743136368e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.174841438166823e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3445348723273298e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.8827473380621527e-07
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.134952273446515e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.732164320981781e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6987081186137232e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4610383809454675e-06
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.1263239491939885e-09
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.848699210382776e-08
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0102217052609941e-05
+  },
+  {
+    "model": "expanded-medqa-all",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.844234510748002e-07
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.3656910874692016e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.834050627509299e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.5481363685742053e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2966461238050897e-11
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.766029432750173e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.6768954053402183e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.3151504874595616e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.8254772138348585e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6323831175668602e-11
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.964051559750658e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.2633119643809e-05
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.130247976963375e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.599616579334162e-05
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.99475374790859e-10
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.619642939545198e-07
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.4988595131170133e-06
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.63245575840665e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0857833854238663e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.868373369523951e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.5349095872660996e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0521506638161426e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.607617504204242e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.20168177817493e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2712034173356646e-05
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8416821401245898e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.613337080597077e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.656614815967686e-10
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.0364596276543097e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.728571421201536e-09
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.624885488057622e-06
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.560855266676599e-06
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.764769356515377e-06
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.6264773689277376e-08
+  },
+  {
+    "model": "expanded-medqa-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.014010486688477e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.7255016201978002e-07
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.89210155823838e-10
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.592983546940047e-10
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1602505895224056e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.398934885796457e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.717747638047996e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.5859953905739133e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2020228146170098e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5947345666234014e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.965262866221451e-06
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.970234555150114e-10
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2369675284062964e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.44342998664726e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.608170842805407e-10
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.3366983127038878e-06
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.348780775908505e-07
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.201350708663785e-07
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.99063704093328e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.060303675032742e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.013872290098419e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.889174811175458e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.016300982259466e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.531270719227876e-10
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.930123327831268e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.8453489625258612e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6439346939289834e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.930873108624276e-06
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.295141759451781e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.609087057514614e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.1973203529211958e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.793172331789663e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.8055265513526884e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.501922297642011e-08
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.138180381170088e-09
+  },
+  {
+    "model": "expanded-medqa-dropout",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.8977166777188756e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.992844276907604e-08
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.8340763069678587e-10
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4456471519874725e-08
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.853548674077501e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.075130093430303e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.329726473375814e-08
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1501544988922205e-10
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.062046577184674e-06
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.8841433685755646e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.042469051312452e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.652120190127505e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0694634319241558e-06
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.339106490254153e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.5670053032934561e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.14808473628392e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0179471929494532e-05
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.57825533820111e-08
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.759390812991153e-07
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.049730487735829e-07
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.978138651827834e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.249025488209604e-08
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0603406763731726e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.1897153807136647e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.9120308669684505e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.201192475132402e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.070155991074074e-08
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.8595850954402664e-08
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.811535737086036e-06
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1564489171833614e-08
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.4744881760049324e-06
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.303486464551369e-08
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1526996024358027e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.792221731128037e-06
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.39398969723726e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0758567370316996e-09
+  },
+  {
+    "model": "expanded-medqa-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.134042661644969e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.0951365382604337e-06
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.433619499837448e-10
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.1432206009919241e-10
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.951461321655586e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.1204797922825804e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.988145592601853e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.982679629479293e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.612824732243894e-10
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.193369115978456e-07
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.2219953099700263e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.527865511885551e-08
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.6330389524840143e-10
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.1468724581131795e-08
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0699032958250143e-05
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.664344242070854e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.591609703228581e-07
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.5223141608400326e-08
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.9942640018295634e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.0894249691548747e-06
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.0582127331924003e-07
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.80876621592408e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.769097952776583e-07
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.907945107459952e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.430763645921985e-08
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.85708977534982e-08
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.722569606263605e-06
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1007752741830643e-06
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.439784427936246e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.2186768144916158e-08
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.388320544407298e-05
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.625464315541564e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.244347386386018e-09
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0894528156946137e-05
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.564101347499406e-06
+  },
+  {
+    "model": "expanded-medqa-pair",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.296302094785602e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.4431981927298665e-06
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.747643404494738e-06
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.6113590567987686e-07
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.984753024383508e-10
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.91912397140959e-06
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.527820533592688e-09
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.046057293180752e-09
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.7168272560551543e-06
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.800143946885441e-10
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3790145692027522e-09
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.913470434495196e-10
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.347297297817136e-09
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.4493021788529745e-07
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.183995428950425e-09
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0335050176779603e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.661992915875544e-06
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.8662764191546e-06
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.662848173188962e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.448999585572212e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.29671459470471e-09
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.512078362663765e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2026294154976469e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.010889713223502e-06
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.176412357532634e-06
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.348853834182151e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.849572233731834e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.005693829555739e-09
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.524940604042847e-06
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.053344742655952e-09
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.5977162143586696e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.149450781922638e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.358705328419646e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.361606645441611e-08
+  },
+  {
+    "model": "expanded-medqa-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.357071815506373e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.328115974620687e-12
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5322697000108576e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.231066192377341e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6643926653570063e-08
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.768702874917267e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.091066843654346e-07
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0999875454942298e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 8.803183737526865e-10
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.425529902789659e-06
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6027912330685012e-10
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.122903629503853e-06
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0687530778152876e-06
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.1578435432646472e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.608301896749431e-05
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.0957923272113543e-06
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.645745455527205e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.50833821646701e-06
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.8991016377296646e-08
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.664071554163815e-08
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6511075284775245e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.0752982665683817e-10
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.158040478070447e-08
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1912002656776508e-08
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2365167357031304e-05
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.355574793641793e-07
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.468491777651849e-08
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.298999778967749e-05
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.940942363728666e-08
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.20507528084724e-08
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.1915023504237574e-08
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.02957217698696e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.4657385022663902e-09
+  },
+  {
+    "model": "expanded-mixed-all",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.788916066622022e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.039027861115542e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.700429903780616e-10
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.348618882181853e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.410501574514392e-06
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.5616607057849006e-06
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.408444303522941e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.5754594568105915e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.349353233181532e-07
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.486336883744116e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5876445713658427e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.073598108394027e-05
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0290174149496512e-05
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.5978687523984263e-10
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.655217322735439e-10
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.9967000552956193e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6400672187000254e-06
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.0640808877647743e-06
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.112457629186107e-07
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.3152874997479636e-08
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.3741645144868e-07
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.8419954429567156e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.081356807182022e-07
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2580757442481882e-06
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.5135350467664352e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.00618957189181e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.6484287817808418e-06
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.605201591988966e-06
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.7834715738724896e-08
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.284262582007983e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.120271658383576e-06
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.3784835156970274e-08
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.452353208339588e-09
+  },
+  {
+    "model": "expanded-mixed-all-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6358167043151184e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.644511885145477e-10
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.782811627110137e-05
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1098283958510535e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.5825326871741225e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.9439922721863354e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.562385318487074e-06
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.6236867406149713e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.968586001107838e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2206391287072904e-05
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5233747707732448e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.515529643065122e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.890392522742925e-06
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1588668732631646e-05
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.5694852712486735e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.7838720773054604e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.657603049935567e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0008529855748405e-05
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.134354415907264e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0927441745911537e-07
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.56124106645661e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.640920117562672e-07
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.2124850618254754e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -5.112342268964731e-06
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.236099332948328e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.2878186617679717e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.741202734390384e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.564229964618363e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.47309475412905e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.888580539321509e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.245643451528114e-07
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.823795696218269e-09
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2037760066530012e-08
+  },
+  {
+    "model": "expanded-mixed-dropout",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.246054867764528e-08
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.92862348671885e-06
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.86144044201609e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0066020750487681e-05
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.498914267323187e-10
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.4843747609425435e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.814620534534299e-10
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.7161885801364463e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.678367789192947e-08
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.440225019943568e-10
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.542012517674607e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.839204493205628e-08
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.4187972735845165e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.3536020082582922e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4284893923577346e-05
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.7876759504441573e-05
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.5146501003179296e-06
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.545826733733717e-06
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.3429607672093056e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.503423191080323e-06
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.457495151931722e-06
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2228018944626662e-08
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.684420294529204e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 3.813844157152246e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2447289310379972e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4767646431962378e-05
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.03349700703626e-08
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.5822101222816585e-06
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.3580352115359915e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.53583620557896e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 7.431633086696365e-08
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.953679662491936e-08
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.5525227048840406e-05
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.803566890949519e-09
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -9.43615897547323e-06
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.981104128578881e-06
+  },
+  {
+    "model": "expanded-mixed-dropout-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.011733146207618e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.092911370407904e-10
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.591677038590092e-09
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.048742231419709e-09
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.6635655988613856e-06
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.889345931234022e-06
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.609065186121029e-10
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -7.471270824233045e-09
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.110428829586567e-10
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.374747396620251e-10
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.650898810463431e-07
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.2638736985622927e-10
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.0970517716479833e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.9330521572324955e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.950903186364599e-09
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.478507399317209e-10
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.3640378754307143e-06
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5441730517873342e-06
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.0179634163387519e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.704641469206351e-06
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.4437081760919632e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.288573023953802e-09
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.1770330932137085e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.335846805207492e-06
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.6016167848383915e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 9.841612524930099e-09
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.7563757778171762e-06
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.1395383414658511e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.772085117535127e-09
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.2778119612709702e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.8113161692756563e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 6.9139839964371674e-09
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2269177799700826e-06
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.420494832344744e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.7335554769459804e-08
+  },
+  {
+    "model": "expanded-mixed-pair",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1163679108916469e-07
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.1603182360774298e-06
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.4218689612554023e-05
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 4.612657692915079e-06
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0001016345143872166
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -8.72485750313956e-10
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.4592845537796393e-09
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.457198499174808e-09
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.4213665949780463e-06
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.595762078032692e-09
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.635133056205774e-09
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -2.5759797861013567e-05
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": 0.0
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "common",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.285898387770601e-09
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.095433951880942e-08
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.3378635540259882e-06
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2881023269128988e-06
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "medqa",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.2638603961723227e-06
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.9788510899343414e-09
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.5934033981146456e-08
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.096655487588862e-09
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "aqua",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.313671848135467e-06
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "arc",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1401261407195662e-08
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "arc",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 2.296195455997463e-08
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "arc",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -6.262043406035644e-08
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "arc",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.719188512718574e-09
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -4.590663732484401e-08
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.2136206236745828e-05
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -3.094291450844722e-08
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_med",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.998650506207511e-08
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 1,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 1.237920636831813e-08
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 2,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.1692698252740996e-05
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 3,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": -1.3914444280671567e-06
+  },
+  {
+    "model": "expanded-mixed-pair-seed2027",
+    "dataset": "mmlu_math",
+    "exit": 4,
+    "part": "residual",
+    "accuracy": 0.0,
+    "mean_full_probability": 5.896921227432905e-07
+  }
+]

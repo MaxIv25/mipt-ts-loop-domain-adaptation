@@ -1,0 +1,30 @@
+{
+  "source_manifest": "/data/users/maxiv25/mipt-ts-loop-domain-adaptation/runs/geometry-study-two-seeds/manifest.json",
+  "source_manifest_sha256": "7e2b543d832c19393223b416ff60e4382252cdb387e32aea9a421a9f6fb80d05",
+  "code_sha256": "8047e9591f2604957669e1844ec924c8e42a43ab6fa85895666f8f31739973bb",
+  "training_seeds": [
+    2026,
+    2027
+  ],
+  "probe_counts": {
+    "medqa/dev": 192,
+    "aqua/dev": 192,
+    "arc/dev": 192,
+    "medqa/test": 192,
+    "aqua/test": 192,
+    "arc/test": 192,
+    "mmlu_med/test": 192,
+    "mmlu_math/test": 192
+  },
+  "decompositions": [
+    "raw",
+    "pooled_center",
+    "own_center",
+    "query_subtract",
+    "query_project",
+    "common_pca32",
+    "random32"
+  ],
+  "note": "pooled_center and own_center use split-specific corpus means descriptively; query_* uses independently trained opposite-seed expert mean at the same question; common_pca32 fits uncentered specialist mean on dev only; all cloud PCA axes fit on transformed dev per method, loop and decomposition; random32 is a rank-matched null",
+  "energy": "sum squared residual / sum squared raw delta; pair cosine and CKA on aligned questions"
+}

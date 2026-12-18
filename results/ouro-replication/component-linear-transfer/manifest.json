@@ -1,0 +1,19 @@
+{
+  "source_manifest_sha256": "7e2b543d832c19393223b416ff60e4382252cdb387e32aea9a421a9f6fb80d05",
+  "readout_manifest_sha256": "961f3b6d419371ff07e1d483cd313a08afc7fce04ab55c5152d93f58761f798b",
+  "pca_basis_sha256": "b8d9967231abf17eb4e37fddfef098d718dfdd9ce69571807813c25954f7638e",
+  "code_sha256": "72035b43cc2af7c4ea68892a693ed07ab1c236d85026bff39c8f4163b3c68b17",
+  "fingerprint": "a548e5dbfee2be59de12d536efc0ac9dc3ddf8ef2b131d3d2ab568f8e344e3dd",
+  "probe_count": 4473,
+  "n_dev": 576,
+  "maps": [
+    "scalar_delta",
+    "pca32_delta",
+    "affine_delta",
+    "affine_hidden",
+    "affine_hidden_target_dev",
+    "affine_hidden_shuffle"
+  ],
+  "penalty": 0.01,
+  "note": "Fit matching source to target hidden state or delta using paired dev states, no gold labels. Pooled balanced dev for all except target-dev affine hidden. All maps are independently fitted for each loop; no propagation."
+}

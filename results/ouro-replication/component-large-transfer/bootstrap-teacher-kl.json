@@ -1,0 +1,582 @@
+{
+  "reps": 4000,
+  "note": "Conditional on two Standard-LoRA seeds; paired question resampling and target-domain macro weighting.",
+  "results": [
+    {
+      "dataset": "medqa",
+      "contrast": "target-minus-source",
+      "exit": 1,
+      "estimate": -0.009230164964650431,
+      "ci_low": -0.028083267871170464,
+      "ci_high": 0.010015710919088767
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "target-minus-source",
+      "exit": 2,
+      "estimate": 0.02356637863315004,
+      "ci_low": 0.005106048703849175,
+      "ci_high": 0.04261586802827966
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "target-minus-source",
+      "exit": 3,
+      "estimate": 0.027297721916732128,
+      "ci_low": 0.008243322859387276,
+      "ci_high": 0.04595443833464258
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "target-minus-source",
+      "exit": 4,
+      "estimate": 0.0420267085624509,
+      "ci_low": 0.02199037706205813,
+      "ci_high": 0.06146897093479969
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "mapped-minus-source",
+      "exit": 1,
+      "estimate": -0.021798900235663787,
+      "ci_low": -0.04143754909662215,
+      "ci_high": -0.003142183817753339
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "mapped-minus-source",
+      "exit": 2,
+      "estimate": -0.0192458758837392,
+      "ci_low": -0.03436763550667714,
+      "ci_high": -0.00432050274941084
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "mapped-minus-source",
+      "exit": 3,
+      "estimate": -0.02788688138256088,
+      "ci_low": -0.040455616653574236,
+      "ci_high": -0.015514532600157109
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "mapped-minus-source",
+      "exit": 4,
+      "estimate": -0.009033778476040848,
+      "ci_low": -0.02101335428122545,
+      "ci_high": 0.003534956794972506
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "mapped-minus-target",
+      "exit": 1,
+      "estimate": -0.012568735271013355,
+      "ci_low": -0.024941084053417124,
+      "ci_high": -0.000589159465828751
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "mapped-minus-target",
+      "exit": 2,
+      "estimate": -0.04281225451688924,
+      "ci_low": -0.06284858601728201,
+      "ci_high": -0.02415553809897879
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "mapped-minus-target",
+      "exit": 3,
+      "estimate": -0.055184603299293006,
+      "ci_low": -0.07521602513747054,
+      "ci_high": -0.03574234092694423
+    },
+    {
+      "dataset": "medqa",
+      "contrast": "mapped-minus-target",
+      "exit": 4,
+      "estimate": -0.05106048703849175,
+      "ci_low": -0.07128829536527886,
+      "ci_high": -0.03043990573448547
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "target-minus-source",
+      "exit": 1,
+      "estimate": -0.02066929133858268,
+      "ci_low": -0.0610236220472441,
+      "ci_high": 0.021653543307086614
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "target-minus-source",
+      "exit": 2,
+      "estimate": 0.02952755905511811,
+      "ci_low": -0.015748031496062992,
+      "ci_high": 0.07677165354330709
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "target-minus-source",
+      "exit": 3,
+      "estimate": 0.022637795275590553,
+      "ci_low": -0.028543307086614175,
+      "ci_high": 0.07187500000000009
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "target-minus-source",
+      "exit": 4,
+      "estimate": 0.007874015748031496,
+      "ci_low": -0.03937007874015748,
+      "ci_high": 0.054133858267716536
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "mapped-minus-source",
+      "exit": 1,
+      "estimate": -0.006889763779527559,
+      "ci_low": -0.03346456692913386,
+      "ci_high": 0.02066929133858268
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "mapped-minus-source",
+      "exit": 2,
+      "estimate": -0.021653543307086614,
+      "ci_low": -0.054133858267716536,
+      "ci_high": 0.012795275590551181
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "mapped-minus-source",
+      "exit": 3,
+      "estimate": -0.01968503937007874,
+      "ci_low": -0.05019685039370079,
+      "ci_high": 0.010826771653543307
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "mapped-minus-source",
+      "exit": 4,
+      "estimate": -0.011811023622047244,
+      "ci_low": -0.04330708661417323,
+      "ci_high": 0.02066929133858268
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "mapped-minus-target",
+      "exit": 1,
+      "estimate": 0.013779527559055118,
+      "ci_low": -0.021653543307086614,
+      "ci_high": 0.04921259842519685
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "mapped-minus-target",
+      "exit": 2,
+      "estimate": -0.051181102362204724,
+      "ci_low": -0.08759842519685039,
+      "ci_high": -0.015748031496062992
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "mapped-minus-target",
+      "exit": 3,
+      "estimate": -0.04232283464566929,
+      "ci_low": -0.08565452755905512,
+      "ci_high": 0.001968503937007874
+    },
+    {
+      "dataset": "aqua",
+      "contrast": "mapped-minus-target",
+      "exit": 4,
+      "estimate": -0.01968503937007874,
+      "ci_low": -0.060039370078740155,
+      "ci_high": 0.02066929133858268
+    },
+    {
+      "dataset": "arc",
+      "contrast": "target-minus-source",
+      "exit": 1,
+      "estimate": -0.0031996587030716723,
+      "ci_low": -0.02304287542662116,
+      "ci_high": 0.017070179180887393
+    },
+    {
+      "dataset": "arc",
+      "contrast": "target-minus-source",
+      "exit": 2,
+      "estimate": -0.005546075085324232,
+      "ci_low": -0.01962457337883959,
+      "ci_high": 0.008319112627986349
+    },
+    {
+      "dataset": "arc",
+      "contrast": "target-minus-source",
+      "exit": 3,
+      "estimate": -0.004266211604095563,
+      "ci_low": -0.01749146757679181,
+      "ci_high": 0.008319112627986349
+    },
+    {
+      "dataset": "arc",
+      "contrast": "target-minus-source",
+      "exit": 4,
+      "estimate": -0.005332764505119454,
+      "ci_low": -0.016856868600682594,
+      "ci_high": 0.005546075085324232
+    },
+    {
+      "dataset": "arc",
+      "contrast": "mapped-minus-source",
+      "exit": 1,
+      "estimate": 0.039462457337883956,
+      "ci_low": 0.02303754266211604,
+      "ci_high": 0.05631399317406143
+    },
+    {
+      "dataset": "arc",
+      "contrast": "mapped-minus-source",
+      "exit": 2,
+      "estimate": 0.00469283276450512,
+      "ci_low": -0.0034129692832764505,
+      "ci_high": 0.012798634812286689
+    },
+    {
+      "dataset": "arc",
+      "contrast": "mapped-minus-source",
+      "exit": 3,
+      "estimate": 0.0038395904436860067,
+      "ci_low": -0.002773037542662116,
+      "ci_high": 0.010238907849829351
+    },
+    {
+      "dataset": "arc",
+      "contrast": "mapped-minus-source",
+      "exit": 4,
+      "estimate": 0.0029863481228668944,
+      "ci_low": -0.0034129692832764505,
+      "ci_high": 0.009598976109215018
+    },
+    {
+      "dataset": "arc",
+      "contrast": "mapped-minus-target",
+      "exit": 1,
+      "estimate": 0.042662116040955635,
+      "ci_low": 0.027090443686006827,
+      "ci_high": 0.05844709897610922
+    },
+    {
+      "dataset": "arc",
+      "contrast": "mapped-minus-target",
+      "exit": 2,
+      "estimate": 0.010238907849829351,
+      "ci_low": -0.00234641638225256,
+      "ci_high": 0.023250853242320818
+    },
+    {
+      "dataset": "arc",
+      "contrast": "mapped-minus-target",
+      "exit": 3,
+      "estimate": 0.008105802047781569,
+      "ci_low": -0.0040529010238907846,
+      "ci_high": 0.02069112627986348
+    },
+    {
+      "dataset": "arc",
+      "contrast": "mapped-minus-target",
+      "exit": 4,
+      "estimate": 0.008319112627986349,
+      "ci_low": -0.002773037542662116,
+      "ci_high": 0.01983788395904437
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "target-minus-source",
+      "exit": 1,
+      "estimate": -0.06619718309859154,
+      "ci_low": -0.09050176056338029,
+      "ci_high": -0.04084507042253521
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "target-minus-source",
+      "exit": 2,
+      "estimate": -0.015140845070422536,
+      "ci_low": -0.036619718309859155,
+      "ci_high": 0.007042253521126761
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "target-minus-source",
+      "exit": 3,
+      "estimate": 0.020422535211267606,
+      "ci_low": -0.00035211267605633805,
+      "ci_high": 0.04119718309859155
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "target-minus-source",
+      "exit": 4,
+      "estimate": 0.02640845070422535,
+      "ci_low": 0.005985915492957746,
+      "ci_high": 0.04647887323943662
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "mapped-minus-source",
+      "exit": 1,
+      "estimate": -0.10387323943661972,
+      "ci_low": -0.1278169014084507,
+      "ci_high": -0.0795774647887324
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "mapped-minus-source",
+      "exit": 2,
+      "estimate": -0.029577464788732393,
+      "ci_low": -0.04507922535211267,
+      "ci_high": -0.014436619718309859
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "mapped-minus-source",
+      "exit": 3,
+      "estimate": -0.018309859154929577,
+      "ci_low": -0.03169014084507042,
+      "ci_high": -0.004577464788732394
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "mapped-minus-source",
+      "exit": 4,
+      "estimate": -0.011267605633802818,
+      "ci_low": -0.023591549295774648,
+      "ci_high": 0.001056338028169014
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "mapped-minus-target",
+      "exit": 1,
+      "estimate": -0.03767605633802817,
+      "ci_low": -0.05669014084507042,
+      "ci_high": -0.02007042253521127
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "mapped-minus-target",
+      "exit": 2,
+      "estimate": -0.014436619718309859,
+      "ci_low": -0.03556338028169014,
+      "ci_high": 0.006338028169014085
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "mapped-minus-target",
+      "exit": 3,
+      "estimate": -0.03873239436619718,
+      "ci_low": -0.05880281690140845,
+      "ci_high": -0.019014084507042252
+    },
+    {
+      "dataset": "mmlu_med",
+      "contrast": "mapped-minus-target",
+      "exit": 4,
+      "estimate": -0.03767605633802817,
+      "ci_low": -0.058098591549295774,
+      "ci_high": -0.017605633802816902
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "target-minus-source",
+      "exit": 1,
+      "estimate": 0.021851503759398497,
+      "ci_low": 0.0030545112781954886,
+      "ci_high": 0.041588345864661654
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "target-minus-source",
+      "exit": 2,
+      "estimate": 0.017857142857142856,
+      "ci_low": -0.002349624060150376,
+      "ci_high": 0.038069783834586486
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "target-minus-source",
+      "exit": 3,
+      "estimate": 0.023496240601503758,
+      "ci_low": 0.006343984962406015,
+      "ci_high": 0.04041940789473686
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "target-minus-source",
+      "exit": 4,
+      "estimate": 0.023261278195488722,
+      "ci_low": 0.005169172932330827,
+      "ci_high": 0.04111842105263158
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "mapped-minus-source",
+      "exit": 1,
+      "estimate": 0.0042293233082706765,
+      "ci_low": -0.009163533834586466,
+      "ci_high": 0.01738721804511278
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "mapped-minus-source",
+      "exit": 2,
+      "estimate": -0.003289473684210526,
+      "ci_low": -0.01644736842105263,
+      "ci_high": 0.009398496240601503
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "mapped-minus-source",
+      "exit": 3,
+      "estimate": -0.005639097744360902,
+      "ci_low": -0.017628054511278194,
+      "ci_high": 0.006343984962406015
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "mapped-minus-source",
+      "exit": 4,
+      "estimate": 0.003994360902255639,
+      "ci_low": -0.008458646616541353,
+      "ci_high": 0.016212406015037595
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "mapped-minus-target",
+      "exit": 1,
+      "estimate": -0.01762218045112782,
+      "ci_low": -0.03453947368421053,
+      "ci_high": -0.0009398496240601503
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "mapped-minus-target",
+      "exit": 2,
+      "estimate": -0.021146616541353382,
+      "ci_low": -0.03923872180451128,
+      "ci_high": -0.0035244360902255637
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "mapped-minus-target",
+      "exit": 3,
+      "estimate": -0.02913533834586466,
+      "ci_low": -0.045347744360902255,
+      "ci_high": -0.012453007518796992
+    },
+    {
+      "dataset": "mmlu_math",
+      "contrast": "mapped-minus-target",
+      "exit": 4,
+      "estimate": -0.01926691729323308,
+      "ci_low": -0.03571428571428571,
+      "ci_high": -0.0025845864661654134
+    },
+    {
+      "dataset": "macro",
+      "contrast": "target-minus-source",
+      "exit": 1,
+      "estimate": -0.013440742174761582,
+      "ci_low": -0.024639508983652764,
+      "ci_high": -0.0024174751410968036
+    },
+    {
+      "dataset": "macro",
+      "contrast": "target-minus-source",
+      "exit": 2,
+      "estimate": 0.007453014217390001,
+      "ci_low": -0.0032401498489741097,
+      "ci_high": 0.01885694076025357
+    },
+    {
+      "dataset": "macro",
+      "contrast": "target-minus-source",
+      "exit": 3,
+      "estimate": 0.014220311632817152,
+      "ci_low": 0.0034595816215927063,
+      "ci_high": 0.02497493742822528
+    },
+    {
+      "dataset": "macro",
+      "contrast": "target-minus-source",
+      "exit": 4,
+      "estimate": 0.014817487366659592,
+      "ci_low": 0.004819142417185159,
+      "ci_high": 0.024739658490543347
+    },
+    {
+      "dataset": "macro",
+      "contrast": "mapped-minus-source",
+      "exit": 1,
+      "estimate": -0.008234610911295412,
+      "ci_low": -0.01724746366781792,
+      "ci_high": 0.0005987536425652831
+    },
+    {
+      "dataset": "macro",
+      "contrast": "mapped-minus-source",
+      "exit": 2,
+      "estimate": -0.010730115355793083,
+      "ci_low": -0.018068971778589193,
+      "ci_high": -0.0032476585989832316
+    },
+    {
+      "dataset": "macro",
+      "contrast": "mapped-minus-source",
+      "exit": 3,
+      "estimate": -0.010640282794093014,
+      "ci_low": -0.01737075421705069,
+      "ci_high": -0.004196259111884976
+    },
+    {
+      "dataset": "macro",
+      "contrast": "mapped-minus-source",
+      "exit": 4,
+      "estimate": -0.0036908917639835804,
+      "ci_low": -0.010220547446822334,
+      "ci_high": 0.0029799858873224773
+    },
+    {
+      "dataset": "macro",
+      "contrast": "mapped-minus-target",
+      "exit": 1,
+      "estimate": 0.005206131263466174,
+      "ci_low": -0.004184267949910202,
+      "ci_high": 0.014060686449102544
+    },
+    {
+      "dataset": "macro",
+      "contrast": "mapped-minus-target",
+      "exit": 2,
+      "estimate": -0.018183129573183084,
+      "ci_low": -0.027642027408223066,
+      "ci_high": -0.009240818004353224
+    },
+    {
+      "dataset": "macro",
+      "contrast": "mapped-minus-target",
+      "exit": 3,
+      "estimate": -0.024860594426910167,
+      "ci_low": -0.034930523327208696,
+      "ci_high": -0.014871676842716794
+    },
+    {
+      "dataset": "macro",
+      "contrast": "mapped-minus-target",
+      "exit": 4,
+      "estimate": -0.018508379130643175,
+      "ci_low": -0.02747925547663652,
+      "ci_high": -0.00931826144492954
+    }
+  ]
+}

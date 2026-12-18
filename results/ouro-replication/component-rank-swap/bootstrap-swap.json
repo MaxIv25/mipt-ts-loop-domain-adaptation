@@ -1,0 +1,3367 @@
+{
+  "reps": 4000,
+  "seed": 2026,
+  "note": "Fixed two seeds and three recipes; resample paired questions within each dataset; unadjusted percentile intervals.",
+  "results": [
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.05680751173708923,
+      "ci_low": -0.07276995305164317,
+      "ci_high": -0.04154929577464788
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.03519624079733722,
+      "ci_low": -0.04045762512235816,
+      "ci_high": -0.03021403990007533
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.026291079812206544,
+      "ci_low": -0.042723004694835705,
+      "ci_high": -0.010093896713615021
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.047307812489721345,
+      "ci_low": -0.05426768142981585,
+      "ci_high": -0.04089699467574467
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.003755868544600941,
+      "ci_low": -0.018779342723004692,
+      "ci_high": 0.011267605633802809
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.03856233810285531,
+      "ci_low": -0.04601235453474786,
+      "ci_high": -0.031570980159411295
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.01267605633802817,
+      "ci_low": -0.026531690140845082,
+      "ci_high": 0.001408450704225352
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.04159434033382237,
+      "ci_low": -0.04933659652394207,
+      "ci_high": -0.03403482185268275
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.05434272300469483,
+      "ci_low": -0.07065727699530511,
+      "ci_high": -0.03849765258215962
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.03908911976738185,
+      "ci_low": -0.04600126883352391,
+      "ci_high": -0.032384853677480764
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.004812206572769942,
+      "ci_low": -0.02042546948356807,
+      "ci_high": 0.010214201877934294
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.04778689693253301,
+      "ci_low": -0.05640607774967322,
+      "ci_high": -0.03947204819436132
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.020539906103286397,
+      "ci_low": 0.004577464788732403,
+      "ci_high": 0.03615023474178402
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.027035541419883038,
+      "ci_low": -0.036196093495214396,
+      "ci_high": -0.0182691463803554
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.01971830985915492,
+      "ci_low": 0.004225352112676064,
+      "ci_high": 0.03509389671361501
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.02834630358508328,
+      "ci_low": -0.03776416815362323,
+      "ci_high": -0.019044945272133334
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.029107981220657254,
+      "ci_low": -0.04178403755868547,
+      "ci_high": -0.016666666666666673
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.02395359501449227,
+      "ci_low": -0.027802232322116895,
+      "ci_high": -0.020273013310808583
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.012206572769953059,
+      "ci_low": -0.027464788732394357,
+      "ci_high": 0.0028169014084507035
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.026304043812216193,
+      "ci_low": -0.03193579993163451,
+      "ci_high": -0.02086525515040834
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.0025821596244131424,
+      "ci_low": -0.017605633802816892,
+      "ci_high": 0.01173708920187793
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.01983434865527452,
+      "ci_low": -0.02593715563427788,
+      "ci_high": -0.013743185996618236
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.005399061032863855,
+      "ci_low": -0.018075117370892006,
+      "ci_high": 0.007511737089201876
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.02113519289542665,
+      "ci_low": -0.02754484059774601,
+      "ci_high": -0.014729947595704002
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.02746478873239436,
+      "ci_low": -0.04049295774647885,
+      "ci_high": -0.015023474178403752
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.027804569391632568,
+      "ci_low": -0.03298968234694421,
+      "ci_high": -0.022639980074135556
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.001408450704225359,
+      "ci_low": -0.013615023474178404,
+      "ci_high": 0.016197183098591555
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.030204979495684056,
+      "ci_low": -0.03782166864722349,
+      "ci_high": -0.02282898377777293
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.019014084507042266,
+      "ci_low": 0.003051643192488269,
+      "ci_high": 0.03380281690140844
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.014869111147771787,
+      "ci_low": -0.023060034617430603,
+      "ci_high": -0.006534582875441569
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.02640845070422536,
+      "ci_low": 0.01150234741784038,
+      "ci_high": 0.040727699530516415
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.014481643735571825,
+      "ci_low": -0.022878679324109242,
+      "ci_high": -0.006276365427977972
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.010798122065727696,
+      "ci_low": -0.019483568075117377,
+      "ci_high": -0.0021126760563380275
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.009811980774301279,
+      "ci_low": -0.011756831247087589,
+      "ci_high": -0.007964318666812253
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 1.0164013605723264e-18,
+      "ci_low": -0.007511737089201873,
+      "ci_high": 0.0072769953051643145
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.014461974224802424,
+      "ci_low": -0.01651253860123174,
+      "ci_high": -0.012507042341301967
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.0004694835680751174,
+      "ci_low": -0.005399061032863849,
+      "ci_high": 0.006572769953051642
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.011177185863913457,
+      "ci_low": -0.013162309666800445,
+      "ci_high": -0.0092107730718787
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.002816901408450704,
+      "ci_low": -0.008450704225352114,
+      "ci_high": 0.002816901408450706
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.011462983799126022,
+      "ci_low": -0.013339382757158565,
+      "ci_high": -0.009643563718700848
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.010798122065727701,
+      "ci_low": -0.02100938967136149,
+      "ci_high": -0.0009389671361502298
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.011262612251614547,
+      "ci_low": -0.01386976765755715,
+      "ci_high": -0.008776776092121743
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.007042253521126763,
+      "ci_low": -0.00117664319248826,
+      "ci_high": 0.015258215962441323
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.01522169599223673,
+      "ci_low": -0.01790025756549155,
+      "ci_high": -0.012639946105270814
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.005985915492957751,
+      "ci_low": -0.001408450704225348,
+      "ci_high": 0.01361795774647889
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.010396509653987893,
+      "ci_low": -0.01299888857540402,
+      "ci_high": -0.007741867819724315
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.005516431924882627,
+      "ci_low": -0.0016431924882629077,
+      "ci_high": 0.012910798122065727
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.010267420425338474,
+      "ci_low": -0.012700126076030082,
+      "ci_high": -0.007872523928743767
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.01666666666666666,
+      "ci_low": -0.030868544600938914,
+      "ci_high": -0.0032834507042253254
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.01654195714001802,
+      "ci_low": -0.02091029799034005,
+      "ci_high": -0.012110562461311153
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.005633802816901404,
+      "ci_low": -0.02347417840375587,
+      "ci_high": 0.011502347417840375
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.014983283503447326,
+      "ci_low": -0.02228424968145389,
+      "ci_high": -0.007772274497958777
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.013028169014084516,
+      "ci_low": -0.00586854460093896,
+      "ci_high": 0.030401995305164322
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.004472601493783894,
+      "ci_low": -0.012709556248462633,
+      "ci_high": 0.0038394020291720077
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.02089201877934273,
+      "ci_low": 0.005164319248826295,
+      "ci_high": 0.03627053990610331
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.004214223310233351,
+      "ci_low": -0.012376899839717985,
+      "ci_high": 0.0037377356150863363
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.005249343832020998,
+      "ci_low": -0.02362204724409448,
+      "ci_high": 0.012467191601049869
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.005000879287300206,
+      "ci_low": 0.0020532243108021945,
+      "ci_high": 0.00792431532137738
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.010498687664041991,
+      "ci_low": -0.035433070866141725,
+      "ci_high": 0.014435695538057734
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.005605738835365817,
+      "ci_low": -0.013508657831689991,
+      "ci_high": 0.002616314838430251
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.04855643044619425,
+      "ci_low": -0.0826771653543307,
+      "ci_high": -0.01640419947506561
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.012738703082710827,
+      "ci_low": -0.024089906569314725,
+      "ci_high": -0.0011440381621427111
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.030839895013123356,
+      "ci_low": -0.060367454068241455,
+      "ci_high": -0.0026246719160104987
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.010449659377155326,
+      "ci_low": -0.02109295616393267,
+      "ci_high": 0.0007097778393456227
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.0036089238845144417,
+      "ci_low": -0.015100065616797905,
+      "ci_high": 0.02329396325459319
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.020389240337904003,
+      "ci_low": 0.01577662176784799,
+      "ci_high": 0.025031194034974655
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.017716535433070887,
+      "ci_low": -0.012467191601049869,
+      "ci_high": 0.04822834645669287
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.007297418512663826,
+      "ci_low": -0.003506610451105288,
+      "ci_high": 0.018667742179368597
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.008202099737532826,
+      "ci_low": -0.026574803149606283,
+      "ci_high": 0.04200295275590559
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.010964579151239492,
+      "ci_low": -0.004584407317889108,
+      "ci_high": 0.026749087281633156
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.005577427821522322,
+      "ci_low": -0.025262467191601034,
+      "ci_high": 0.03477690288713912
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.015976532400493154,
+      "ci_low": 0.0014201071222139006,
+      "ci_high": 0.031541239544361305
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.005905511811023622,
+      "ci_low": -0.01706036745406824,
+      "ci_high": 0.005249343832020997
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.008260169888328029,
+      "ci_low": 0.003638913602861728,
+      "ci_high": 0.013092604646721056
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0032808398950131194,
+      "ci_low": -0.028215223097112864,
+      "ci_high": 0.02099737532808399
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.0009714021788570618,
+      "ci_low": -0.00568322788542593,
+      "ci_high": 0.007848631560478323
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.02624671916010498,
+      "ci_low": -0.05774278215223093,
+      "ci_high": 0.003937007874015746
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.004860297987481915,
+      "ci_low": -0.014754925040742065,
+      "ci_high": 0.00491287422719352
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.01902887139107611,
+      "ci_low": -0.04593175853018373,
+      "ci_high": 0.006561679790026247
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.0015960672925728581,
+      "ci_low": -0.010321810236369128,
+      "ci_high": 0.007265111024749423
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.0009842519685039483,
+      "ci_low": -0.021325459317585293,
+      "ci_high": 0.023622047244094484
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.021664518961413717,
+      "ci_low": 0.014310363984491403,
+      "ci_high": 0.029416555046479404
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.002952755905511814,
+      "ci_low": -0.026902887139107594,
+      "ci_high": 0.03149606299212599
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.007076305828054006,
+      "ci_low": -0.0027959767792176196,
+      "ci_high": 0.01724637686748954
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.008530183727034133,
+      "ci_low": -0.024278215223097095,
+      "ci_high": 0.04036253280839899
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.004136679632412769,
+      "ci_low": -0.009790090983979403,
+      "ci_high": 0.01804233000635776
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.0062335958005249326,
+      "ci_low": -0.03478510498687664,
+      "ci_high": 0.020997375328083996
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.00943814004784086,
+      "ci_low": -0.0031761176392943826,
+      "ci_high": 0.02215392470620097
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.012467191601049876,
+      "ci_low": -0.04068241469816273,
+      "ci_high": 0.014435695538057743
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.0034114067102937948,
+      "ci_low": -0.007914423963605735,
+      "ci_high": 0.0006799110047539662
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -2.2947523146779812e-18,
+      "ci_low": -0.01640419947506561,
+      "ci_high": 0.01640419947506561
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.006736664216089621,
+      "ci_low": -0.01027869389401344,
+      "ci_high": -0.0033659356585979774
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.003937007874015745,
+      "ci_low": -0.02034120734908136,
+      "ci_high": 0.011811023622047246
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.00477243981238273,
+      "ci_low": -0.008188776462703988,
+      "ci_high": -0.0012307371608928437
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.0019685039370078788,
+      "ci_low": -0.019028871391076115,
+      "ci_high": 0.015091863517060374
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.007684099796905079,
+      "ci_low": -0.012419466152718451,
+      "ci_high": -0.002604375110489287
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.003937007874015747,
+      "ci_low": -0.032152230971128605,
+      "ci_high": 0.023302165354330752
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.003637283417597122,
+      "ci_low": -0.009867446036775702,
+      "ci_high": 0.0020694125688650042
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.011811023622047247,
+      "ci_low": -0.0052493438320209964,
+      "ci_high": 0.029199475065616792
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.004475009476648867,
+      "ci_low": -0.00910391692423287,
+      "ci_high": -9.261883615059943e-05
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.008202099737532807,
+      "ci_low": -0.009514435695538054,
+      "ci_high": 0.025918635170603686
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.0013497632694487523,
+      "ci_low": -0.0034759175449171095,
+      "ci_high": 0.006617448663736021
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.0003280839895013204,
+      "ci_low": -0.02034120734908136,
+      "ci_high": 0.0216535433070866
+    },
+    {
+      "dataset": "aqua",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.0017623731325065025,
+      "ci_low": -0.008470681135696372,
+      "ci_high": 0.0053793137844234
+    },
+    {
+      "dataset": "aqua",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.004921259842519695,
+      "ci_low": -0.042322834645669286,
+      "ci_high": 0.052501640419947565
+    },
+    {
+      "dataset": "aqua",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.02530180237901084,
+      "ci_low": 0.012847758212637232,
+      "ci_high": 0.03843190892670842
+    },
+    {
+      "dataset": "aqua",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.008858267716535433,
+      "ci_low": -0.041994750656167965,
+      "ci_high": 0.02362204724409449
+    },
+    {
+      "dataset": "aqua",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.011551315304702874,
+      "ci_low": 0.001352887775624501,
+      "ci_high": 0.022408698795464824
+    },
+    {
+      "dataset": "aqua",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.0003280839895013262,
+      "ci_low": -0.0347769028871391,
+      "ci_high": 0.03479330708661424
+    },
+    {
+      "dataset": "aqua",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.0027869163629640164,
+      "ci_low": -0.010152539136667558,
+      "ci_high": 0.015218727210913522
+    },
+    {
+      "dataset": "aqua",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.006561679790026253,
+      "ci_low": -0.04363517060367454,
+      "ci_high": 0.02854330708661418
+    },
+    {
+      "dataset": "aqua",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.011200513180347364,
+      "ci_low": -0.003119378306808704,
+      "ci_high": 0.02442715359584825
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.011259492013616144,
+      "ci_low": -0.023045954438334623,
+      "ci_high": 0.0003960460853626717
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.014917257690567277,
+      "ci_low": -0.017843704106690943,
+      "ci_high": -0.01213185587041934
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0007855459544383342,
+      "ci_low": -0.015321419219691022,
+      "ci_high": 0.01335428122545168
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.016644655644883228,
+      "ci_low": -0.021859468281414104,
+      "ci_high": -0.011332702976114288
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.0030112594920136187,
+      "ci_low": -0.010608143493061014,
+      "ci_high": 0.016237889499869092
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.020307852191407495,
+      "ci_low": -0.026155036408246977,
+      "ci_high": -0.014362010003713116
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.004975124378109456,
+      "ci_low": -0.009164702801780573,
+      "ci_high": 0.018594527363184118
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.01974153293585132,
+      "ci_low": -0.0259665515789525,
+      "ci_high": -0.013762914876976479
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.008313694684472376,
+      "ci_low": -0.02035873265252685,
+      "ci_high": 0.0037968054464519348
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.01357669882451116,
+      "ci_low": -0.017490253164339737,
+      "ci_high": -0.009827636447346206
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.018918565069389895,
+      "ci_low": 0.004516889238020433,
+      "ci_high": 0.03358208955223878
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.014088465414779401,
+      "ci_low": -0.0207099604411301,
+      "ci_high": -0.0074733859064140306
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.031814611154752585,
+      "ci_low": 0.01780570830060225,
+      "ci_high": 0.04569422623723489
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.010081024663257679,
+      "ci_low": -0.017385325044568446,
+      "ci_high": -0.0029220658029372962
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.03698612202147158,
+      "ci_low": 0.022322597538622674,
+      "ci_high": 0.051125949201361556
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.007114503403915194,
+      "ci_low": -0.014749860224594506,
+      "ci_high": 0.00023523754544267392
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.007855459544383348,
+      "ci_low": -0.018198481277821414,
+      "ci_high": 0.0022257135375752793
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.012325585979788492,
+      "ci_low": -0.014469830412757099,
+      "ci_high": -0.01026893149970139
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.001047394605917782,
+      "ci_low": -0.011917386750458246,
+      "ci_high": 0.014401675831369467
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.007540035584054941,
+      "ci_low": -0.011721835021181109,
+      "ci_high": -0.0032333959533539574
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.010604870384917532,
+      "ci_low": -0.0032731081434930628,
+      "ci_high": 0.024875621890547265
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.007686942709878946,
+      "ci_low": -0.012929573496222521,
+      "ci_high": -0.0024241815431787104
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.014008902854150306,
+      "ci_low": 5.945209411619532e-18,
+      "ci_high": 0.028541503011259493
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.007524552911471688,
+      "ci_low": -0.012748255312244562,
+      "ci_high": -0.0024647385495741745
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.00032731081434930135,
+      "ci_low": -0.009231801518722186,
+      "ci_high": 0.008641005498821694
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.011555900465318458,
+      "ci_low": -0.014460038497869587,
+      "ci_high": -0.008785176633380803
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.01394344069128046,
+      "ci_low": 0.00019311338046608685,
+      "ci_high": 0.028150366588112125
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.008040166184096339,
+      "ci_low": -0.013779929640119487,
+      "ci_high": -0.0022248359511950057
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.035284105786855195,
+      "ci_low": 0.020686043466876174,
+      "ci_high": 0.05007855459544378
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.003888114383200239,
+      "ci_low": -0.010736536369757032,
+      "ci_high": 0.0030556497375057567
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.04313956533123853,
+      "ci_low": 0.028803351662738935,
+      "ci_high": 0.05793728724797076
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.0022258027943464157,
+      "ci_low": -0.009067962699712629,
+      "ci_high": 0.004535828987320674
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.005367897355328621,
+      "ci_low": -0.012568735271013346,
+      "ci_high": 0.0015710919088766692
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.0017445332790653786,
+      "ci_low": -0.0027666625137084113,
+      "ci_high": -0.0007234874755612802
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0009164702801780574,
+      "ci_low": -0.007200837915684745,
+      "ci_high": 0.0052369730295889
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.005617140505063906,
+      "ci_low": -0.00717899942495933,
+      "ci_high": -0.004093991699994476
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.002618486514794447,
+      "ci_low": -0.00837915684734223,
+      "ci_high": 0.0028803351662738926
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.007183793105296247,
+      "ci_low": -0.008822907752633292,
+      "ci_high": -0.005584254591722704
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.001963864886095836,
+      "ci_low": -0.00733176224142446,
+      "ci_high": 0.0032731081434930597
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.006872151937789081,
+      "ci_low": -0.008562940352719439,
+      "ci_high": -0.005227324929292531
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.0019638648860958413,
+      "ci_low": -0.006351466352448287,
+      "ci_high": 0.010408483896307935
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.0011757847951671782,
+      "ci_low": -0.002624799545235085,
+      "ci_high": 0.0002668326948608692
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.0017020162346163938,
+      "ci_low": -0.005367897355328614,
+      "ci_high": 0.00864100549882168
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.0040999290522230145,
+      "ci_low": -0.0061596677190703455,
+      "ci_high": -0.0020655107193260688
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.0003273108143493055,
+      "ci_low": -0.007069913589945007,
+      "ci_high": 0.007462686567164176
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.00502223508495291,
+      "ci_low": -0.007307703257599676,
+      "ci_high": -0.0028103827573923196
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.0018329405603561188,
+      "ci_low": -0.004844200052369724,
+      "ci_high": 0.008575543335951823
+    },
+    {
+      "dataset": "medqa",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.003702170626747204,
+      "ci_low": -0.005971212225345408,
+      "ci_high": -0.0014751834674366293
+    },
+    {
+      "dataset": "medqa",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.0022911757004451428,
+      "ci_low": -0.01368322859387274,
+      "ci_high": 0.008902854150301108
+    },
+    {
+      "dataset": "medqa",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.01038011567015128,
+      "ci_low": -0.012971106616542456,
+      "ci_high": -0.00788918583196718
+    },
+    {
+      "dataset": "medqa",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.012241424456664065,
+      "ci_low": -0.003207645980623194,
+      "ci_high": 0.028346753076721642
+    },
+    {
+      "dataset": "medqa",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.003940237131873324,
+      "ci_low": -0.00940091528907412,
+      "ci_high": 0.0016504425172555225
+    },
+    {
+      "dataset": "medqa",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.03495679497250589,
+      "ci_low": 0.01760768525792092,
+      "ci_high": 0.05263321550144018
+    },
+    {
+      "dataset": "medqa",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.001134120701752671,
+      "ci_low": -0.006159946360792999,
+      "ci_high": 0.00848174060062385
+    },
+    {
+      "dataset": "medqa",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.04130662477088241,
+      "ci_low": 0.024939447499345378,
+      "ci_high": 0.05858863576852579
+    },
+    {
+      "dataset": "medqa",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.0014763678324007882,
+      "ci_low": -0.005441822912973043,
+      "ci_high": 0.008454712903759064
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.003446115288220549,
+      "ci_low": -0.0137844611528822,
+      "ci_high": 0.0065789473684210505
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.0033801344075592666,
+      "ci_low": 0.0011754106043531584,
+      "ci_high": 0.005493788133182458
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0025062656641604104,
+      "ci_low": -0.015507518796992465,
+      "ci_high": 0.0106516290726817
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.010734589577033554,
+      "ci_low": -0.015006036266112544,
+      "ci_high": -0.0065904226311630275
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.0007832080200501255,
+      "ci_low": -0.012374686716791976,
+      "ci_high": 0.010964912280701752
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.013268758368491413,
+      "ci_low": -0.01813074031256326,
+      "ci_high": -0.00853997427676576
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.005169172932330832,
+      "ci_low": -0.016917293233082692,
+      "ci_high": 0.006269580200501274
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.013582152813935851,
+      "ci_low": -0.018679047587060106,
+      "ci_high": -0.008618134828957976
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.002349624060150371,
+      "ci_low": -0.009163533834586459,
+      "ci_high": 0.013627819548872164
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.01564083663574273,
+      "ci_low": 0.012321462685007847,
+      "ci_high": 0.018927327759089813
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.006422305764411029,
+      "ci_low": -0.007285792606516294,
+      "ci_high": 0.02028508771929823
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.001448608476109781,
+      "ci_low": -0.006991295844812053,
+      "ci_high": 0.004109159692587977
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.01895363408521302,
+      "ci_low": 0.006187343358395996,
+      "ci_high": 0.032033208020050136
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.0031106684962467915,
+      "ci_low": -0.0032507602768009685,
+      "ci_high": 0.009478354203545798
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.01973684210526315,
+      "ci_low": 0.0065006265664160475,
+      "ci_high": 0.03234844924812034
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.004396876387211899,
+      "ci_low": -0.0024561515033841475,
+      "ci_high": 0.010913663064957469
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.011591478696741856,
+      "ci_low": -0.019423558897243107,
+      "ci_high": -0.003916040100250625
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.0042828735900259296,
+      "ci_low": 0.0019806174596195794,
+      "ci_high": 0.006466528989601818
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.004072681704260652,
+      "ci_low": -0.008458646616541351,
+      "ci_high": 0.01613800125313284
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.004328438400128321,
+      "ci_low": -0.007989156595484059,
+      "ci_high": -0.0008094091344081543
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.007362155388471175,
+      "ci_low": -0.003602756892230576,
+      "ci_high": 0.01848370927318297
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.006252204081389615,
+      "ci_low": -0.010464271018349415,
+      "ci_high": -0.0020646736777169545
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.008145363408521298,
+      "ci_low": -0.019266917293233096,
+      "ci_high": 0.003289473684210528
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.007176406746664597,
+      "ci_low": -0.011582619938406221,
+      "ci_high": -0.0028109609917812413
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.013392857142857147,
+      "ci_low": -0.024044486215538823,
+      "ci_high": -0.0025043076441102537
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.014335283456482087,
+      "ci_low": 0.010612364504314796,
+      "ci_high": 0.017932007038095756
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.009555137844611525,
+      "ci_low": -0.004152960526315788,
+      "ci_high": 0.022869674185463634
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.0007421120663681631,
+      "ci_low": -0.005878791198858742,
+      "ci_high": 0.004269110673056913
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.02036340852130327,
+      "ci_low": 0.007362155388471174,
+      "ci_high": 0.03312969924812032
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.0007445862937515582,
+      "ci_low": -0.005248909649034433,
+      "ci_high": 0.006755567429048309
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.009946741854636593,
+      "ci_low": -0.00344611528822055,
+      "ci_high": 0.022869674185463647
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.0006976260815313479,
+      "ci_low": -0.005755694639630716,
+      "ci_high": 0.007017069618649528
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.008145363408521305,
+      "ci_low": -0.002192982456140352,
+      "ci_high": 0.018327067669172924
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.0015771094778251587,
+      "ci_low": -0.0034036868165012854,
+      "ci_high": 0.0002681483731725931
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.0006265664160401012,
+      "ci_low": -0.0054863721804511295,
+      "ci_high": 0.007048872180451128
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.004848461634491056,
+      "ci_low": -0.0062710339152035,
+      "ci_high": -0.0034198443647278152
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.0003132832080200504,
+      "ci_low": -0.006422305764411031,
+      "ci_high": 0.0070488721804511266
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.004035995754215214,
+      "ci_low": -0.005741445935466574,
+      "ci_high": -0.0024005711911658256
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.00344611528822055,
+      "ci_low": -0.011748120300751874,
+      "ci_high": 0.004385964912280706
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.0050839932545089055,
+      "ci_low": -0.007610897679413067,
+      "ci_high": -0.002688675367643958
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.009476817042606521,
+      "ci_low": -0.002271303258145361,
+      "ci_high": 0.02114857456140351
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.0007300849738230755,
+      "ci_low": -0.0033905157233341285,
+      "ci_high": 0.0019455665930548918
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.004072681704260651,
+      "ci_low": -0.0032894736842105253,
+      "ci_high": 0.011434837092731829
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.0029230625064113956,
+      "ci_low": -0.004881490348398235,
+      "ci_high": -0.0009472438457192992
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.003759398496240604,
+      "ci_low": -0.004229323308270673,
+      "ci_high": 0.011750078320802028
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.0005613795737799697,
+      "ci_low": -0.0029399560565672466,
+      "ci_high": 0.0017608107377526491
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.004542606516290729,
+      "ci_low": -0.005797697368421056,
+      "ci_high": 0.014178023182957406
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.0014201890506999328,
+      "ci_low": -0.005003183104758121,
+      "ci_high": 0.001972727315868815
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.02286967418546367,
+      "ci_low": -0.042138549498746874,
+      "ci_high": -0.0028959116541353216
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.015065368430305162,
+      "ci_low": 0.009660365286697002,
+      "ci_high": 0.020383115514236244
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.005482456140350873,
+      "ci_low": -0.010573308270676693,
+      "ci_high": 0.02130325814536339
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.0021809504400432324,
+      "ci_low": -0.0031369965630666497,
+      "ci_high": 0.00726455098034117
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.016604010025062666,
+      "ci_low": 0.0003132832080200533,
+      "ci_high": 0.03235040726817048
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.001305965867531528,
+      "ci_low": -0.005372357933923899,
+      "ci_high": 0.007686576711313743
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.0054041353383458635,
+      "ci_low": -0.013706140350877178,
+      "ci_high": 0.024671052631578948
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.002117815132231281,
+      "ci_low": -0.005731431040386475,
+      "ci_high": 0.009777542029105885
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.002275312855517635,
+      "ci_low": -0.00924345847554039,
+      "ci_high": 0.014362912400455062
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.00319685046087842,
+      "ci_low": -0.0014374460999470673,
+      "ci_high": 0.008258683893469692
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.01706484641638227,
+      "ci_low": -0.025028441410693963,
+      "ci_high": -0.00924345847554039
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.02084686467172506,
+      "ci_low": 0.016384089478673314,
+      "ci_high": 0.025320219432941233
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.009954493742889649,
+      "ci_low": -0.01749146757679181,
+      "ci_high": -0.0028405858930602773
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.017502342674462837,
+      "ci_low": 0.01300549659462966,
+      "ci_high": 0.021661165787184675
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.012229806598407276,
+      "ci_low": -0.019055745164960187,
+      "ci_high": -0.005684726962457322
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.018250903873292368,
+      "ci_low": 0.013896049297080196,
+      "ci_high": 0.022445484063741115
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.024601820250284394,
+      "ci_low": 0.010736632536973842,
+      "ci_high": 0.03988907849829353
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.02394320798633086,
+      "ci_low": 0.01677614227310615,
+      "ci_high": 0.031438529723004774
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.003981797497155857,
+      "ci_low": -0.015431242889647348,
+      "ci_high": 0.006754835039817967
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.06401710369035624,
+      "ci_low": 0.056205096412020074,
+      "ci_high": 0.07189409931492081
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.003555176336746306,
+      "ci_low": -0.0072543373151308385,
+      "ci_high": 0.014149601820250284
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.0598561999584766,
+      "ci_low": 0.051955447364910326,
+      "ci_high": 0.06762773256235985
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.004479522184300344,
+      "ci_low": -0.005759385665529008,
+      "ci_high": 0.014718430034129693
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.06414187715149264,
+      "ci_low": 0.056091017802748784,
+      "ci_high": 0.07196321248325946
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.0028441410693970464,
+      "ci_low": -0.009101251422070532,
+      "ci_high": 0.015358361774744025
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.003734580622289774,
+      "ci_low": -0.008213394900385789,
+      "ci_high": 0.0009007490948285296
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.01222980659840728,
+      "ci_low": -0.019340159271899887,
+      "ci_high": -0.005258105802047767
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.015584980172888835,
+      "ci_low": 0.011673664492181081,
+      "ci_high": 0.019564754394913196
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.009385665529010236,
+      "ci_low": -0.017064846416382253,
+      "ci_high": -0.0015642775881683742
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.015649509183249487,
+      "ci_low": 0.011353129241752,
+      "ci_high": 0.01984035390814853
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.011660978384527872,
+      "ci_low": -0.018771331058020473,
+      "ci_high": -0.004835039817974971
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.015163136846968411,
+      "ci_low": 0.010929377242913915,
+      "ci_high": 0.019213668094937325
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.017989192263936284,
+      "ci_low": 0.00362627986348123,
+      "ci_high": 0.033134243458475536
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.006892454920395695,
+      "ci_low": 0.00037682073873974075,
+      "ci_high": 0.013504502029940134
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.003626279863481223,
+      "ci_low": -0.013722980659840726,
+      "ci_high": 0.006257110352673498
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.03784009736651278,
+      "ci_low": 0.031302767915349784,
+      "ci_high": 0.04447963083945035
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.0013509670079635931,
+      "ci_low": -0.011804963026166097,
+      "ci_high": 0.008959044368600686
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.03873047799020928,
+      "ci_low": 0.03165293860413187,
+      "ci_high": 0.04565311242439098
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.0005688282138794085,
+      "ci_low": -0.009741183162684871,
+      "ci_high": 0.010736632536973835
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.03932034555163793,
+      "ci_low": 0.03219547109361355,
+      "ci_high": 0.04626829420799055
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.00042662116040955784,
+      "ci_low": -0.007394766780432315,
+      "ci_high": 0.0068259385665528985
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.007672696024759795,
+      "ci_low": 0.005496270053733701,
+      "ci_high": 0.009821904176806217
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0028441410693970407,
+      "ci_low": -0.0076791808873720125,
+      "ci_high": 0.0018486916951080772
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.011160587680407745,
+      "ci_low": 0.009414102454031724,
+      "ci_high": 0.012860665369872761
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.0022753128555176344,
+      "ci_low": -0.005546075085324234,
+      "ci_high": 0.0008532423208191126
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.007835807049786382,
+      "ci_low": 0.006403884283812913,
+      "ci_high": 0.00917826146256323
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.001564277588168373,
+      "ci_low": -0.004977246871444824,
+      "ci_high": 0.0015642775881683734
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.009682594536478503,
+      "ci_low": 0.008082676348207536,
+      "ci_high": 0.011167357298044927
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.0009243458475540385,
+      "ci_low": -0.008176905574516488,
+      "ci_high": 0.01024068543799774
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.016989488265329623,
+      "ci_low": 0.013489281725421909,
+      "ci_high": 0.020440824809770372
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.00035551763367463064,
+      "ci_low": -0.006399317406143345,
+      "ci_high": 0.00568828213879408
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.025462155300081658,
+      "ci_low": 0.02258532626987735,
+      "ci_high": 0.028331404024494106
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.002275312855517632,
+      "ci_low": -0.006541524459613189,
+      "ci_high": 0.0018504692832764576
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.018810376713572826,
+      "ci_low": 0.01646146786670816,
+      "ci_high": 0.0209922790452367
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.0009243458475540418,
+      "ci_low": -0.003412969283276449,
+      "ci_high": 0.004906143344709897
+    },
+    {
+      "dataset": "arc",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.02263749672755486,
+      "ci_low": 0.020054751053781676,
+      "ci_high": 0.025076496710666436
+    },
+    {
+      "dataset": "arc",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.017064846416382246,
+      "ci_low": -0.0007821387940841821,
+      "ci_high": 0.03512691979522185
+    },
+    {
+      "dataset": "arc",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.010097033344933929,
+      "ci_low": -0.017357804760062073,
+      "ci_high": -0.0028013442393973395
+    },
+    {
+      "dataset": "arc",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0032707622298065926,
+      "ci_low": -0.013794084186575656,
+      "ci_high": 0.0076098549488054735
+    },
+    {
+      "dataset": "arc",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.012377942066431124,
+      "ci_low": 0.006451011671494991,
+      "ci_high": 0.018349869881294643
+    },
+    {
+      "dataset": "arc",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.0009243458475540387,
+      "ci_low": -0.010736632536973833,
+      "ci_high": 0.01294084186575654
+    },
+    {
+      "dataset": "arc",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.019920101276636456,
+      "ci_low": 0.013238957621160242,
+      "ci_high": 0.02660126446837486
+    },
+    {
+      "dataset": "arc",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.00035551763367463335,
+      "ci_low": -0.011447667804323098,
+      "ci_high": 0.011163253697383394
+    },
+    {
+      "dataset": "arc",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.01668284882408307,
+      "ci_low": 0.009913533468179705,
+      "ci_high": 0.02328800291576622
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.014897430003085858,
+      "ci_low": -0.021133959758141925,
+      "ci_high": -0.008830738620485942
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.007707126866433321,
+      "ci_low": -0.009415169177856404,
+      "ci_high": -0.005977011184082487
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.011429285102245909,
+      "ci_low": -0.018782316042090106,
+      "ci_high": -0.004053701803504296
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.011889186375055778,
+      "ci_low": -0.01458324911105224,
+      "ci_high": -0.009257538637751023
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.01200774825234427,
+      "ci_low": -0.020176922907264614,
+      "ci_high": -0.003807168437814155
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.01347506181420044,
+      "ci_low": -0.016710167502117637,
+      "ci_high": -0.01023035270829252
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.011187961300756034,
+      "ci_low": -0.01880672789453485,
+      "ci_high": -0.0038014147266340623
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.0134233563174945,
+      "ci_low": -0.01655030165464084,
+      "ci_high": -0.010089814127070086
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.006419209898843601,
+      "ci_low": -0.012933107211454143,
+      "ci_high": 0.000266809033385931
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.0014614932736169157,
+      "ci_low": -0.0010308967512391552,
+      "ci_high": 0.003969049589388477
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.006852680439389203,
+      "ci_low": -0.0012982892422446796,
+      "ci_high": 0.014770277603385772
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.0015981102759195745,
+      "ci_low": -0.0021508132971184424,
+      "ci_high": 0.005309466110994398
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.016613085483506228,
+      "ci_low": 0.007915584260568966,
+      "ci_high": 0.025288103587768153
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.007362976304564434,
+      "ci_low": 0.002997321538091929,
+      "ci_high": 0.011780522792124054
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.01729964479834246,
+      "ci_low": 0.009051724321888653,
+      "ci_high": 0.02543740345231452
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-all",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.009810895790039843,
+      "ci_low": 0.005633433840828106,
+      "ci_high": 0.014375424338490936
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.010323258040681805,
+      "ci_low": -0.015101425763666836,
+      "ci_high": -0.005408611408560262
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.005494143627643316,
+      "ci_low": -0.007154012075842872,
+      "ci_high": -0.0038456823882188976
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0045194285906390045,
+      "ci_low": -0.0114565578917307,
+      "ci_high": 0.0024546736381757597
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.004323227088930713,
+      "ci_low": -0.006559299612602269,
+      "ci_high": -0.0020465523482668256
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.00404950370802793,
+      "ci_low": -0.012090575792679267,
+      "ci_high": 0.0040876223021792234
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.0045968568501551016,
+      "ci_low": -0.007440997446701336,
+      "ci_high": -0.0017553195431155963
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.0060450742725677645,
+      "ci_low": -0.01324447292534321,
+      "ci_high": 0.0009439376534114393
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.004453816599833476,
+      "ci_low": -0.007178094977900586,
+      "ci_high": -0.0016805433056042568
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.004442302491432115,
+      "ci_low": -0.010732944675096076,
+      "ci_high": 0.001990410322354115
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.0007063574962680944,
+      "ci_low": -0.0017750557765551132,
+      "ci_high": 0.003175852448099666
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.004846701056429587,
+      "ci_low": -0.0032762240990729485,
+      "ci_high": 0.012919692138309185
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.001185829089683646,
+      "ci_low": -0.002136553275926051,
+      "ci_high": 0.004445002399524833
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.016368163106854253,
+      "ci_low": 0.007847383986670071,
+      "ci_high": 0.024789791261506166
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.004970903677080317,
+      "ci_low": 0.0010101811212559235,
+      "ci_high": 0.009019080568549859
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.014765998060690991,
+      "ci_low": 0.007160675423804921,
+      "ci_high": 0.022509482266948447
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-inside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.00654973303021838,
+      "ci_low": 0.002812687376118057,
+      "ci_high": 0.010527201351219234
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.004182893754798889,
+      "ci_low": -0.010837020795662134,
+      "ci_high": 0.0022541050429062412
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": -0.0017744668433451634,
+      "ci_low": -0.002918348479172274,
+      "ci_high": -0.0006976050532215952
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0006268089867069997,
+      "ci_low": -0.004691004377041016,
+      "ci_high": 0.003446575676388929
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.004100730580007853,
+      "ci_low": -0.005110550793139095,
+      "ci_high": -0.003146187621764438
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.0016096080936465317,
+      "ci_low": -0.005451223460210621,
+      "ci_high": 0.002110673418040923
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": -0.0038667214972042535,
+      "ci_low": -0.00478183001760266,
+      "ci_high": -0.002922756018583686
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.0023519326215886683,
+      "ci_low": -0.006680766867734659,
+      "ci_high": 0.001787824515663782
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-common",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": -0.004284126850370117,
+      "ci_low": -0.0054883612949981906,
+      "ci_high": -0.0030359458899277937
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.00047402043269740966,
+      "ci_low": -0.007408970485935247,
+      "ci_high": 0.006342074937924262
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 3.674456542554008e-05,
+      "ci_low": -0.0016075929206681113,
+      "ci_high": 0.0015642770501153827
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.0048544914896752845,
+      "ci_low": 0.000445872189873113,
+      "ci_high": 0.009311084202055201
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": -0.00025150834548767,
+      "ci_low": -0.0016080593422931459,
+      "ci_high": 0.0010378490581828181
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.0031998823371125673,
+      "ci_low": -0.0011899978771620562,
+      "ci_high": 0.007715140705694024
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.000836003134060161,
+      "ci_low": -0.00045931406119856244,
+      "ci_high": 0.0021987918448732177
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.0026288817677169677,
+      "ci_low": -0.0023634396292956956,
+      "ci_high": 0.007561228447597255
+    },
+    {
+      "dataset": "macro",
+      "part": "cross-outside32",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.0010970686984525496,
+      "ci_low": -0.0005893288833665508,
+      "ci_high": 0.0028879062657832283
+    },
+    {
+      "dataset": "macro",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.0039682820587347055,
+      "ci_low": -0.015093358460501768,
+      "ci_high": 0.007451329394807349
+    },
+    {
+      "dataset": "macro",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 1,
+      "metric": "mean_full_probability",
+      "estimate": 0.0006696129308425544,
+      "ci_low": -0.002576519843826472,
+      "ci_high": 0.004043005998634773
+    },
+    {
+      "dataset": "macro",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -7.790433245697705e-06,
+      "ci_low": -0.00902764097781313,
+      "ci_high": 0.008822178256507454
+    },
+    {
+      "dataset": "macro",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 2,
+      "metric": "mean_full_probability",
+      "estimate": 0.001437337435171316,
+      "ci_low": -0.0018308148266263414,
+      "ci_high": 0.00477238501302833
+    },
+    {
+      "dataset": "macro",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.013168280769741685,
+      "ci_low": 0.0038308091838694103,
+      "ci_high": 0.022701646618751143
+    },
+    {
+      "dataset": "macro",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 3,
+      "metric": "mean_full_probability",
+      "estimate": 0.004134900543020156,
+      "ci_low": 0.000254948241643381,
+      "ci_high": 0.008069861425034183
+    },
+    {
+      "dataset": "macro",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.012137116292974023,
+      "ci_low": 0.002399474494419024,
+      "ci_high": 0.02182562343523914
+    },
+    {
+      "dataset": "macro",
+      "part": "inside-minus-outside",
+      "contrast": "own-minus-wrong",
+      "exit": 4,
+      "metric": "mean_full_probability",
+      "estimate": 0.00545266433176583,
+      "ci_low": 0.0012534873161392903,
+      "ci_high": 0.009683348787828288
+    }
+  ]
+}

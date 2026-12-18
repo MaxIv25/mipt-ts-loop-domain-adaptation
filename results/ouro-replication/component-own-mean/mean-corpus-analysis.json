@@ -1,0 +1,2152 @@
+{
+  "valid_letter_probability": [
+    {
+      "dataset": "medqa",
+      "part": "base",
+      "valid_letter_probability": [
+        0.6035940160789132,
+        0.7507889838383628,
+        0.7127567006289208,
+        0.6633821929283449
+      ]
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "valid_letter_probability": [
+        0.9142999684973558,
+        0.9961980884083228,
+        0.9984617206694252,
+        0.9987399406075794
+      ]
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "valid_letter_probability": [
+        0.9134520236558209,
+        0.991982780537897,
+        0.9969910836969385,
+        0.9982268390029422
+      ]
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "valid_letter_probability": [
+        0.6022517736395928,
+        0.7818753305131165,
+        0.7731782937100826,
+        0.7360844378732181
+      ]
+    },
+    {
+      "dataset": "aqua",
+      "part": "base",
+      "valid_letter_probability": [
+        0.16970481648295668,
+        0.5663095430060212,
+        0.6026048112306024,
+        0.6100788283026982
+      ]
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "valid_letter_probability": [
+        0.9779844921192383,
+        0.9979491740292668,
+        0.9987920893158582,
+        0.9989276232184258
+      ]
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "valid_letter_probability": [
+        0.9765282296762459,
+        0.9971721189921527,
+        0.9980555959990587,
+        0.9982309062772422
+      ]
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "valid_letter_probability": [
+        0.17330858455757808,
+        0.6528323398519144,
+        0.774534250281015,
+        0.8038813240221937
+      ]
+    },
+    {
+      "dataset": "arc",
+      "part": "base",
+      "valid_letter_probability": [
+        0.49157392928517313,
+        0.8039721181252178,
+        0.7873688382164652,
+        0.7540365604620379
+      ]
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "valid_letter_probability": [
+        0.9345320933230167,
+        0.9981093737064128,
+        0.9996887143253844,
+        0.9997181723115731
+      ]
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "valid_letter_probability": [
+        0.9384291946739556,
+        0.9950704998591863,
+        0.9982348268699153,
+        0.9989153114167327
+      ]
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "valid_letter_probability": [
+        0.5227188960618694,
+        0.9005816340237384,
+        0.9595550456011237,
+        0.9629518095315147
+      ]
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "base",
+      "valid_letter_probability": [
+        0.6392822671197447,
+        0.8812842204052,
+        0.8586212915299208,
+        0.8238006911365549
+      ]
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "valid_letter_probability": [
+        0.9555963552874484,
+        0.9955932499876742,
+        0.997636692479478,
+        0.9981885298580608
+      ]
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "valid_letter_probability": [
+        0.9608910001492846,
+        0.9951729947992319,
+        0.9976286165786059,
+        0.9980387896912261
+      ]
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "valid_letter_probability": [
+        0.619104221712938,
+        0.9020238140803734,
+        0.9144332437306228,
+        0.9063059477794706
+      ]
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "base",
+      "valid_letter_probability": [
+        0.34960488548919266,
+        0.8184608231074104,
+        0.8195841530757684,
+        0.8042824127904475
+      ]
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "valid_letter_probability": [
+        0.9848011747138156,
+        0.996646068332284,
+        0.9984312744387768,
+        0.9987302173524029
+      ]
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "valid_letter_probability": [
+        0.9845414865578125,
+        0.9960901001913678,
+        0.9980314981210178,
+        0.9980326578675875
+      ]
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "valid_letter_probability": [
+        0.36141597223703154,
+        0.879704053229436,
+        0.9244217701659916,
+        0.9338810638439349
+      ]
+    }
+  ],
+  "bootstrap": [
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.0005236973029589045,
+      "ci_low": -0.018201754385964917,
+      "ci_high": 0.018198481277821428
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.06589851897785864,
+      "ci_low": 0.06332636309820457,
+      "ci_high": 0.06858942707239607
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.31070595241844173,
+      "ci_low": 0.3046128858217924,
+      "ci_high": 0.31704759426943924
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.07174653050536792,
+      "ci_low": 0.0490933490442524,
+      "ci_high": 0.09453063629222314
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.10269109026706104,
+      "ci_low": 0.09610509224830431,
+      "ci_high": 0.10948661431087711
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.2454091045699571,
+      "ci_low": 0.23876832106206478,
+      "ci_high": 0.2527018055850188
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.08418434145064155,
+      "ci_low": 0.05957056821157376,
+      "ci_high": 0.10840534171249025
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.1525317293682055,
+      "ci_low": 0.14350644416745945,
+      "ci_high": 0.16124365502646915
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.28570502004050385,
+      "ci_low": 0.280755668546834,
+      "ci_high": 0.29090535063911566
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.08915946582875098,
+      "ci_low": 0.06440822204765645,
+      "ci_high": 0.11403836082744177
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.17677264773016502,
+      "ci_low": 0.1674665962670524,
+      "ci_high": 0.18598998595054544
+    },
+    {
+      "dataset": "medqa",
+      "part": "full",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.33535774767923643,
+      "ci_low": 0.3311277502127863,
+      "ci_high": 0.3397718867953948
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.0028803351662739056,
+      "ci_low": -0.015972767740246134,
+      "ci_high": 0.01034302173343806
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.06532172530850638,
+      "ci_low": 0.0630540585710751,
+      "ci_high": 0.06757524626769026
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.3098580075769082,
+      "ci_low": 0.30510456526542695,
+      "ci_high": 0.3146285852756478
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.009819324430479195,
+      "ci_low": -0.02762503273108144,
+      "ci_high": 0.008379156847342218
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.06001780019943785,
+      "ci_low": 0.054781869198440615,
+      "ci_high": 0.06524703615429728
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.24119379669953334,
+      "ci_low": 0.23535345107223862,
+      "ci_high": 0.24748421109625887
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.012045037968054471,
+      "ci_low": -0.034302173343807266,
+      "ci_high": 0.010212097407698332
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.07837214254706425,
+      "ci_low": 0.07179038068070331,
+      "ci_high": 0.08504232369853044
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.2842343830680197,
+      "ci_low": 0.27960544380008473,
+      "ci_high": 0.28909009601680175
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.009426551453260028,
+      "ci_low": -0.029719821942916974,
+      "ci_high": 0.011521340665095555
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.09540616777915864,
+      "ci_low": 0.08947386864121323,
+      "ci_high": 0.10136410292588736
+    },
+    {
+      "dataset": "medqa",
+      "part": "mean",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.3348446460745972,
+      "ci_low": 0.33065890364713074,
+      "ci_high": 0.3391968570239214
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.005629746006808054,
+      "ci_low": -0.011131840796019915,
+      "ci_high": 0.023173605655930865
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": -0.0002716359496743602,
+      "ci_low": -0.002515785269525524,
+      "ci_high": 0.001990071083123951
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": -0.001342242439320421,
+      "ci_low": -0.007670961572404448,
+      "ci_high": 0.005158040435039313
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.06703325477873788,
+      "ci_low": 0.0460853626603823,
+      "ci_high": 0.08850484420005233
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.04594640644784898,
+      "ci_low": 0.04012645617401114,
+      "ci_high": 0.05178765416248392
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.031086346674752238,
+      "ci_low": 0.022455091891755118,
+      "ci_high": 0.039914616239077674
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.0649384655669023,
+      "ci_low": 0.04320502749410841,
+      "ci_high": 0.08693375229117559
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.08117084296675227,
+      "ci_low": 0.07414077807022648,
+      "ci_high": 0.08791221290416022
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.0604215930811634,
+      "ci_low": 0.055135323487340016,
+      "ci_high": 0.06612821258180698
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.0683424980361351,
+      "ci_low": 0.045692589683163136,
+      "ci_high": 0.09099240638910697
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.089023522896719,
+      "ci_low": 0.08194329345821931,
+      "ci_high": 0.09590307410323079
+    },
+    {
+      "dataset": "medqa",
+      "part": "residual",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.07270224494487264,
+      "ci_low": 0.06668048373695364,
+      "ci_high": 0.07870426785974421
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.003937007874015767,
+      "ci_low": -0.03937007874015749,
+      "ci_high": 0.031496062992125984
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.17154339486016904,
+      "ci_low": 0.16114898763312605,
+      "ci_high": 0.18177701502855748
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.8082796756362814,
+      "ci_low": 0.7956003991478505,
+      "ci_high": 0.8204654540612792
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.03215223097112857,
+      "ci_low": -0.03346456692913387,
+      "ci_high": 0.09842519685039365
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.16851558846866083,
+      "ci_low": 0.1473151895132147,
+      "ci_high": 0.1902617019834055
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.43163963102324504,
+      "ci_low": 0.4173999085035862,
+      "ci_high": 0.44679926667995484
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.07611548556430449,
+      "ci_low": 0.01574803149606296,
+      "ci_high": 0.13713910761154854
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.24079070609812872,
+      "ci_low": 0.21341187930881464,
+      "ci_high": 0.2687087265282386
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.39618727808525617,
+      "ci_low": 0.37821414683632637,
+      "ci_high": 0.41416158710733053
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.08202099737532804,
+      "ci_low": 0.022965879265091835,
+      "ci_high": 0.1437007874015748
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.25781467120597235,
+      "ci_low": 0.2280439521278745,
+      "ci_high": 0.2877476431497072
+    },
+    {
+      "dataset": "aqua",
+      "part": "full",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.3888487949157272,
+      "ci_low": 0.3687181948764755,
+      "ci_high": 0.409884215639779
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.0019685039370078952,
+      "ci_low": -0.02427821522309712,
+      "ci_high": 0.020341207349081354
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.16962228004332525,
+      "ci_low": 0.15990988358518377,
+      "ci_high": 0.17898595050868848
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.8068234131932895,
+      "ci_low": 0.7949289614667672,
+      "ci_high": 0.8180438965141995
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0341207349081365,
+      "ci_low": -0.08597440944881891,
+      "ci_high": 0.017716535433070845
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.09607950432903656,
+      "ci_low": 0.08826628364482017,
+      "ci_high": 0.10424465549035411
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.43086257598613154,
+      "ci_low": 0.41670135998975927,
+      "ci_high": 0.4460341117382763
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.016404199475065634,
+      "ci_low": -0.05577427821522311,
+      "ci_high": 0.02099737532808397
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.10759297875900603,
+      "ci_low": 0.09858888051950217,
+      "ci_high": 0.11671407769935777
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.3954507847684558,
+      "ci_low": 0.3775729051821589,
+      "ci_high": 0.4134453120838949
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.007217847769028828,
+      "ci_low": -0.032808398950131254,
+      "ci_high": 0.04790026246719158
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.11665281524501667,
+      "ci_low": 0.10528681583745979,
+      "ci_high": 0.12754620408911058
+    },
+    {
+      "dataset": "aqua",
+      "part": "mean",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.3881520779745434,
+      "ci_low": 0.3679483215401172,
+      "ci_high": 0.40917192885709447
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -1.857656635691699e-17,
+      "ci_low": -0.03543307086614173,
+      "ci_high": 0.03543307086614172
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.0012298547965895335,
+      "ci_low": -0.002015377926105721,
+      "ci_high": 0.004403439823339904
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.003603768074621343,
+      "ci_low": -0.008744346595322151,
+      "ci_high": 0.015934267525303518
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.047900262467191604,
+      "ci_low": -0.012467191601049905,
+      "ci_high": 0.10761154855643047
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.07080060123948535,
+      "ci_low": 0.054124334829440256,
+      "ci_high": 0.08781219368255644
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.08652279684589341,
+      "ci_low": 0.06178520541131906,
+      "ci_high": 0.11116487585895295
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.06824146981627299,
+      "ci_low": 0.01312335958005245,
+      "ci_high": 0.12401574803149605
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.15696019923517324,
+      "ci_low": 0.1343491622970411,
+      "ci_high": 0.18041065814459623
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.17192943905041194,
+      "ci_low": 0.15023776952414636,
+      "ci_high": 0.1940970632120372
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.073490813648294,
+      "ci_low": 0.01902887139107609,
+      "ci_high": 0.129265091863517
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.1796211550391525,
+      "ci_low": 0.15462438424770808,
+      "ci_high": 0.20490438317543236
+    },
+    {
+      "dataset": "aqua",
+      "part": "residual",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.19380249571949504,
+      "ci_low": 0.17103465876655297,
+      "ci_high": 0.2172144011729322
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.0757963594994312,
+      "ci_low": 0.05176336746302614,
+      "ci_high": 0.09954493742889646
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.20975383808132667,
+      "ci_low": 0.19861148524956562,
+      "ci_high": 0.2204895624703812
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.442958164037842,
+      "ci_low": 0.43263952449788695,
+      "ci_high": 0.452693036140182
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.02673492605233218,
+      "ci_low": 0.008674630261660966,
+      "ci_high": 0.044368600682593864
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.252404564281709,
+      "ci_low": 0.24095806690574684,
+      "ci_high": 0.264261955463507
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.1941372555811949,
+      "ci_low": 0.18672897008629602,
+      "ci_high": 0.20156340355381688
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.03398748577929461,
+      "ci_low": 0.01706129124004549,
+      "ci_high": 0.051194539249146784
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.2960033960887425,
+      "ci_low": 0.2844249989888055,
+      "ci_high": 0.30777372295238126
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.2123198761089164,
+      "ci_low": 0.20576704091524026,
+      "ci_high": 0.21893428306718624
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.03569397042093289,
+      "ci_low": 0.018202502844141048,
+      "ci_high": 0.053188993174061464
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.3336349540175997,
+      "ci_low": 0.3211567395515685,
+      "ci_high": 0.34658527680171314
+    },
+    {
+      "dataset": "arc",
+      "part": "full",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.2456816118495358,
+      "ci_low": 0.2374265086963926,
+      "ci_high": 0.25403212413474896
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.04550625711035267,
+      "ci_low": 0.027872582480091015,
+      "ci_high": 0.0628555176336746
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.15769997798880375,
+      "ci_low": 0.1521299606127808,
+      "ci_high": 0.16316637222221533
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.44685526538878234,
+      "ci_low": 0.43733994214813326,
+      "ci_high": 0.45562661129783044
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0019908987485779688,
+      "ci_low": -0.010523321956769058,
+      "ci_high": 0.006825938566552892
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.11816621669648969,
+      "ci_low": 0.11282597950651906,
+      "ci_high": 0.12370654857914788
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.1910983817339693,
+      "ci_low": 0.18409681750932366,
+      "ci_high": 0.1980523903454412
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.004692832764505148,
+      "ci_low": -0.012944397042093317,
+      "ci_high": 0.00398179749715583
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.14719747092683472,
+      "ci_low": 0.14097693802514533,
+      "ci_high": 0.15353693075285665
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.21086598865344902,
+      "ci_low": 0.20447162149472056,
+      "ci_high": 0.21729723033031365
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.01066552901023893,
+      "ci_low": -0.021046643913538127,
+      "ci_high": -0.0005652730375426824
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.17008429477445544,
+      "ci_low": 0.16187529418464847,
+      "ci_high": 0.17848295426842814
+    },
+    {
+      "dataset": "arc",
+      "part": "mean",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.2448787509546961,
+      "ci_low": 0.23665148706278025,
+      "ci_high": 0.2532141159195227
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.05915813424345852,
+      "ci_low": 0.038395904436860036,
+      "ci_high": 0.07935509101251427
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.06535879428298975,
+      "ci_low": 0.05560041461446482,
+      "ci_high": 0.074979247369978
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.031144966776695506,
+      "ci_low": 0.020307579614762334,
+      "ci_high": 0.042495170041667106
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.026877133105802038,
+      "ci_low": 0.009239903299203602,
+      "ci_high": 0.04394197952218432
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.20637870470283967,
+      "ci_low": 0.19405991330779915,
+      "ci_high": 0.21876122157332015
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.09660951589852035,
+      "ci_low": 0.08540275996600838,
+      "ci_high": 0.10744496125925168
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.03441410693970418,
+      "ci_low": 0.017775881683731502,
+      "ci_high": 0.051052332195676904
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.2713728300537083,
+      "ci_low": 0.25968504398168407,
+      "ci_high": 0.28295430902599816
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.17218620738465815,
+      "ci_low": 0.16477752296502704,
+      "ci_high": 0.1796682639802952
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.03412969283276453,
+      "ci_low": 0.01678043230944254,
+      "ci_high": 0.051194539249146756
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.3104368720819483,
+      "ci_low": 0.29804955214099543,
+      "ci_high": 0.32318542756590174
+    },
+    {
+      "dataset": "arc",
+      "part": "residual",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.20891524906947573,
+      "ci_low": 0.19960428054581617,
+      "ci_high": 0.21810368509949865
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.004929577464788755,
+      "ci_low": -0.030985915492957736,
+      "ci_high": 0.02112676056338026
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.10543829106732844,
+      "ci_low": 0.09722614569181288,
+      "ci_high": 0.11390873920206558
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.3163140881677036,
+      "ci_low": 0.3043593551768437,
+      "ci_high": 0.3284865966505578
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.027230046948356786,
+      "ci_low": 0.0014084507042253492,
+      "ci_high": 0.053286384976525845
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.08151470155023004,
+      "ci_low": 0.07260231438759292,
+      "ci_high": 0.0909912800780981
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.11430902958247428,
+      "ci_low": 0.10800164482272513,
+      "ci_high": 0.12078930415967523
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.05446009389671362,
+      "ci_low": 0.026056338028169004,
+      "ci_high": 0.08169014084507045
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.13526298989989607,
+      "ci_low": 0.12374257535634792,
+      "ci_high": 0.14641371271829584
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.13901540094955658,
+      "ci_low": 0.1326392131278334,
+      "ci_high": 0.1451888630995466
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.04859154929577464,
+      "ci_low": 0.019947183098591528,
+      "ci_high": 0.07558685446009394
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.15485722256842652,
+      "ci_low": 0.14240066537266818,
+      "ci_high": 0.16696474238713754
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "full",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.1743878387215078,
+      "ci_low": 0.1662297292902272,
+      "ci_high": 0.18216773510075346
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.003755868544600943,
+      "ci_low": -0.025586854460093882,
+      "ci_high": 0.019014084507042235
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.10417208989740231,
+      "ci_low": 0.09890802110512698,
+      "ci_high": 0.1096230164993654
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.3216087330295393,
+      "ci_low": 0.31094138786342373,
+      "ci_high": 0.332217487427075
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.0021126760563379924,
+      "ci_low": -0.010803990610328676,
+      "ci_high": 0.014553990610328624
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.05482238910429771,
+      "ci_low": 0.051170665279603796,
+      "ci_high": 0.05875887668658076
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.11388877439403336,
+      "ci_low": 0.1078671056845807,
+      "ci_high": 0.12003928080871042
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.0037558685446008964,
+      "ci_low": -0.006572769953051667,
+      "ci_high": 0.013849765258215954
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.07244523488314666,
+      "ci_low": 0.06770664505219781,
+      "ci_high": 0.07715736961651812
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.13900732504868335,
+      "ci_low": 0.1326601114303911,
+      "ci_high": 0.14513565169750134
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.014788732394366197,
+      "ci_low": -0.02488262910798124,
+      "ci_high": -0.005399061032863883
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.08675244890991314,
+      "ci_low": 0.08132840136723267,
+      "ci_high": 0.09227900289316086
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "mean",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.17423809855467148,
+      "ci_low": 0.16608540239269629,
+      "ci_high": 0.1820090677375269
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": -0.018075117370892037,
+      "ci_low": -0.04225352112676057,
+      "ci_high": 0.0065786384976525905
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.0037182520739805253,
+      "ci_low": -0.004253706784327594,
+      "ci_high": 0.01198256931922281
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": -0.020178045406807073,
+      "ci_low": -0.033108213108888375,
+      "ci_high": -0.006935692177392953
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.019248826291079792,
+      "ci_low": -0.005868544600938975,
+      "ci_high": 0.04460093896713613
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.03942737132819447,
+      "ci_low": 0.0306934851006365,
+      "ci_high": 0.048499090584115064
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.02073959367517455,
+      "ci_low": 0.012426022287303391,
+      "ci_high": 0.02879609676926667
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.045070422535211235,
+      "ci_low": 0.017605633802816895,
+      "ci_high": 0.07159624413145539
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.09173247386389337,
+      "ci_low": 0.08086185988197259,
+      "ci_high": 0.10227185084018099
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.05581195220070098,
+      "ci_low": 0.0482824287620486,
+      "ci_high": 0.06295832268736522
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.045070422535211256,
+      "ci_low": 0.016666666666666656,
+      "ci_high": 0.0716021126760564
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.10874475046816635,
+      "ci_low": 0.09658081962239384,
+      "ci_high": 0.12045801375861806
+    },
+    {
+      "dataset": "mmlu_med",
+      "part": "residual",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.08250525664291651,
+      "ci_low": 0.07300388187597046,
+      "ci_high": 0.09132812488336592
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.024279448621553904,
+      "ci_low": 0.003602756892230564,
+      "ci_high": 0.04495614035087716
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.17535979535636875,
+      "ci_low": 0.1689750924314648,
+      "ci_high": 0.1816681444437242
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.6351962892246226,
+      "ci_low": 0.6248867825919032,
+      "ci_high": 0.6457247841723837
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.06986215538847115,
+      "ci_low": 0.043385808270676646,
+      "ci_high": 0.09665178571428581
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.15180373952560852,
+      "ci_low": 0.14100466371432238,
+      "ci_high": 0.1629382105195875
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.17818524522487397,
+      "ci_low": 0.17090339117426234,
+      "ci_high": 0.1859883399793166
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.07503132832080202,
+      "ci_low": 0.051691729323308254,
+      "ci_high": 0.09821428571428571
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.19347585196323444,
+      "ci_low": 0.18192756552016776,
+      "ci_high": 0.20532518391040072
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.17884712136300862,
+      "ci_low": 0.17034698310216953,
+      "ci_high": 0.18793945364869666
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.0704887218045112,
+      "ci_low": 0.0466752819548872,
+      "ci_high": 0.09429824561403508
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.21519682139608548,
+      "ci_low": 0.20266693179976267,
+      "ci_high": 0.22825606504875554
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "full",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.19444780456195487,
+      "ci_low": 0.18429457853572276,
+      "ci_high": 0.20507137602283576
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.008458646616541348,
+      "ci_low": -0.0056430137844611684,
+      "ci_high": 0.02224310776942355
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.16574931576446864,
+      "ci_low": 0.1616524912403572,
+      "ci_high": 0.16988543067634065
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.6349366010686207,
+      "ci_low": 0.6250135203769772,
+      "ci_high": 0.6451194294646239
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.01911027568922305,
+      "ci_low": -0.0007871240601503953,
+      "ci_high": 0.03932095864661654
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.07422590345281006,
+      "ci_low": 0.069229626740621,
+      "ci_high": 0.07917813514029062
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.1776292770839586,
+      "ci_low": 0.1704502779423676,
+      "ci_high": 0.1852535493105181
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.005795739348370915,
+      "ci_low": -0.01221804511278196,
+      "ci_high": 0.023656798245614057
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.08826411380603136,
+      "ci_low": 0.08189335208469041,
+      "ci_high": 0.09477512348470866
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.1784473450452492,
+      "ci_low": 0.16995313536774337,
+      "ci_high": 0.18753503188203657
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.0026629072681704437,
+      "ci_low": -0.01833098370927319,
+      "ci_high": 0.013157894736842085
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.09458647592403983,
+      "ci_low": 0.08771213047184034,
+      "ci_high": 0.1017074667084718
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "mean",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.19375024507714012,
+      "ci_low": 0.18366212387008285,
+      "ci_high": 0.20437273663705965
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.02177318295739346,
+      "ci_low": 0.0040726817042606375,
+      "ci_high": 0.039317042606516285
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.008636588523275762,
+      "ci_low": 0.003960763352656586,
+      "ci_high": 0.013459766543715031
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.011811086747838918,
+      "ci_low": 0.0009719800924517386,
+      "ci_high": 0.02350189505159244
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.046052631578947345,
+      "ci_low": 0.021616541353383475,
+      "ci_high": 0.07049263784461157
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.09974281888265307,
+      "ci_low": 0.08943410094276837,
+      "ci_high": 0.1103182415214603
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.061243230122025406,
+      "ci_low": 0.05172590157178739,
+      "ci_high": 0.07113496800695815
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.06296992481203013,
+      "ci_low": 0.03994360902255636,
+      "ci_high": 0.08536967418546364
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.15539826755357225,
+      "ci_low": 0.14415475448564707,
+      "ci_high": 0.16722891587688846
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.10483761709022256,
+      "ci_low": 0.09529696632907124,
+      "ci_high": 0.11544833525158195
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.059053884711779386,
+      "ci_low": 0.03571036967418544,
+      "ci_high": 0.08239348370927314
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.18122371460490638,
+      "ci_low": 0.16873820126812009,
+      "ci_high": 0.19434396604132784
+    },
+    {
+      "dataset": "mmlu_math",
+      "part": "residual",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.12959865105348634,
+      "ci_low": 0.11854192714424834,
+      "ci_high": 0.1416892130854452
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.018137105095844337,
+      "ci_low": 0.007020347298734924,
+      "ci_high": 0.029244782906869472
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.1455987676686103,
+      "ci_low": 0.14181920499886716,
+      "ci_high": 0.14926763587410202
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.5026908338969782,
+      "ci_low": 0.49791632482022363,
+      "ci_high": 0.5072142715067424
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.045545177973131325,
+      "ci_low": 0.02911561503744476,
+      "ci_high": 0.06202558663183863
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.1513859368186539,
+      "ci_low": 0.1457112398056875,
+      "ci_high": 0.1572271553955676
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.23273605319634902,
+      "ci_low": 0.22866541147043437,
+      "ci_high": 0.23699882202227746
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.06475574700235126,
+      "ci_low": 0.04951307083448874,
+      "ci_high": 0.07965438576329961
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.20361293468364144,
+      "ci_low": 0.19669081914509115,
+      "ci_high": 0.21055564263552196
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.2424149393094483,
+      "ci_low": 0.2378862173057328,
+      "ci_high": 0.2469634474766151
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.06519094094505956,
+      "ci_low": 0.050158704728789485,
+      "ci_high": 0.08014111425500652
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.2276552633836498,
+      "ci_low": 0.22021052588308968,
+      "ci_high": 0.23515922335781791
+    },
+    {
+      "dataset": "macro",
+      "part": "full",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.26774475954559246,
+      "ci_low": 0.2624912874324885,
+      "ci_high": 0.2728409763958859
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.009072039215802255,
+      "ci_low": 0.0008665401283217878,
+      "ci_high": 0.017079911265896117
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.13251307780050126,
+      "ci_low": 0.1298796556920672,
+      "ci_high": 0.13504681522358075
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.504016404051428,
+      "ci_low": 0.49961167101541126,
+      "ci_high": 0.5081712884301506
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": -0.0049416012683265245,
+      "ci_low": -0.017149487079143138,
+      "ci_high": 0.0068556647986022685
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.08066236275641438,
+      "ci_low": 0.07825622947299245,
+      "ci_high": 0.08326121390194406
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.2309345611795252,
+      "ci_low": 0.22698404931974286,
+      "ci_high": 0.23510662746816105
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": -0.004718092462930689,
+      "ci_low": -0.014391910085370246,
+      "ci_high": 0.005184802382666715
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.09877438818441661,
+      "ci_low": 0.09581097063776373,
+      "ci_high": 0.10186171770356975
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.24160116531677142,
+      "ci_low": 0.23709786938741745,
+      "ci_high": 0.24618149977603412
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": -0.006065174471401353,
+      "ci_low": -0.01661635612590763,
+      "ci_high": 0.0038715857657063593
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.11269644052651676,
+      "ci_low": 0.10919484990585435,
+      "ci_high": 0.11626018496670017
+    },
+    {
+      "dataset": "macro",
+      "part": "mean",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.26717276372712967,
+      "ci_low": 0.2619138549438632,
+      "ci_high": 0.27228403474672985
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 1,
+      "metric": "accuracy",
+      "estimate": 0.013697189167353593,
+      "ci_low": 0.002781796955942801,
+      "ci_high": 0.02421158872164114
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 1,
+      "metric": "full_probability",
+      "estimate": 0.01573437074543224,
+      "ci_low": 0.012939594354178895,
+      "ci_high": 0.018515150364732516
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 1,
+      "metric": "valid_letter_probability",
+      "estimate": 0.005007906750605654,
+      "ci_low": 9.736480510890656e-05,
+      "ci_high": 0.010078262291320495
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 2,
+      "metric": "accuracy",
+      "estimate": 0.04142242164435173,
+      "ci_low": 0.026506037829309666,
+      "ci_high": 0.05694347510064449
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 2,
+      "metric": "full_probability",
+      "estimate": 0.09245918052020431,
+      "ci_low": 0.08740649812444433,
+      "ci_high": 0.09760371371593135
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 2,
+      "metric": "valid_letter_probability",
+      "estimate": 0.059240296643273196,
+      "ci_low": 0.05308708846678591,
+      "ci_high": 0.06547163965649404
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 3,
+      "metric": "accuracy",
+      "estimate": 0.05512687793402417,
+      "ci_low": 0.04085136251161207,
+      "ci_high": 0.0695168015338977
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 3,
+      "metric": "full_probability",
+      "estimate": 0.15132692273461987,
+      "ci_low": 0.14502461163337213,
+      "ci_high": 0.1573908519675584
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 3,
+      "metric": "valid_letter_probability",
+      "estimate": 0.11303736176143139,
+      "ci_low": 0.10772683060434994,
+      "ci_high": 0.11861864958436726
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 4,
+      "metric": "accuracy",
+      "estimate": 0.05601746235283685,
+      "ci_low": 0.04160399437998787,
+      "ci_high": 0.07015354878397978
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 4,
+      "metric": "full_probability",
+      "estimate": 0.1738100030181785,
+      "ci_low": 0.16713216186691532,
+      "ci_high": 0.18052409542703235
+    },
+    {
+      "dataset": "macro",
+      "part": "residual",
+      "exit": 4,
+      "metric": "valid_letter_probability",
+      "estimate": 0.13750477948604925,
+      "ci_low": 0.13166792301909358,
+      "ci_high": 0.14349579180330624
+    }
+  ],
+  "reps": 4000,
+  "seed": 2026
+}

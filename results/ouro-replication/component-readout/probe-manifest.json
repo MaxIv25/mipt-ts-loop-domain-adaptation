@@ -1,0 +1,94 @@
+{
+  "scope": "probe",
+  "source_manifest_sha256": "7e2b543d832c19393223b416ff60e4382252cdb387e32aea9a421a9f6fb80d05",
+  "code_sha256": {
+    "component_readout.py": "acbae6c92382c0e320b0035509bdf1d9713effaa969306a67d3293f26d24419b",
+    "component_readout_score.py": "2e8a2ebd10941fa2af336c57a83a18d1b123122ff5e92512cb06773f9a3f0585",
+    "residual_geometry.py": "8047e9591f2604957669e1844ec924c8e42a43ab6fa85895666f8f31739973bb"
+  },
+  "probe_fingerprint": "95181674042d856ceefc7e9c7da7e0a8e153de3e6bda1c7b5bb9ec459a4cf7ae",
+  "probe_count": 960,
+  "dataset_counts": {
+    "arc": 192,
+    "mmlu_math": 192,
+    "aqua": 192,
+    "medqa": 192,
+    "mmlu_med": 192
+  },
+  "base_snapshot": "/data/hf_cache/hub/models--ByteDance--Ouro-1.4B/snapshots/574fa66cb8bf5abdc979642d01cf2b79b16bfab1",
+  "model_ids": [
+    "expanded-medqa-all",
+    "expanded-medqa-all-seed2027",
+    "expanded-medqa-dropout",
+    "expanded-medqa-dropout-seed2027",
+    "expanded-medqa-pair",
+    "expanded-medqa-pair-seed2027",
+    "expanded-aqua-all",
+    "expanded-aqua-all-seed2027",
+    "expanded-aqua-dropout",
+    "expanded-aqua-dropout-seed2027",
+    "expanded-aqua-pair",
+    "expanded-aqua-pair-seed2027",
+    "expanded-arc-all",
+    "expanded-arc-all-seed2027",
+    "expanded-arc-dropout",
+    "expanded-arc-dropout-seed2027",
+    "expanded-arc-pair",
+    "expanded-arc-pair-seed2027",
+    "expanded-mixed-all",
+    "expanded-mixed-all-seed2027",
+    "expanded-mixed-dropout",
+    "expanded-mixed-dropout-seed2027",
+    "expanded-mixed-pair",
+    "expanded-mixed-pair-seed2027"
+  ],
+  "torch": "2.10.0+cu128",
+  "parts": [
+    [
+      "pca32",
+      "common"
+    ],
+    [
+      "pca32",
+      "residual"
+    ],
+    [
+      "dev_mean",
+      "common"
+    ],
+    [
+      "dev_mean",
+      "residual"
+    ],
+    [
+      "query_mean",
+      "common"
+    ],
+    [
+      "query_mean",
+      "residual"
+    ],
+    [
+      "query_direction",
+      "common"
+    ],
+    [
+      "query_direction",
+      "residual"
+    ],
+    [
+      "pca32_norm",
+      "common"
+    ],
+    [
+      "pca32_norm",
+      "residual"
+    ],
+    [
+      "none",
+      "full"
+    ]
+  ],
+  "gpu": "NVIDIA H200",
+  "note": "Readout-only post-norm state additions, no propagation across loops; pca32/dev_mean learned on dev, query_mean/direction opposite seed references; pca32_norm rescales to norm of full state"
+}

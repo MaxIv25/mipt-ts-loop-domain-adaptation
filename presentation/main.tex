@@ -1,0 +1,342 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+\input{brainlab-theme.tex}
+\title[Доменная адаптация Ouro]{Доменная адаптация рекуррентных языковых моделей}
+\author{Максим Иванов \and Арсений Гжибовский}
+\date{18 декабря 2026}
+\hypersetup{pdftitle={Доменная адаптация Ouro},pdfauthor={Максим Иванов, Арсений Гжибовский}}
+\begin{document}
+
+% 1
+{
+\setbeamercolor{background canvas}{bg=berry}
+\setbeamercolor{normal text}{fg=cream,bg=berry}
+\begin{frame}[plain]
+\vspace{1mm}
+\includegraphics[width=3.05cm]{assets/brain_logo.png}
+\vfill
+{\color{frost}\small\bfseries ПРОЕКТ ПО АНАЛИЗУ ВРЕМЕННЫХ РЯДОВ · МФТИ}\par\vspace{3mm}
+{\color{cream}\fontsize{23}{29}\selectfont\bfseries
+Доменная адаптация\par
+рекуррентных LLM}\par\vspace{4mm}
+{\color{apricot}\large Ouro-1.4B: маски LoRA и геометрия состояний}\par
+\vfill
+{\color{cream}\small Максим Иванов \hspace{1em} Арсений Гжибовский}\par
+\vspace{1mm}
+{\color{papaya}\scriptsize 18 декабря 2026}
+\end{frame}
+}
+
+% 2
+\begin{frame}{Глубина как дискретная динамика}
+\begin{columns}[T,totalwidth=\linewidth]
+\column{.62\linewidth}
+\subhead{Ouro-1.4B}
+\small Стек из 24 Transformer-слоёв применяется четыре раза с общими весами.
+\column{.35\linewidth}
+\begin{tcolorbox}[cool]
+\small Индекс $t$ задаёт номер прохода по фиксированному промпту.
+\end{tcolorbox}
+\end{columns}
+\vspace{1mm}
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Latex,
+  stage/.style={rounded corners=2pt,draw=berry,fill=papaya,minimum width=2.35cm,minimum height=1.0cm,align=center,font=\small},
+  arrow/.style={-{Latex[length=2mm]},line width=.9pt,draw=berry}]
+ \node[font=\small,text=berry] (in) at (0,0) {$H_0$};
+ \foreach \i in {1,2,3,4}{
+   \node[stage] (s\i) at ({1.75+2.85*(\i-1)},0) {$F_{\theta}$\, + LoRA\\[-1mm] $m_\i$};
+   \node[font=\scriptsize,text=blue] (o\i) at ({1.75+2.85*(\i-1)},-.97) {exit \i\ : $p_\i$};
+   \draw[arrow,blue] (s\i.south)--(o\i.north);
+ }
+ \draw[arrow](in)--(s1);
+ \draw[arrow](s1)--(s2);\draw[arrow](s2)--(s3);\draw[arrow](s3)--(s4);
+ \draw[draw=berry,dashed] (0.65,.72)--(11.45,.72) node[midway,above,font=\scriptsize,text=berry]{одни и те же веса $\theta$ и $\Delta\theta$};
+\end{tikzpicture}
+\end{center}
+\[
+ H_{t}=F_{\theta}(H_{t-1};m_t\Delta\theta),\qquad
+ h_t=H_{t,\mathrm{last}},\quad p_t=\operatorname{softmax}(W_{\mathrm{LM}}h_t).
+\]
+\takeaway{Как доменная адаптация меняет динамику состояний и полезность разных проходов?}
+\source{\href{https://arxiv.org/abs/2510.25741}{Ouro (Zhu et al., 2025)} · \href{https://arxiv.org/abs/2609.34218}{Loop Dropout (Zhu et al., 2026)} · \href{https://arxiv.org/abs/2106.09685}{LoRA (Hu et al., 2021)}}
+\end{frame}
+
+% Related work
+\begin{frame}{Что уже известно о рекуррентной глубине}
+\begin{tcolorbox}[soft]
+\textcolor{berry}{\bfseries \href{https://arxiv.org/abs/2609.34218}{Loop Dropout (2026)}}\par
+\small При стандартном SFT на GSM8K изолированные поздние обновления LoRA сильнее снижают loss. Случайное маскирование с rescale выравнивает полезность проходов.
+\end{tcolorbox}
+\begin{tcolorbox}[soft]
+\textcolor{berry}{\bfseries \href{https://arxiv.org/abs/2612.25599}{Do Loops Count as Reasoning Steps? (2026)}}\par
+\small Поздние проходы часто повышают уверенность в уже выбранном токене. Изменение состояния и смена ответа требуют отдельных измерений.
+\end{tcolorbox}
+\begin{tcolorbox}[soft]
+\textcolor{berry}{\bfseries \href{https://arxiv.org/abs/2612.17704}{Depth Without Composition (2026)}}\par
+\small Дополнительные проходы улучшают извлечение отдельных фактов, а композиция двух фактов остаётся сложной. Декодируемость скрытого знания сама по себе недостаточна.
+\end{tcolorbox}
+\begin{tcolorbox}[warm]
+\small \textbf{Наш вопрос.} Как меняются полезность позиции LoRA и структура скрытых состояний при адаптации к разным доменам?
+\end{tcolorbox}
+\end{frame}
+
+% 3
+\begin{frame}{Контролируем позицию адаптации}
+\begin{columns}[T,totalwidth=\linewidth]
+\column{.54\linewidth}
+\subhead{Четыре состава train}
+\vspace{1mm}
+{\scriptsize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l p{3.85cm} r@{}}
+\toprule
+Домен & Источники & Метки \\
+\midrule
+Med & MedQA + MedMCQA & 5\,247 \\
+Math & AQuA + GSM8K (MCQ) & 7\,861 \\
+Science & ARC + SciQ + OpenBookQA & 17\,368 \\
+Mixed & смесь трёх доменов & 7\,777 \\
+\bottomrule
+\end{tabular}}
+\vspace{1.5mm}
+\begin{tcolorbox}[soft]
+\small $\sim720$ тыс. входных токенов на run. LoRA rank 16, только $q/v$, SFT по правильной букве.
+\end{tcolorbox}
+\column{.43\linewidth}
+\subhead{Три режима обучения}\par
+\small Standard: четыре включения.\par
+Loop Dropout: $p=0{,}5$, rescale.\par
+Fixed Pair: ровно две позиции.
+\vspace{2mm}
+\subhead{Тестовые маски}\par
+\vspace{1mm}
+\begin{tabular}{@{}ll}
+\mask{\Off}{\Off}{\Off}{\Off} & Base \\
+\mask{\On}{\On}{\On}{\On} & Full \\
+\mask{\On}{\On}{\Off}{\Off} & Early \\
+\mask{\Off}{\Off}{\On}{\On} & Late
+\end{tabular}
+\vspace{0.5mm}
+\end{columns}
+\vspace{1mm}
+\begin{tcolorbox}[warm]
+\small \textbf{24 адаптера} = 4 train $\times$ 3 recipe $\times$ 2 seed.
+\textbf{4\,473 вопроса} в MedQA, AQuA, ARC, MMLU Med/Math. Все четыре backbone-прохода выполняются при любой маске.
+\end{tcolorbox}
+\source{Одинаковый train pool и порядок примеров для обоих seed. Бюджет выровнен по входным токенам; число answer labels различается.}
+\end{frame}
+
+% 4
+\begin{frame}{Ранние обновления обычно полезнее поздних}
+\small Средний эффект маски $1100 - 0011$ у mixed LoRA на финальном выходе.
+\chart[3.99cm]{mask.pdf}
+\begin{columns}[T,totalwidth=\linewidth]
+\column{.44\linewidth}
+\begin{tcolorbox}[warm]
+\small \textbf{41 из 60} пар конфигурация--тест всей серии лучше по accuracy в обоих seed. Средний эффект $+1{,}64$ п.п.
+\end{tcolorbox}
+\column{.53\linewidth}
+\begin{tcolorbox}[soft]
+\small MMLU Med–Math, mixed Standard: accuracy $-2{,}82$ п.п., CI $[-5{,}99;0{,}26]$. Full P $+2{,}01$ п.п.
+\end{tcolorbox}
+\end{columns}
+\source{SFT по букве, одинаковое число активных LoRA. Интервал условный по вопросам; два фиксированных seed.}
+\end{frame}
+
+% 5
+\begin{frame}{Локальные различия и общая динамика}
+\small Локальные действия сравниваем на одинаковых base-входах, накопленные — на выходе прохода.
+\[
+ \delta h_{a,t}=h_{a,t}^{\mathrm{LoRA}}-h_t^{\mathrm{Base}}
+ \qquad
+ \Delta W_{a,l}x_{t,l}^{\mathrm{Base}}
+\]
+\chart[4.12cm]{geometry.pdf}
+\takeaway{Локальные действия различаются на всех проходах. Cosine накопленных изменений разных доменов растёт с 0,64 до 0,89.}
+\source{1536 aligned prompts (576 dev, 960 test). Macro mean по тестам, recipes и сравнениям специалистов.}
+\end{frame}
+
+% 6
+\begin{frame}{Средний сдвиг и выбор ответа}
+\small Собственное среднее адаптера на корпусе $d$:
+\[
+ \mu_{a,d,t}=\mathbb E_{x\in d}\delta h_{a,t}(x),\qquad
+ r_{a,t}(x)=\delta h_{a,t}(x)-\mu_{a,d,t}.
+\]
+\small Readout из $h_t^{\mathrm{Base}}+\mu$ или $h_t^{\mathrm{Base}}+r$.
+\chart[3.94cm]{own-mean.pdf}
+\takeaway{Средний сдвиг улучшает формат ответа. Вариация по вопросам сохраняет $+5{,}60$ п.п. accuracy из $+6{,}52$ у Full LoRA.}
+\source{Среднее по test — описательная интервенция. Leave-one-out и независимое dev-среднее дали сходный результат.}
+\end{frame}
+
+% 7
+\begin{frame}{Общий базис сохраняет почти весь выигрыш}
+\small На средних dev-возмущениях специалистов выделяем общие 32 направления $U_t$.
+\[
+ c_{a,t}=U_tU_t^\top\delta h_{a,t},\qquad r_{a,t}=\delta h_{a,t}-c_{a,t}.
+\]
+\chart[4.30cm]{readout.pdf}
+\takeaway{L4: общий базис содержит 81,9\% энергии. Accuracy common $+6{,}11$ п.п., full $+6{,}52$, остаток $-1{,}34$.}
+\source{Случайные 32 направления объясняют лишь 1,7\% энергии. PCA fitted on dev; разложение применяется к readout на test.}
+\end{frame}
+
+% 8
+\begin{frame}{Доменная специфика внутри общего базиса}
+\small Для каждого вопроса и seed $s$ вычитаем средний эффект трёх специалистов:
+\[
+ c_s=\tfrac13\sum_a\delta h_{a,s},\qquad r_{a,s}=\delta h_{a,s}-c_s.
+\]
+\small Сравниваем $h^{\mathrm{Base}}+c_{\bar s}+r_{a,s}$ со своим и чужим $r_{a,s}$.
+\chart[3.86cm]{rank-swap.pdf}
+\takeaway{L4: own--wrong $+1{,}73$ п.п.; внутри PCA-32 $+1{,}48$, снаружи $+0{,}26$.}
+\source{Разность inside--outside $+1{,}21$ п.п., 95\% paired bootstrap CI $[0{,}24;2{,}18]$.}
+\end{frame}
+
+% 9
+\begin{frame}{Сходство состояний слабо переносит качество}
+\small Fit карты $\widehat h_t^B=h_t^A+M_t h_t^A+b_t$ на 6144 train-вопросах; 576 dev.
+\chart[4.20cm]{transfer.pdf}
+\takeaway{L4: source 68,51\%, target 69,99\%, state MSE 67,62\%, teacher KL 68,14\%.}
+\source{Малый dev-fit объяснял около 92\% энергии целевого $\delta h$. Здесь отдельный увеличенный эксперимент, Standard LoRA, два seed.}
+\end{frame}
+
+% 10
+\begin{frame}{Выводы}
+\begin{tcolorbox}[soft]
+\textcolor{berry}{\bfseries 1. Позиция LoRA имеет значение}\par
+\small Ранние обновления чаще дают выигрыш. Величина эффекта зависит от корпуса и выбранной метрики.
+\end{tcolorbox}
+\begin{tcolorbox}[soft]
+\textcolor{berry}{\bfseries 2. Общая геометрия совместима с доменной специализацией}\par
+\small Локальные действия отличаются. Накопленные состояния имеют общие направления, внутри которых сохраняются доменные коэффициенты.
+\end{tcolorbox}
+\begin{tcolorbox}[soft]
+\textcolor{berry}{\bfseries 3. Полезность состояния определяется считыванием}\par
+\small Средний сдвиг меняет формат, а вариация по вопросам даёт выигрыш accuracy. Линейная карта состояний слабо переносит преимущество целевого эксперта.
+\end{tcolorbox}
+\vspace{0.5mm}
+{\scriptsize\color{muted}Границы выводов: один backbone, два seed, MCQ. Интервенции в readout локальны к выходу. Для причинной роли состояний в последующих проходах требуется отдельная проверка.}
+\end{frame}
+
+% Appendix divider
+{
+\setbeamercolor{background canvas}{bg=berry}
+\begin{frame}[plain,noframenumbering]
+\vfill\centering
+{\color{apricot}\fontsize{28}{34}\selectfont\bfseries Дополнительные результаты}\par
+\vspace{3mm}{\color{cream}\large Для вопросов после выступления}
+\vfill
+\end{frame}
+}
+
+% A1
+\begin{frame}{A1. Стандартная LoRA на полных тестах}
+\small Accuracy на выходе 4, среднее двух seed. Один ранк и одинаковый бюджет входных токенов.
+\vspace{1mm}
+\begin{center}
+\begin{tabular}{@{}l r r r r@{}}
+\toprule
+Benchmark & N & Base & Свой эксперт & Mixed \\
+\midrule
+MedQA & 1\,273 & 41,08 & \textbf{50,55} & 48,19 \\
+AQuA & 254 & 46,46 & \textbf{54,72} & 53,94 \\
+ARC & 1\,172 & 84,30 & 87,88 & \textbf{89,89} \\
+MMLU Med & 710 & 65,92 & \textbf{71,41} & 69,23 \\
+MMLU Math & 1\,064 & 59,96 & 67,48 & \textbf{67,58} \\
+\bottomrule
+\end{tabular}
+\end{center}
+\takeaway{Медицинский эксперт выигрывает у mixed на двух медицинских тестах. На MMLU Math результаты практически совпадают.}
+\end{frame}
+
+% A2
+\begin{frame}{A2. Различия внутри математики}
+\small Accuracy Base, затем эффект $1100-0011$ своего math-адаптера, п.п. L4, два seed.
+\begin{center}
+{\small
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Тест & Base & Standard & Dropout & Pair \\
+\midrule
+AQuA & 46,46 & +0,39 & -0,59 & -3,74 \\
+Abstract Algebra & 46,00 & +4,00 & 0,00 & +4,00 \\
+College Mathematics & 50,00 & -3,00 & -1,00 & -4,00 \\
+Elementary Mathematics & 74,07 & +4,50 & +4,10 & +3,44 \\
+High School Mathematics & 45,19 & +2,22 & +3,70 & +5,00 \\
+High School Statistics & 64,81 & +2,09 & -0,23 & +4,40 \\
+\bottomrule
+\end{tabular}}
+\end{center}
+\takeaway{AQuA и College Mathematics демонстрируют иной паттерн. Несколько математических поддоменов ведут себя по-разному.}
+\source{AQuA — 254 вопроса, College Mathematics — 100. Разбивка описательная.}
+\end{frame}
+
+% A3
+\begin{frame}{A3. Облака скрытых состояний}
+\small Loop Dropout, одинаковые входы MedQA, 192 test prompts. Цвет — обучающий домен, маркер — seed.
+\begin{center}
+\includegraphics[width=\linewidth,height=5.45cm,keepaspectratio]{figures/clouds.pdf}
+\end{center}
+\source{Общее подпространство выделено по dev. Отображения PCA рассчитаны отдельно для каждого состояния и прохода.}
+\end{frame}
+
+% A4
+\begin{frame}{A4. Роутер и маскирование экспертов}
+\small Prompt-level router выбирает одного из трёх LoRA experts. Frozen учит router, joint учит router и experts.
+\vspace{1mm}
+\begin{center}
+{\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Router & MedQA & AQuA & ARC & MMLU Med & MMLU Math \\
+\midrule
+Pilot frozen & +2,12 & -0,39 & +2,13 & -1,55 & +0,85 \\
+Pilot joint & +1,02 & -0,79 & +2,73 & +2,54 & +3,48 \\
+Expanded frozen & +3,69 & 0,00 & +4,10 & +0,14 & +2,63 \\
+Expanded joint & +2,75 & -2,76 & +3,67 & +0,56 & +4,79 \\
+\bottomrule
+\end{tabular}}
+\end{center}
+\takeaway{Разность accuracy $(1100-0011)$, выход 4, seed 2026. AQuA и MMLU Math сохраняют разный профиль чувствительности.}
+\source{Роутеры обучены отдельно, с увеличенным суммарным бюджетом. Второй seed включает только 12 expanded LoRA.}
+\end{frame}
+
+% A5
+\begin{frame}{A5. Линейные карты по направлениям}
+\small Standard, два seed, 6144 train. Accuracy, усреднённая по тестам целевого домена.
+\begin{center}
+{\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Source $\to$ Target & Source & Target & State MSE & Teacher KL \\
+\midrule
+Med $\to$ Math & 60,22 & 61,10 & 58,93 & 58,76 \\
+Math $\to$ Med & 57,63 & 60,98 & 56,34 & 56,99 \\
+Med $\to$ Science & 89,21 & 87,88 & 89,16 & 89,76 \\
+Math $\to$ Science & 87,63 & 87,88 & 87,84 & 87,67 \\
+Science $\to$ Med & 57,48 & 60,98 & 55,33 & 56,09 \\
+Science $\to$ Math & 58,88 & 61,10 & 58,09 & 59,55 \\
+\bottomrule
+\end{tabular}}
+\end{center}
+\takeaway{Teacher KL: разность mapped--target $-1{,}85$ п.п., 95\% CI $[-2{,}75;\,-0{,}93]$.}
+\source{Парный bootstrap по одинаковым вопросам. Model-state MSE, logits MSE, KL и supervised CE сравнивались с actual target.}
+\end{frame}
+
+% A6
+\begin{frame}{A6. Источники и воспроизводимость}
+\begin{itemize}
+\item \href{https://arxiv.org/abs/2510.25741}{Zhu et al. Scaling Latent Reasoning via Looped Language Models.} Ouro, 2025.
+\item \href{https://arxiv.org/abs/2609.34218}{Zhu et al. Loop Dropout: Regularizing Shared Updates in Looped Language Models.} 2026.
+\item \href{https://arxiv.org/abs/2612.25599}{Siqi Zhu et al. Do Loops Count as Reasoning Steps?} 2026.
+\item \href{https://arxiv.org/abs/2612.17704}{Chandradevan \& Ghosh. Depth Without Composition.} 2026.
+\item \href{https://arxiv.org/abs/2106.09685}{Hu et al. LoRA: Low-Rank Adaptation of Large Language Models.} 2021.
+\end{itemize}
+\vspace{2mm}
+\begin{tcolorbox}[soft]
+\textcolor{berry}{\bfseries Код проекта}\par
+\small \href{https://github.com/MaxIv25/mipt-ts-loop-domain-adaptation}{MaxIv25/mipt-ts-loop-domain-adaptation}\par
+\scriptsize В репозитории протоколы, скрипты, описание итогов, seed, версии модели и данных. Per-item метрики и захваты состояний хранятся на compute host.
+\end{tcolorbox}
+\end{frame}
+
+\end{document}

@@ -1,0 +1,21 @@
+{
+  "source_manifest_sha256": "7e2b543d832c19393223b416ff60e4382252cdb387e32aea9a421a9f6fb80d05",
+  "readout_manifest_sha256": "961f3b6d419371ff07e1d483cd313a08afc7fce04ab55c5152d93f58761f798b",
+  "code_sha256": "96a779e40e9f7c05c1cedf37c457c475f93fe176b1805481a92c2e38c79c6a42",
+  "ranks": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64
+  ],
+  "fingerprint": "a548e5dbfee2be59de12d536efc0ac9dc3ddf8ef2b131d3d2ab568f8e344e3dd",
+  "probe_count": 4473,
+  "training_seeds": [
+    2026,
+    2027
+  ],
+  "note": "Rank sweep on dev-fitted shared mean directions; seed-specific query mean over three specialists, residual swapped onto opposite seed common; readout only."
+}

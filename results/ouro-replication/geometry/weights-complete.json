@@ -1,0 +1,52 @@
+{
+  "models": [
+    "expanded-medqa-all",
+    "expanded-medqa-all-seed2027",
+    "expanded-medqa-dropout",
+    "expanded-medqa-dropout-seed2027",
+    "expanded-medqa-pair",
+    "expanded-medqa-pair-seed2027",
+    "expanded-aqua-all",
+    "expanded-aqua-all-seed2027",
+    "expanded-aqua-dropout",
+    "expanded-aqua-dropout-seed2027",
+    "expanded-aqua-pair",
+    "expanded-aqua-pair-seed2027",
+    "expanded-arc-all",
+    "expanded-arc-all-seed2027",
+    "expanded-arc-dropout",
+    "expanded-arc-dropout-seed2027",
+    "expanded-arc-pair",
+    "expanded-arc-pair-seed2027",
+    "expanded-mixed-all",
+    "expanded-mixed-all-seed2027",
+    "expanded-mixed-dropout",
+    "expanded-mixed-dropout-seed2027",
+    "expanded-mixed-pair",
+    "expanded-mixed-pair-seed2027"
+  ],
+  "scale": 2.0,
+  "test_counts": {
+    "aqua": 192,
+    "arc": 192,
+    "medqa": 192,
+    "mmlu_math": 192,
+    "mmlu_med": 192
+  },
+  "principal_subspace_rank": 8,
+  "principal_subspace_undefined": "NaN if numerical rank is below the requested rank",
+  "layer_and_loop_indices": "1-based; same learned weights across the four loops",
+  "summaries": "unweighted means over 24 layers separately for q_proj and v_proj",
+  "mean_example_cosine": "averaged over probes with nonzero updates",
+  "functional_inputs": "aligned last-valid-token states of the frozen base model",
+  "linear_cka": "Frobenius cosine of centered probe Gram matrices",
+  "dtype": "float32, TF32 disabled",
+  "artifacts": [
+    "weights.csv.gz",
+    "weights-summary.csv",
+    "spectra.csv",
+    "spectra-summary.csv",
+    "functional.csv.gz",
+    "functional-summary.csv"
+  ]
+}
